@@ -29,7 +29,7 @@
 - [x] **App Store 素材（天蓝版，基于 109/584 与实时服务连接状态）**：`app-store-assets/AppIcon-1024.png`；6 张 6.9" 带营销标题截图（`screenshots-captioned/`，首页显示“自动更新中（SSE）”、数据页显示实时服务/覆盖率/下次检查）；6.9"/6.7"/6.5" 安全版原始截图（`screenshots-safe/`，各 6 张）；普通预览版截图（`screenshots/`）。
 - [x] **法务页面**：`docs/legal/*.md` → `pnpm legal:build` → `public/legal/privacy.html`、`terms.html`、`support.html`、`index.html`，带统一模板与“待填写”警告。
 - [x] **备案/隐私占位**：`legal.config.json` 统一配置；填写后自动注入「我的」页脚（备案号链接工信部备案系统、隐私政策、支持页）。
-- [x] 自动化自检：`pnpm qa`（**71/71**）+ `pnpm qa:live`（**83/83**：mock/ETag/SSE/浏览器自动更新/轮询回退/token/定时刷新/真实抓取）+ `pnpm qa:appstore`（**46/46**，11 项人工待办）。
+- [x] 自动化自检：`pnpm qa`（**71/71**）+ `pnpm qa:live`（**85/85**：mock/ETag/SSE/浏览器自动更新/轮询回退/token/定时刷新/真实抓取）+ `pnpm qa:appstore`（**46/46**，11 项人工待办）。
 - [x] 上架调研、竞品扫描、商店文案、审核备注、iOS 构建说明。
 
 ## 2. 还缺什么（按阻塞程度排序）

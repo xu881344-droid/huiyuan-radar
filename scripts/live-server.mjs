@@ -1024,7 +1024,26 @@ async function main() {
     const apk = listApks()[0];
     if (apk) console.log(`  Android 安装包：http://127.0.0.1:${PORT}${apk.url}`);
     console.log(`  SSE：http://127.0.0.1:${PORT}/api/events · 健康检查：http://127.0.0.1:${PORT}/api/health`);
-    if (STARTUP_REFRESH) scheduleAutoRefresh(600);
+    if (STARTUP_REFRESH) {
+      scheduleAutoRefresh(600);
+    } else if (AUTO_REFRESH) {
+      // --no-startup-refresh 只跳过“启动后立即刷新”，仍须保留定时刷新：
+      // 有历史 nextRefreshAt 则按计划等待（已过期则立即补跑），没有则按间隔排程。
+      void readLiveState()
+        .then((state) => {
+          const due = state?.nextRefreshAt ? new Date(state.nextRefreshAt).getTime() : NaN;
+          const wait = Number.isFinite(due)
+            ? Math.max(0, due - Date.now())
+            : REFRESH_INTERVAL_MINUTES * 60_000;
+          scheduleAutoRefresh(wait);
+          log(
+            wait <= 0
+              ? '已跳过启动刷新；上次计划已到期，立即补跑定时刷新'
+              : `已跳过启动刷新；下次定时刷新：${new Date(Date.now() + wait).toISOString()}`,
+          );
+        })
+        .catch(() => scheduleAutoRefresh(REFRESH_INTERVAL_MINUTES * 60_000));
+    }
   });
 }
 

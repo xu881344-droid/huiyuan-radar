@@ -476,6 +476,7 @@ async function main() {
     server: path.join(TEMP_ROOT, 'server'),
     token: path.join(TEMP_ROOT, 'token'),
     auto: path.join(TEMP_ROOT, 'auto'),
+    autoNoStartup: path.join(TEMP_ROOT, 'auto-nostartup'),
     online: path.join(TEMP_ROOT, 'online'),
   };
   for (const dir of Object.values(dirs)) await fsp.mkdir(dir, { recursive: true });
@@ -484,7 +485,8 @@ async function main() {
   console.log(`基线：${BASELINE.services.length} 应用 / ${BASELINE.services.reduce((n, s) => n + (s.plans?.length ?? 0), 0)} 方案；App Store 渠道（CN）待验收样本：${QA_SERVICES.join(', ')}（${QA_TARGET_IDS.length} 个方案）`);
   const tokenPort = await getFreePort();
   const autoPort = await getFreePort();
-  console.log(`端口：主测试 ${PORT}，token 测试 ${tokenPort}，定时刷新测试 ${autoPort}（不触碰 4173）\n`);
+  const autoNoStartupPort = await getFreePort();
+  console.log(`端口：主测试 ${PORT}，token 测试 ${tokenPort}，定时刷新测试 ${autoPort}，跳过启动刷新测试 ${autoNoStartupPort}（不触碰 4173）\n`);
 
   mockHandle = await startMockApi();
   let exitCode = 0;
@@ -860,6 +862,35 @@ async function main() {
     dCheck.check('自动刷新后 lastRefreshAt 更新', Boolean(second?.refresh?.lastRefreshAt && first?.refresh?.lastRefreshAt && second.refresh.lastRefreshAt !== first.refresh.lastRefreshAt));
   } finally {
     await stopLiveServer(serverAuto);
+  }
+  // D2) --no-startup-refresh 只跳过启动刷新，仍必须保留定时刷新（回归：此前漏排程导致永不自动刷新）
+  let serverAutoNoStartup = null;
+  try {
+    serverAutoNoStartup = await startLiveServer({
+      port: autoNoStartupPort,
+      dataDir: dirs.autoNoStartup,
+      apiBase: mockHandle.base,
+      extra: ['--no-startup-refresh', '--refresh-interval=0.03', '--auto-app=iqiyi'],
+      label: 'live-server-no-startup',
+    });
+    await sleep(450);
+    const initial = await httpJson(`${serverAutoNoStartup.base}/api/health`);
+    dCheck.check(
+      '--no-startup-refresh 不立即刷新但保留下一次排程',
+      !initial.body?.refresh?.lastRefreshAt && Boolean(initial.body?.refresh?.nextRefreshAt),
+      JSON.stringify({ lastRefreshAt: initial.body?.refresh?.lastRefreshAt, nextRefreshAt: initial.body?.refresh?.nextRefreshAt }),
+    );
+    const later = await waitFor(async () => {
+      const h = await httpJson(`${serverAutoNoStartup.base}/api/health`);
+      return h.body?.refresh?.lastRefreshAt ? h.body : null;
+    }, 15_000, 300);
+    dCheck.check(
+      '--no-startup-refresh 到点后自动刷新',
+      Boolean(later),
+      later ? `lastRefreshAt=${later.refresh.lastRefreshAt} liveVersion=${later.catalog?.liveVersion}` : 'timeout',
+    );
+  } finally {
+    await stopLiveServer(serverAutoNoStartup);
   }
 
   // =========================================================================

@@ -303,7 +303,9 @@ curl.exe -N http://127.0.0.1:4188/api/events                            # 观察
 - **D 鉴权/定时刷新**：配置 token 后无/错 token 401、正确 token 200；`/api/health` 无需 token；自动刷新（`--refresh-interval=0.03 --auto-app=bilibili,iqiyi`）启动后完成首次刷新（`liveVersion=1`、`appsChecked=2`、`plansMatched=7`、`nextRefreshAt` 已排程），随后按间隔触发第二次刷新（`liveVersion` 递增、`lastRefreshAt` 更新）。
 - **E 真实抓取**：默认跑 5 个真实 App（爱奇艺/哔哩哔哩/QQ音乐/剪映/Keep，可用 `--no-online` 跳过）；若网络/429 不可用则记 `SKIP` 而非失败。本次实测：5/5 App 成功、25/27 方案命中、2 个真实变化（QQ音乐听书 6→8、Keep AI 月卡 68→60）、2 个未匹配（剪映即梦联合、Keep AI 年卡，8 页截断），均保留旧价。
 
-**本次 `qa:live` 实测：83/83 通过**（mock + 4188 live-server + 浏览器 SSE/轮询 + token + 定时刷新 + 真实抓取）。
+**本次 `qa:live` 实测：85/85 通过**（mock + 4188 live-server + 浏览器 SSE/轮询 + token + 定时刷新 + 真实抓取）。
+
+> 回归补充（2026-12-16 晚）：修复了 `--no-startup-refresh` 启动时**只跳过启动刷新、却漏排下一次定时刷新**的边界问题（该模式此前会一直停在旧的 `nextRefreshAt`）；新增 D2 两项验收：①不立即刷新但已排程下一次；②到点后自动刷新。桌面快捷方式冷启动已实测可立即补跑并继续每 30 分钟刷新。
 
 运行命令：
 

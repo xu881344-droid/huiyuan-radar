@@ -256,7 +256,7 @@ legal.config.json   法务/备案配置
 ## 6. 验收与质量
 
 - **产品验收 71/71 通过**：`pnpm qa`（Playwright + Chrome，390×844）。覆盖首页、109 个应用、81 个优惠、详情/关注/目标价/筛选、搜索别名、同类比价（AI/视频）、组合算账（追剧套装 ¥842；切换月付 ¥904）、模拟价格库更新（B站 148→128、新达到目标价）、PWA Manifest/SW/离线、桌面侧栏。
-- **实时链路验收 83/83 通过**：`pnpm qa:live`（4188 测试端口；详细记录见 [docs/LIVE_UPDATE.md](docs/LIVE_UPDATE.md)）。覆盖模拟调价/失败回退、`/api/catalog`、`/data/catalog.json` ETag/304、`/api/health`、`/api/events` SSE、`POST /api/refresh`、token 鉴权、定时刷新、浏览器端 SSE 自动更新 + 轮询回退、真实抓取 5 个应用。
+- **实时链路验收 85/85 通过**：`pnpm qa:live`（4188 测试端口；详细记录见 [docs/LIVE_UPDATE.md](docs/LIVE_UPDATE.md)）。覆盖模拟调价/失败回退、`/api/catalog`、`/data/catalog.json` ETag/304、`/api/health`、`/api/events` SSE、`POST /api/refresh`、token 鉴权、定时刷新（含 `--no-startup-refresh` 仍按计划自动刷新的回归）、浏览器端 SSE 自动更新 + 轮询回退、真实抓取 5 个应用。
 - **App Store 技术自检 46/46 通过**：`pnpm qa:appstore`（需 4180 安全包服务；当前以 live-server 托管安全包，覆盖安全包、无第三方图标/WebP/SW、无外链/购买文案、iOS 工程与图标/Splash、三尺寸截图与带标题截图、法务页与 11 项人工待办清单）。
 - **构建产物**：普通 dist（含 109 个应用图标与法务页）约 2.1 MB；安全包 `dist-appstore` 约 1.5 MB；APK：debug 8.32 MB / release 4.76 MB（见 [release/README.md](release/README.md)）。
 - **实时连接实测截图**：`qa/screenshots/live-home.png`（首页显示“自动更新中（SSE）”）与 `qa/screenshots/live-me.png`（「我的」显示实时服务已连接、下次自动检查时间、314/363 覆盖率与客户端最近同步）；`pnpm qa:live` 验证了“调价 → SSE 推送 → 关注页自动更新且保留目标价/本机记录”的闭环。
