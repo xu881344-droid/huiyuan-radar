@@ -30,17 +30,17 @@ $bundleDir = Join-Path $desktop '会员雷达-手机安装'
 New-Item -ItemType Directory -Force -Path $bundleDir | Out-Null
 
 Get-ChildItem $bundleDir -Filter '会员雷达-v*-Android*.apk' -ErrorAction SilentlyContinue | Remove-Item -Force
-$debugApk = Join-Path $project 'release\huiyuan-radar-0.2.0-debug.apk'
-$releaseApk = Join-Path $project 'release\huiyuan-radar-0.2.0-release.apk'
+$debugApk = Join-Path $project 'release\huiyuan-radar-0.3.0-debug.apk'
+$releaseApk = Join-Path $project 'release\huiyuan-radar-0.3.0-release.apk'
 $copied = @()
 if (Test-Path $debugApk) {
-  $dest = Join-Path $bundleDir '会员雷达-v0.2.0-Android测试版.apk'
+  $dest = Join-Path $bundleDir '会员雷达-v0.3.0-Android测试版.apk'
   Copy-Item $debugApk $dest -Force
   $copied += $dest
   Write-Output "APK 已复制：$dest ($([math]::Round((Get-Item $dest).Length / 1MB, 2)) MB)"
 }
 if (Test-Path $releaseApk) {
-  $dest = Join-Path $bundleDir '会员雷达-v0.2.0-Android精简版.apk'
+  $dest = Join-Path $bundleDir '会员雷达-v0.3.0-Android精简版.apk'
   Copy-Item $releaseApk $dest -Force
   $copied += $dest
   Write-Output "APK 已复制：$dest ($([math]::Round((Get-Item $dest).Length / 1MB, 2)) MB)"
@@ -61,8 +61,8 @@ $lanLine = if ($lanUrls.Count -gt 0) { ($lanUrls -join ' 或 ') } else { '（未
 $apkLine = if ($copied.Count -gt 0) {
 @'
 Android 手机：把本文件夹里的 APK 传到手机安装（需允许“安装未知应用”）。
-- 推荐先装「会员雷达-v0.2.0-Android测试版.apk」（debug，未开 R8，更稳）。
-- 想省空间可试「会员雷达-v0.2.0-Android精简版.apk」（R8 优化，体积更小）；如遇运行问题换回测试版。
+- 推荐先装「会员雷达-v0.3.0-Android测试版.apk」（debug，未开 R8，更稳）。
+- 想省空间可试「会员雷达-v0.3.0-Android精简版.apk」（R8 优化，体积更小）；如遇运行问题换回测试版。
 - 两者同包名、同 debug 签名，同一手机只装一个，可互相覆盖；均为测试签名，不是商店发布包。
 - 当前 APK 内置构建时价格库；手机端要自动实时更新，需要部署公网 HTTPS 实时服务并在构建时设置 VITE_CATALOG_URL（见项目 README / docs/LIVE_UPDATE.md）。
 '@
@@ -71,7 +71,7 @@ Android 手机：把本文件夹里的 APK 传到手机安装（需允许“安�
 }
 
 $content = @"
-会员雷达 · 使用说明（V0.2）
+会员雷达 · 使用说明（V0.3）
 ========================================
 
 一、电脑上直接打开

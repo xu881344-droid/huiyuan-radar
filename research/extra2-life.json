@@ -1,7 +1,9 @@
 {
   "meta": {
     "researchedAt": "2026-12-16",
-    "categories": ["life"],
+    "categories": [
+      "life"
+    ],
     "notes": "生活/电商/出行扩充组：覆盖 11 个应用（山姆会员商店、苏宁易购、肯德基、麦当劳、瑞幸咖啡、滴滴出行、高德地图、哈啰、网易严选、朴朴超市、小象超市），共 40 个方案；得物因无稳定公开会员价（App 内“随心省”按账号/券包浮动、App Store 内购仅得币）在 notes 说明并跳过。价格优先取官方使用页/官方权益页/官方 App Store 内购（高德数字资产连续包月 9.9 元/月为唯一订阅型内购），其余为 2026 年 5-12 月官方活动海报、用户 App 页面截图与权威媒体报道。所有价格以 2026-12-16 可核验为限；限时活动/渠道价均在 note 标注，最终以下单结算页为准。详见 extra2-life-notes.md。"
   },
   "services": [
@@ -10,14 +12,18 @@
       "name": "山姆会员商店",
       "englishName": "Sam's Club",
       "developer": "沃尔玛(中国)投资有限公司",
-      "category": "life",
+      "category": "shopping",
       "subcategory": "会员制商超",
       "tagline": "会员制仓储超市",
       "description": "山姆会员商店是沃尔玛旗下仓储式会员制商超，仅对会员开放；个人会员分普通会员（260 元/年）与卓越会员（680 元/年）两档，均含主卡与一张免费亲友卡。",
       "officialUrl": "https://www.samsclub.cn/",
       "officialPriceUrl": "https://www.samsclub.cn/",
       "appStoreUrl": "https://apps.apple.com/cn/app/id818237113",
-      "tags": ["会员制商超", "卓越会员", "亲友卡"],
+      "tags": [
+        "会员制商超",
+        "卓越会员",
+        "亲友卡"
+      ],
       "highlights": [
         "仅对会员开放，普通会员年费 260 元",
         "卓越会员年费 680 元，含 2% 购物返现（每月上限 500 元）",
@@ -137,14 +143,18 @@
       "name": "苏宁易购",
       "englishName": "Suning",
       "developer": "苏宁易购集团股份有限公司（App Store 显示 Suning Commerce Group Co.,Ltd.）",
-      "category": "life",
+      "category": "shopping",
       "subcategory": "综合电商",
       "tagline": "综合电商与 Super 会员",
       "description": "苏宁易购 Super 会员是面向购物用户的付费会员，提供每月 100 元会员礼包、自营小件无限免邮、10 倍返云钻、会员价商品等权益；Super 尊享卡另含免费家电清洗、空调移机、只换不修等家电服务。",
       "officialUrl": "https://www.suning.com/",
       "officialPriceUrl": "https://www.suning.com/",
       "appStoreUrl": "https://apps.apple.com/cn/app/id424598114",
-      "tags": ["Super会员", "每月礼包", "家电清洗"],
+      "tags": [
+        "Super会员",
+        "每月礼包",
+        "家电清洗"
+      ],
       "highlights": [
         "每月 100 元 Super 会员礼包",
         "自营小件无限免邮、购物 10 倍返云钻",
@@ -305,7 +315,11 @@
       "officialUrl": "https://www.kfc.com.cn/",
       "officialPriceUrl": "https://www.kfc.com.cn/",
       "appStoreUrl": "https://apps.apple.com/cn/app/id587238847",
-      "tags": ["大神卡", "早餐6折", "咖啡卡"],
+      "tags": [
+        "大神卡",
+        "早餐6折",
+        "咖啡卡"
+      ],
       "highlights": [
         "大神卡：早餐 6 折起、正餐三件套 5 折起、满额免外送费",
         "咖啡卡 9.9 元/30 天，每日到店享 6.9 元起咖啡",
@@ -506,7 +520,11 @@
       "officialUrl": "https://www.mcdonalds.com.cn/",
       "officialPriceUrl": "https://www.mcdonalds.com.cn/",
       "appStoreUrl": "https://apps.apple.com/cn/app/id1054598922",
-      "tags": ["麦金卡", "早餐6折", "学生卡"],
+      "tags": [
+        "麦金卡",
+        "早餐6折",
+        "学生卡"
+      ],
       "highlights": [
         "麦金卡 19 元/30 天、39 元/90 天、118 元/365 天",
         "超值四件套、三件任选 6 折券（每天至多 2 张）、早餐 6 折、满额免外送费",
@@ -747,7 +765,11 @@
       "officialUrl": "https://www.luckincoffee.com/",
       "officialPriceUrl": "https://www.luckincoffee.com/",
       "appStoreUrl": "https://apps.apple.com/cn/app/id1296749505",
-      "tags": ["自由卡", "咖啡月卡", "连续包月"],
+      "tags": [
+        "自由卡",
+        "咖啡月卡",
+        "连续包月"
+      ],
       "highlights": [
         "自由卡每期 8 杯特价，封顶可省 160 元",
         "连续包月 9.9 元/月（原价 19.9 元）",
@@ -861,14 +883,18 @@
       "name": "滴滴出行",
       "englishName": "DiDi",
       "developer": "滴滴出行(北京)网络平台技术有限公司",
-      "category": "life",
+      "category": "travel",
       "subcategory": "出行打车",
       "tagline": "出行卡、专车PLUS与青桔骑行卡",
       "description": "滴滴会员为免费成长体系；付费产品包括面向公交地铁通勤的“出行卡”、专车PLUS会员月卡，以及青桔单车的骑行卡（连续包月/月卡/季卡）。",
       "officialUrl": "https://www.didiglobal.com/",
       "officialPriceUrl": "https://www.didiglobal.com/",
       "appStoreUrl": "https://apps.apple.com/cn/app/id554499054",
-      "tags": ["出行卡", "专车PLUS", "青桔骑行"],
+      "tags": [
+        "出行卡",
+        "专车PLUS",
+        "青桔骑行"
+      ],
       "highlights": [
         "滴滴出行卡·月卡：20 元档限时 13.99 元，含 50 张 0.4 元公交地铁立减券",
         "专车PLUS会员 16.8 元/月，含 5 张 8 元专车券、免溢价、极速应答",
@@ -1068,14 +1094,18 @@
       "name": "高德地图",
       "englishName": "AMap",
       "developer": "AutoNavi Information Technology Co. Ltd.",
-      "category": "life",
+      "category": "travel",
       "subcategory": "地图导航",
       "tagline": "领航会员（数字资产）",
       "description": "高德地图基础导航免费；付费产品为“领航会员”（高德数字资产会员），可解锁 VIP 语音包、车标、主题皮肤等数字资产，提供连续包月、月卡、季卡、年卡等形态。",
       "officialUrl": "https://www.amap.com/",
       "officialPriceUrl": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20260228025317229/20260228025317229.html",
       "appStoreUrl": "https://apps.apple.com/cn/app/id461703208",
-      "tags": ["领航会员", "数字资产", "语音包"],
+      "tags": [
+        "领航会员",
+        "数字资产",
+        "语音包"
+      ],
       "highlights": [
         "领航会员可解锁 VIP 语音包、车标、主题皮肤等数字资产",
         "连续包月 9.9 元/月（App Store 内购）；年卡 99 元",
@@ -1246,14 +1276,18 @@
       "name": "哈啰",
       "englishName": "Hello",
       "developer": "上海哈啰普惠科技有限公司",
-      "category": "life",
+      "category": "travel",
       "subcategory": "共享出行",
       "tagline": "单车/助力车骑行卡",
       "description": "哈啰出行的付费产品为单车与助力车骑行套餐（骑行卡），提供次卡、30 天卡、连续包月、90 天/180 天/360 天不限次卡等；官方“使用哈啰”页公示各档价格。",
       "officialUrl": "https://www.hellobike.com/",
       "officialPriceUrl": "https://hellobike.com/use.html",
       "appStoreUrl": "https://apps.apple.com/cn/app/id1165227346",
-      "tags": ["单车骑行卡", "助力车", "连续包月"],
+      "tags": [
+        "单车骑行卡",
+        "助力车",
+        "连续包月"
+      ],
       "highlights": [
         "单车 30 天不限次 20 元、连续包月 16.9 元、360 天 240 元",
         "助力车 30 天卡 55.2 元（每天 2 次，前 30 分钟免费）",
@@ -1455,14 +1489,18 @@
       "name": "网易严选",
       "englishName": "NetEase Yanxuan",
       "developer": "杭州网易妙得科技有限公司（App Store 显示：网易自营电商）",
-      "category": "life",
+      "category": "shopping",
       "subcategory": "品质电商",
       "tagline": "Pro 会员与 Pro 纯享会员",
       "description": "网易严选付费会员分 Pro 会员（149 元/年，含每月 0 元领、周二 88 折、不回本退差价等 15 项权益）与 Pro 纯享会员（79 元/年，含天天免邮、折上 95 折等 6 项权益）；Pro 会员还可邀请亲友以 39 元/年开通亲友卡。",
       "officialUrl": "https://you.163.com/",
       "officialPriceUrl": "https://m.you.163.com/supermc/privilege",
       "appStoreUrl": "https://apps.apple.com/cn/app/id1065178761",
-      "tags": ["Pro会员", "纯享会员", "亲友卡"],
+      "tags": [
+        "Pro会员",
+        "纯享会员",
+        "亲友卡"
+      ],
       "highlights": [
         "Pro 会员 149 元/年，含每月 0 元领、周二 88 折、不回本退差价等 15 项权益",
         "Pro 纯享会员 79 元/年，含天天免邮、折上 95 折等 6 项权益",
@@ -1651,7 +1689,11 @@
       "officialUrl": "https://www.pupumall.com/",
       "officialPriceUrl": "https://www.pupumall.com/",
       "appStoreUrl": "https://apps.apple.com/cn/app/id1144025167",
-      "tags": ["黄金会员", "卓越会员", "免费菜"],
+      "tags": [
+        "黄金会员",
+        "卓越会员",
+        "免费菜"
+      ],
       "highlights": [
         "黄金会员：单单返利、免费菜、会员券等 6 项权益",
         "卓越会员：黄金权益 + 赠亲友卡 + 省钱无忧（不回本退差价）",
@@ -1852,7 +1894,11 @@
       "officialUrl": "https://maicai.meituan.com",
       "officialPriceUrl": "https://maicai.meituan.com",
       "appStoreUrl": "https://apps.apple.com/cn/app/id1444411068",
-      "tags": ["买菜会员", "连续包年", "到家会员"],
+      "tags": [
+        "买菜会员",
+        "连续包年",
+        "到家会员"
+      ],
       "highlights": [
         "连续包年 49 元（原价 98 元，折合 4 元/月）",
         "年卡 59 元（原价 118 元，折合 4.8 元/月）；连续包月 12 元",

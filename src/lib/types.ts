@@ -1,4 +1,20 @@
-export type CategoryId = 'ai' | 'video' | 'music' | 'reading' | 'tools' | 'growth' | 'life';
+export type CategoryId =
+  | 'ai'
+  | 'video'
+  | 'sports'
+  | 'music'
+  | 'reading'
+  | 'tools'
+  | 'design'
+  | 'growth'
+  | 'health'
+  | 'life'
+  | 'shopping'
+  | 'travel'
+  | 'social'
+  | 'gaming'
+  | 'parenting'
+  | 'finance';
 
 export type PlanKind = 'personal' | 'student' | 'family' | 'tv' | 'bundle' | 'promo' | 'other';
 

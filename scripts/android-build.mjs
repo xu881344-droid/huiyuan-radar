@@ -28,7 +28,7 @@ const WITH_RELEASE = flags.has('--release');
 const SKIP_VERIFY = flags.has('--skip-verify');
 
 const APP_ID = 'com.huiyuan.radar';
-const VERSION_CODE = 2;
+const VERSION_CODE = 3;
 const RELEASE_DIR = path.join(ROOT, 'release');
 const LOG_DIR = path.join(RELEASE_DIR, 'logs');
 const ANDROID_DIR = path.join(ROOT, 'android');

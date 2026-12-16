@@ -1,7 +1,11 @@
 {
   "meta": {
     "researchedAt": "2026-12-15",
-    "categories": ["video", "music", "reading"],
+    "categories": [
+      "video",
+      "music",
+      "reading"
+    ],
     "notes": "调研日期 2026-12-15（Asia/Shanghai）。价格证据优先为官方价格页与官方 App Store 内购列表（通过浏览器渲染获取当前页面）；起点读书、爱奇艺体育部分年卡/改版价来自媒体报道，已标注 confidence。体育会员仅覆盖有公开售价的档位；未发现可靠官方来源的家庭/亲情共享方案，familyMembers 均为 null。搜狐视频“影院会员”与超级会员的对应关系、起点连续包季、爱奇艺体育季卡/年卡、腾讯体育单赛事包等未完全核实，详见各应用 priceNote 与 extra-media-reading-notes.md。"
   },
   "services": [
@@ -10,15 +14,23 @@
       "name": "爱奇艺体育",
       "englishName": "iQIYI Sports",
       "developer": "北京新爱体育传媒科技有限公司",
-      "category": "video",
+      "category": "sports",
       "subcategory": "体育赛事",
       "tagline": "欧冠欧联等足球赛事与网球高尔夫直播",
       "description": "爱奇艺体育提供欧冠、欧联、欧国联、亚冠等足球赛事及澳网、高尔夫等赛事直播，会员分为爱体育会员、爱足球会员与单赛事“赛事通”。",
       "officialUrl": "https://sports.iqiyi.com/",
       "officialPriceUrl": "https://apps.apple.com/cn/app/id542636127",
       "appStoreUrl": "https://apps.apple.com/cn/app/id542636127",
-      "tags": ["足球", "欧冠", "网球高尔夫"],
-      "highlights": ["爱体育会员每月2场付费比赛直播或点播（高尔夫除外）", "爱足球会员有效期内可看平台全部足球比赛", "1080P、多语解说、跳广告等观赛特权"],
+      "tags": [
+        "足球",
+        "欧冠",
+        "网球高尔夫"
+      ],
+      "highlights": [
+        "爱体育会员每月2场付费比赛直播或点播（高尔夫除外）",
+        "爱足球会员有效期内可看平台全部足球比赛",
+        "1080P、多语解说、跳广告等观赛特权"
+      ],
       "isFree": false,
       "freeNote": null,
       "priceNote": "爱体育会员每月2场付费比赛（高尔夫除外）；爱足球会员畅看平台全部足球赛事；赛事通（欧冠、澳网等单赛事包）单独售卖，未收录。App Store 内购另见“爱体育会员连续包月”¥8/¥12、“爱奇艺体育会员套餐”¥6/¥8/¥12 等 SKU（疑为活动/套餐档），未单列。爱足球连续包季、爱体育年卡（2026-06 报道年卡区间 ¥118–¥318）未获官方价格页确认，未收录。",
@@ -133,15 +145,23 @@
       "name": "腾讯体育",
       "englishName": "Tencent Sports",
       "developer": "腾讯科技（北京）有限公司",
-      "category": "video",
+      "category": "sports",
       "subcategory": "体育赛事",
       "tagline": "NBA、NFL、WTA、F1 等赛事直播",
       "description": "腾讯体育提供 NBA、WNBA、G联赛、NFL、WTA、法网、温网、F1 等赛事直播，会员分为体育VIP（每月观赛券）与体育SVIP（不限场次、含TV端），并售卖与腾讯视频等联合会员。",
       "officialUrl": "https://sports.qq.com/",
       "officialPriceUrl": "https://film.video.qq.com/sports/unipay/index.html",
       "appStoreUrl": "https://apps.apple.com/cn/app/id570608623",
-      "tags": ["NBA", "体育VIP", "体育SVIP"],
-      "highlights": ["体育VIP每月8张观赛券，解锁8场付费直播", "体育SVIP不限场次、无需用券，含TV端、多视角、纯享直播", "覆盖NBA、NFL、WTA、法网、温网、F1等赛事"],
+      "tags": [
+        "NBA",
+        "体育VIP",
+        "体育SVIP"
+      ],
+      "highlights": [
+        "体育VIP每月8张观赛券，解锁8场付费直播",
+        "体育SVIP不限场次、无需用券，含TV端、多视角、纯享直播",
+        "覆盖NBA、NFL、WTA、法网、温网、F1等赛事"
+      ],
       "isFree": false,
       "freeNote": null,
       "priceNote": "体育VIP：每月8张观赛券，1080P，手机/Pad/电脑；体育SVIP：不限场次、含TV端、多视角、纯享直播、赛季礼盒。单次购买正价：VIP 月卡30/季卡68/年卡233；SVIP 月卡60（原88）/季卡148（原198）/年卡418（原698）。页面另显示体育VIP+QQ音乐¥33（原¥48）、体育VIP+JUMP¥35（原¥55）联合包，续费规则未明示，未收录。未发现单独售卖的联赛赛事包；SVIP连续包季首季¥108，续期价未明示，未收录。",
@@ -358,8 +378,16 @@
       "officialUrl": "https://tv.sohu.com/",
       "officialPriceUrl": "https://m.film.sohu.com/pay/vip.html",
       "appStoreUrl": "https://apps.apple.com/cn/app/id458587755",
-      "tags": ["美剧", "独播剧", "关注流"],
-      "highlights": ["会员免广告、热播剧集与美剧", "手机/Pad/电脑端会员权益（不含TV端）", "超级会员支持TV端（云视听悦厅TV）"],
+      "tags": [
+        "美剧",
+        "独播剧",
+        "关注流"
+      ],
+      "highlights": [
+        "会员免广告、热播剧集与美剧",
+        "手机/Pad/电脑端会员权益（不含TV端）",
+        "超级会员支持TV端（云视听悦厅TV）"
+      ],
       "isFree": false,
       "freeNote": null,
       "priceNote": "搜狐视频会员（VIP）权益为手机/Pad/电脑端，不含TV端；超级会员支持TV端，电视端应用为“云视听悦厅TV”。手机话费包月¥25/月为运营商代扣，未单列；30天去广告¥8、3个月VIP7折¥50 等为一次性/促销 SKU。App Store 另见“1个月影院会员”¥25、“3个月影院会员”¥68、“12个月影院会员”¥228，疑为含TV端大屏会员，与超级会员的对应关系未获官方确认，未收录。",
@@ -552,8 +580,16 @@
       "officialUrl": "https://www.kuwo.cn/",
       "officialPriceUrl": "https://vip1.kuwo.cn/vip/tingshuIos/index.html",
       "appStoreUrl": "https://apps.apple.com/cn/app/id588673713",
-      "tags": ["无损音乐", "海量曲库", "听书"],
-      "highlights": ["千万级正版曲库与无损/HiFi音乐", "豪华VIP享付费歌曲下载、无损音乐、专属皮肤等", "超级会员为最高权限档位，另有豪华VIP+听书组合"],
+      "tags": [
+        "无损音乐",
+        "海量曲库",
+        "听书"
+      ],
+      "highlights": [
+        "千万级正版曲库与无损/HiFi音乐",
+        "豪华VIP享付费歌曲下载、无损音乐、专属皮肤等",
+        "超级会员为最高权限档位，另有豪华VIP+听书组合"
+      ],
       "isFree": false,
       "freeNote": null,
       "priceNote": "酷我音乐会员分音乐包、豪华VIP、超级会员等档位，另有“豪华VIP+听书”联合权益；充值卡为一次性购买。官网活动页显示：豪华VIP连续包月首月¥12（原价¥18）、3个月¥45（原价¥54）、12个月¥148（原价¥216）、单月¥18；App Store 连续包月¥15、自动续订3个月¥45/12个月¥158、单次月卡¥18/年卡¥168，渠道价格不同，以结算页为准。超级会员官网月卡¥30（原¥40）、季卡¥86（原¥120）、年卡¥340（原¥480，限时优惠）。",
@@ -776,8 +812,16 @@
       "officialUrl": "https://www.qingting.fm/",
       "officialPriceUrl": "https://apps.apple.com/cn/app/id506685538",
       "appStoreUrl": "https://apps.apple.com/cn/app/id506685538",
-      "tags": ["有声书", "相声评书", "电台"],
-      "highlights": ["超级会员畅听大咖讲座、热门小说、儿童故事等海量内容", "免音贴广告、每月优惠券", "新用户可享7天免费试用（同一 Apple ID 仅一次）"],
+      "tags": [
+        "有声书",
+        "相声评书",
+        "电台"
+      ],
+      "highlights": [
+        "超级会员畅听大咖讲座、热门小说、儿童故事等海量内容",
+        "免音贴广告、每月优惠券",
+        "新用户可享7天免费试用（同一 Apple ID 仅一次）"
+      ],
       "isFree": false,
       "freeNote": null,
       "priceNote": "超级会员权益：大咖讲座、热门小说、儿童故事等海量内容畅听，免音贴广告，每月优惠券；蜻蜓币（6/8/12/30/108/208元等）为一次性充值，不计入订阅。App Store 另见连续包月/季/年订阅说明（18/53/198元），以及一次性“超级会员12个月”¥98 特惠 SKU。",
@@ -913,8 +957,16 @@
       "officialUrl": "https://fanqienovel.com/",
       "officialPriceUrl": "https://apps.apple.com/cn/app/id1468454200",
       "appStoreUrl": "https://apps.apple.com/cn/app/id1468454200",
-      "tags": ["免费小说", "短剧", "听书"],
-      "highlights": ["海量正版内容免费阅读（广告模式）", "AI听书与多角色对话音色", "免广告会员/超级会员等增值档位"],
+      "tags": [
+        "免费小说",
+        "短剧",
+        "听书"
+      ],
+      "highlights": [
+        "海量正版内容免费阅读（广告模式）",
+        "AI听书与多角色对话音色",
+        "免广告会员/超级会员等增值档位"
+      ],
       "isFree": false,
       "freeNote": null,
       "priceNote": "番茄小说基础阅读免费（广告模式），付费会员主要提供免广告/听书等权益；1天/7天体验包（¥2/¥3/1天、¥6/¥8/7天、¥10/7天）为一次性短期包，不计入周期订阅；App Store 页面另见“番茄小说会员套餐25元/1个月”“番茄小说免广会员连续包月¥19”（来自第三方商店监测），本次未在官方页面直接核实，未收录。",
@@ -1084,8 +1136,16 @@
       "officialUrl": "https://www.qidian.com/",
       "officialPriceUrl": "https://apps.apple.com/cn/app/id534174796",
       "appStoreUrl": "https://apps.apple.com/cn/app/id534174796",
-      "tags": ["网文", "付费章节", "听书"],
-      "highlights": ["会员免费书（带“会员”标识的部分出版书、有声书和原创好书）", "VIP加速、专属徽章/挂件等会员权益", "会员卡支持连续包月、包季、包年等周期"],
+      "tags": [
+        "网文",
+        "付费章节",
+        "听书"
+      ],
+      "highlights": [
+        "会员免费书（带“会员”标识的部分出版书、有声书和原创好书）",
+        "VIP加速、专属徽章/挂件等会员权益",
+        "会员卡支持连续包月、包季、包年等周期"
+      ],
       "isFree": false,
       "freeNote": null,
       "priceNote": "起点读书会员卡（畅享卡）含会员免费书、VIP加速、专属徽章/挂件等权益；会员免费书仅限带“会员”标识的部分出版书、有声书和原创好书，其他作品仍需付费订阅。起点币充值（1/6/12/25/50/98/298元等）及单章/全本购买为一次性消费，不计入订阅。App Store 另见“起点会员卡 - 连续包月”¥10 活动 SKU，门槛未核实，未单列；连续包季用户截图显示¥50（原¥55），未获官方页面确认，未收录。",
@@ -1258,8 +1318,16 @@
       "officialUrl": "https://www.jjwxc.net/",
       "officialPriceUrl": "https://www.jjwxc.net/sp/package/baoyueym.html",
       "appStoreUrl": "https://apps.apple.com/cn/app/id966807283",
-      "tags": ["原创言情", "完结包月", "VIP章节"],
-      "highlights": ["15元通读完结包月库30天", "3元5本包月套餐（30天任选5本）", "VIP章节按章订阅、全本半价购买等多种付费方式"],
+      "tags": [
+        "原创言情",
+        "完结包月",
+        "VIP章节"
+      ],
+      "highlights": [
+        "15元通读完结包月库30天",
+        "3元5本包月套餐（30天任选5本）",
+        "VIP章节按章订阅、全本半价购买等多种付费方式"
+      ],
       "isFree": false,
       "freeNote": null,
       "priceNote": "晋江文学城以晋江币按章/按本付费为主；晋江币充值套餐（6/18/30/50/108/208元等）为一次性充值，不计入周期订阅；章节按章购买、全本半价购买、永久订阅为一次性消费；“晋江VIP”为消费等级（按累计消费升级，享章节折扣），非付费订阅档位。包月库仅覆盖完结且带“半价/包月”标志作品；包月时间为30天，逾期需续费。包月卡一般为活动赠送，可在PC端“充值—包月卡激活”。",
@@ -1341,8 +1409,16 @@
       "officialUrl": "https://www.dushu365.com/",
       "officialPriceUrl": "https://apps.apple.com/cn/app/id963152777",
       "appStoreUrl": "https://apps.apple.com/cn/app/id963152777",
-      "tags": ["听书", "讲书", "精读"],
-      "highlights": ["樊登讲书：樊登解读好书", "非凡精读馆：学者/大咖讲透好书", "李蕾讲经典：人文经典解读"],
+      "tags": [
+        "听书",
+        "讲书",
+        "精读"
+      ],
+      "highlights": [
+        "樊登讲书：樊登解读好书",
+        "非凡精读馆：学者/大咖讲透好书",
+        "李蕾讲经典：人文经典解读"
+      ],
       "isFree": false,
       "freeNote": null,
       "priceNote": "帆书（原樊登读书）按栏目独立收费：樊登讲书、非凡精读馆、李蕾讲经典三大核心栏目年卡官方统一零售价¥365/年（iOS 内购¥388/年）；另有智慧币充值（6/30/50/98/198元等）为一次性购买，不计入订阅。李蕾讲经典未在 App Store 内购列表核实到连续包月/包季价格，未收录。",

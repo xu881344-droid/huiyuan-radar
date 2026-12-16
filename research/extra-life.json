@@ -1,7 +1,9 @@
 {
   "meta": {
     "researchedAt": "2026-12-15",
-    "categories": ["life"],
+    "categories": [
+      "life"
+    ],
     "notes": "覆盖 6 个国产生活电商/出行应用：唯品会、拼多多、盒马、叮咚买菜、同程旅行、飞猪。生活电商/出行会员多在 App 内按账号定价或限时活动，缺少公开统一价页：唯品会、盒马、同程以官方权益页/官方活动页 + 2026-11/12 用户订单或投诉佐证；叮咚买菜以 App 内页面截图与 2026 年会员调研文章佐证；拼多多、飞猪无公开价格页，价格来自 2026 年媒体/用户订单，已降级为 low，并在各服务 priceNote 说明。所有价格以人民币计，最终以下单结算页为准。未核实的联合会员/学生方案未写入 plans，详见 extra-life-notes.md。"
   },
   "services": [
@@ -10,14 +12,18 @@
       "name": "唯品会",
       "englishName": "Vipshop",
       "developer": "广州唯品会电子商务有限公司",
-      "category": "life",
+      "category": "shopping",
       "subcategory": "特卖电商",
       "tagline": "品牌特卖与超级VIP",
       "description": "唯品会专注品牌特卖，超级VIP 提供自营商品无限次免邮、精选品牌最高折上 9.5 折、专属会员价、生日礼券、生活特权与门店特权等权益。",
       "officialUrl": "https://www.vip.com/",
       "officialPriceUrl": "https://iclub.vip.com/user_info/vmarkinfo_list?adid=730364&adidx=1",
       "appStoreUrl": "https://apps.apple.com/cn/app/id417200582",
-      "tags": ["品牌特卖", "无限免邮", "折上95折"],
+      "tags": [
+        "品牌特卖",
+        "无限免邮",
+        "折上95折"
+      ],
       "highlights": [
         "超级VIP有效期内自营商品无限次免邮",
         "精选品牌最高折上 9.5 折，专属会员价",
@@ -47,9 +53,24 @@
           "lastChecked": "2026-12-15",
           "confidence": "medium",
           "history": [
-            { "date": "2026-05-28", "price": 69, "note": "媒体报道年费 69 元", "sourceUrl": "https://news.sohu.com/a/1028954452_122014422" },
-            { "date": "2026-12-12", "price": 69, "note": "用户订单：69 元购买超级VIP年卡", "sourceUrl": "https://gd.tousu.sina.com.cn/complaint/view/17403474899/?sld=e2e4cab81caf9cceb8c3c9646dd562ea" },
-            { "date": "2026-12-15", "price": 69, "note": "当前活动价", "sourceUrl": "https://gd.tousu.sina.com.cn/complaint/view/17403474899/?sld=e2e4cab81caf9cceb8c3c9646dd562ea" }
+            {
+              "date": "2026-05-28",
+              "price": 69,
+              "note": "媒体报道年费 69 元",
+              "sourceUrl": "https://news.sohu.com/a/1028954452_122014422"
+            },
+            {
+              "date": "2026-12-12",
+              "price": 69,
+              "note": "用户订单：69 元购买超级VIP年卡",
+              "sourceUrl": "https://gd.tousu.sina.com.cn/complaint/view/17403474899/?sld=e2e4cab81caf9cceb8c3c9646dd562ea"
+            },
+            {
+              "date": "2026-12-15",
+              "price": 69,
+              "note": "当前活动价",
+              "sourceUrl": "https://gd.tousu.sina.com.cn/complaint/view/17403474899/?sld=e2e4cab81caf9cceb8c3c9646dd562ea"
+            }
           ]
         },
         {
@@ -72,7 +93,12 @@
           "lastChecked": "2026-12-15",
           "confidence": "medium",
           "history": [
-            { "date": "2026-12-15", "price": 79, "note": "当前自动续费价（用户投诉与媒体口径）", "sourceUrl": "https://tousu.sina.com.cn/complaint/view/17390381323?sld=87be8e04d41ede1dc5699d279bf6f2ab" }
+            {
+              "date": "2026-12-15",
+              "price": 79,
+              "note": "当前自动续费价（用户投诉与媒体口径）",
+              "sourceUrl": "https://tousu.sina.com.cn/complaint/view/17390381323?sld=87be8e04d41ede1dc5699d279bf6f2ab"
+            }
           ]
         },
         {
@@ -95,22 +121,82 @@
           "lastChecked": "2026-12-15",
           "confidence": "medium",
           "history": [
-            { "date": "2026-11-29", "price": 49, "note": "用户投诉被扣 49 元会员权益费", "sourceUrl": "https://zj.tousu.sina.com.cn/complaint/view/17403315440/?sld=fe30151dfb463d79d73a38ba784f8d15" },
-            { "date": "2026-12-15", "price": 49, "note": "V 值 5 万以上活动价", "sourceUrl": "https://zj.tousu.sina.com.cn/complaint/view/17403315440/?sld=fe30151dfb463d79d73a38ba784f8d15" }
+            {
+              "date": "2026-11-29",
+              "price": 49,
+              "note": "用户投诉被扣 49 元会员权益费",
+              "sourceUrl": "https://zj.tousu.sina.com.cn/complaint/view/17403315440/?sld=fe30151dfb463d79d73a38ba784f8d15"
+            },
+            {
+              "date": "2026-12-15",
+              "price": 49,
+              "note": "V 值 5 万以上活动价",
+              "sourceUrl": "https://zj.tousu.sina.com.cn/complaint/view/17403315440/?sld=fe30151dfb463d79d73a38ba784f8d15"
+            }
           ]
         }
       ],
       "sources": [
-        { "url": "https://iclub.vip.com/user_info/vmarkinfo_list?adid=730364&adidx=1", "title": "唯品会会员俱乐部·会员权益介绍（官方，单年卡定价199元）", "type": "official", "accessedAt": "2026-12-15" },
-        { "url": "https://help.vip.com/themelist.php?id=509&type=detail", "title": "唯品会帮助中心·会员特权（官方，2026-05 更新）", "type": "official", "accessedAt": "2026-12-15" },
-        { "url": "https://gd.tousu.sina.com.cn/complaint/view/17403474899/?sld=e2e4cab81caf9cceb8c3c9646dd562ea", "title": "黑猫投诉：2026-12-12 支付 69 元购买超级VIP年卡", "type": "news", "accessedAt": "2026-12-15" },
-        { "url": "https://hlj.tousu.sina.com.cn/complaint/view/17403489326/?sld=e4d76aaa32bcd705a86d6b4f6347808a", "title": "黑猫投诉：2026-12-13 69 元年卡及权益争议", "type": "news", "accessedAt": "2026-12-15" },
-        { "url": "https://tousu.sina.com.cn/complaint/view/17390381323?sld=87be8e04d41ede1dc5699d279bf6f2ab", "title": "黑猫投诉：自动续费年卡 79 元/年、单次年卡 69 元、V值5万以上 49 元", "type": "news", "accessedAt": "2026-12-15" },
-        { "url": "https://zj.tousu.sina.com.cn/complaint/view/17403315440/?sld=fe30151dfb463d79d73a38ba784f8d15", "title": "黑猫投诉：2026-11-29 被扣 49 元会员权益费", "type": "news", "accessedAt": "2026-12-15" },
-        { "url": "https://news.sohu.com/a/1028954452_122014422", "title": "盐财经：唯品会SVIP年费69元（2026-05-28）", "type": "news", "accessedAt": "2026-12-15" },
-        { "url": "https://jianghu.taobao.com/detail/80687735", "title": "淘宝江湖：唯品会超V年卡连续包年常见 79 元/年（2026-05-27）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://www.xiaohongshu.com/discovery/item/6a2933860000000017029eab", "title": "小红书：69 元拿下唯品会年卡，一次性到账不自动续费（2026-06）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://www.xiaohongshu.com/discovery/item/68ef06e500000000030396b1", "title": "小红书：V值5万以下69元、5万以上49元开卡（2025-10）", "type": "other", "accessedAt": "2026-12-15" }
+        {
+          "url": "https://iclub.vip.com/user_info/vmarkinfo_list?adid=730364&adidx=1",
+          "title": "唯品会会员俱乐部·会员权益介绍（官方，单年卡定价199元）",
+          "type": "official",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://help.vip.com/themelist.php?id=509&type=detail",
+          "title": "唯品会帮助中心·会员特权（官方，2026-05 更新）",
+          "type": "official",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://gd.tousu.sina.com.cn/complaint/view/17403474899/?sld=e2e4cab81caf9cceb8c3c9646dd562ea",
+          "title": "黑猫投诉：2026-12-12 支付 69 元购买超级VIP年卡",
+          "type": "news",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://hlj.tousu.sina.com.cn/complaint/view/17403489326/?sld=e4d76aaa32bcd705a86d6b4f6347808a",
+          "title": "黑猫投诉：2026-12-13 69 元年卡及权益争议",
+          "type": "news",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://tousu.sina.com.cn/complaint/view/17390381323?sld=87be8e04d41ede1dc5699d279bf6f2ab",
+          "title": "黑猫投诉：自动续费年卡 79 元/年、单次年卡 69 元、V值5万以上 49 元",
+          "type": "news",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://zj.tousu.sina.com.cn/complaint/view/17403315440/?sld=fe30151dfb463d79d73a38ba784f8d15",
+          "title": "黑猫投诉：2026-11-29 被扣 49 元会员权益费",
+          "type": "news",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://news.sohu.com/a/1028954452_122014422",
+          "title": "盐财经：唯品会SVIP年费69元（2026-05-28）",
+          "type": "news",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://jianghu.taobao.com/detail/80687735",
+          "title": "淘宝江湖：唯品会超V年卡连续包年常见 79 元/年（2026-05-27）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/6a2933860000000017029eab",
+          "title": "小红书：69 元拿下唯品会年卡，一次性到账不自动续费（2026-06）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/68ef06e500000000030396b1",
+          "title": "小红书：V值5万以下69元、5万以上49元开卡（2025-10）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        }
       ],
       "changes": [
         {
@@ -142,14 +228,18 @@
       "name": "拼多多",
       "englishName": "Pinduoduo",
       "developer": "上海寻梦信息技术有限公司",
-      "category": "life",
+      "category": "shopping",
       "subcategory": "综合电商",
       "tagline": "拼团低价与省钱月卡",
       "description": "拼多多是社交电商平台。省钱月卡（现多称“月卡”）为 App 内付费会员，主打每日神券、月卡专享价、免单特权、免费试用等；价格按账号状态和个人化活动分层，并非全国统一价。",
       "officialUrl": "https://www.pinduoduo.com/",
       "officialPriceUrl": "https://www.pinduoduo.com/",
       "appStoreUrl": "https://apps.apple.com/cn/app/id1044283059",
-      "tags": ["省钱月卡", "无门槛券", "拼团电商"],
+      "tags": [
+        "省钱月卡",
+        "无门槛券",
+        "拼团电商"
+      ],
       "highlights": [
         "每日神券与月卡专享价",
         "免单特权、免费试用与拼单神券（以 App 规则为准）",
@@ -179,8 +269,18 @@
           "lastChecked": "2026-12-15",
           "confidence": "low",
           "history": [
-            { "date": "2026-05-17", "price": 16, "note": "媒体调研：老用户续费 16 元/月", "sourceUrl": "https://insight.xiaoduoai.com/e-commerce-information/pinduoduo-information/is-it-worth-opening-the-monthly-savings-card-of-pinduoduo-is-it-difficult-to-recover-the-cost-actual-calculation-and-avoidance-guide.html" },
-            { "date": "2026-12-15", "price": 16, "note": "当前常规月卡价", "sourceUrl": "https://insight.xiaoduoai.com/e-commerce-information/pinduoduo-information/is-it-worth-opening-the-monthly-savings-card-of-pinduoduo-is-it-difficult-to-recover-the-cost-actual-calculation-and-avoidance-guide.html" }
+            {
+              "date": "2026-05-17",
+              "price": 16,
+              "note": "媒体调研：老用户续费 16 元/月",
+              "sourceUrl": "https://insight.xiaoduoai.com/e-commerce-information/pinduoduo-information/is-it-worth-opening-the-monthly-savings-card-of-pinduoduo-is-it-difficult-to-recover-the-cost-actual-calculation-and-avoidance-guide.html"
+            },
+            {
+              "date": "2026-12-15",
+              "price": 16,
+              "note": "当前常规月卡价",
+              "sourceUrl": "https://insight.xiaoduoai.com/e-commerce-information/pinduoduo-information/is-it-worth-opening-the-monthly-savings-card-of-pinduoduo-is-it-difficult-to-recover-the-cost-actual-calculation-and-avoidance-guide.html"
+            }
           ]
         },
         {
@@ -203,8 +303,18 @@
           "lastChecked": "2026-12-15",
           "confidence": "low",
           "history": [
-            { "date": "2026-05-17", "price": 27.9, "note": "媒体调研：27.9 元/3 个月", "sourceUrl": "https://insight.xiaoduoai.com/e-commerce-information/pinduoduo-information/is-it-worth-opening-the-monthly-savings-card-of-pinduoduo-is-it-difficult-to-recover-the-cost-actual-calculation-and-avoidance-guide.html" },
-            { "date": "2026-12-15", "price": 27.9, "note": "当前季卡价", "sourceUrl": "https://insight.xiaoduoai.com/e-commerce-information/pinduoduo-information/is-it-worth-opening-the-monthly-savings-card-of-pinduoduo-is-it-difficult-to-recover-the-cost-actual-calculation-and-avoidance-guide.html" }
+            {
+              "date": "2026-05-17",
+              "price": 27.9,
+              "note": "媒体调研：27.9 元/3 个月",
+              "sourceUrl": "https://insight.xiaoduoai.com/e-commerce-information/pinduoduo-information/is-it-worth-opening-the-monthly-savings-card-of-pinduoduo-is-it-difficult-to-recover-the-cost-actual-calculation-and-avoidance-guide.html"
+            },
+            {
+              "date": "2026-12-15",
+              "price": 27.9,
+              "note": "当前季卡价",
+              "sourceUrl": "https://insight.xiaoduoai.com/e-commerce-information/pinduoduo-information/is-it-worth-opening-the-monthly-savings-card-of-pinduoduo-is-it-difficult-to-recover-the-cost-actual-calculation-and-avoidance-guide.html"
+            }
           ]
         },
         {
@@ -227,9 +337,24 @@
           "lastChecked": "2026-12-15",
           "confidence": "low",
           "history": [
-            { "date": "2025-10-17", "price": 119, "note": "用户订单：省钱月卡年卡 119 元", "sourceUrl": "https://www.xiaohongshu.com/discovery/item/68f2ce5a0000000007016a75" },
-            { "date": "2026-05-17", "price": 119, "note": "媒体调研：年卡 119 元/年", "sourceUrl": "https://insight.xiaoduoai.com/e-commerce-information/pinduoduo-information/is-it-worth-opening-the-monthly-savings-card-of-pinduoduo-is-it-difficult-to-recover-the-cost-actual-calculation-and-avoidance-guide.html" },
-            { "date": "2026-12-15", "price": 119, "note": "当前年卡价", "sourceUrl": "https://insight.xiaoduoai.com/e-commerce-information/pinduoduo-information/is-it-worth-opening-the-monthly-savings-card-of-pinduoduo-is-it-difficult-to-recover-the-cost-actual-calculation-and-avoidance-guide.html" }
+            {
+              "date": "2025-10-17",
+              "price": 119,
+              "note": "用户订单：省钱月卡年卡 119 元",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/68f2ce5a0000000007016a75"
+            },
+            {
+              "date": "2026-05-17",
+              "price": 119,
+              "note": "媒体调研：年卡 119 元/年",
+              "sourceUrl": "https://insight.xiaoduoai.com/e-commerce-information/pinduoduo-information/is-it-worth-opening-the-monthly-savings-card-of-pinduoduo-is-it-difficult-to-recover-the-cost-actual-calculation-and-avoidance-guide.html"
+            },
+            {
+              "date": "2026-12-15",
+              "price": 119,
+              "note": "当前年卡价",
+              "sourceUrl": "https://insight.xiaoduoai.com/e-commerce-information/pinduoduo-information/is-it-worth-opening-the-monthly-savings-card-of-pinduoduo-is-it-difficult-to-recover-the-cost-actual-calculation-and-avoidance-guide.html"
+            }
           ]
         },
         {
@@ -252,21 +377,76 @@
           "lastChecked": "2026-12-15",
           "confidence": "low",
           "history": [
-            { "date": "2026-05-17", "price": 4.9, "note": "媒体调研：新用户首月 4.9-5.9 元", "sourceUrl": "https://insight.xiaoduoai.com/e-commerce-information/pinduoduo-information/is-it-worth-opening-the-monthly-savings-card-of-pinduoduo-is-it-difficult-to-recover-the-cost-actual-calculation-and-avoidance-guide.html" },
-            { "date": "2026-12-15", "price": 4.9, "note": "当前新用户首月价（区间下限）", "sourceUrl": "https://insight.xiaoduoai.com/e-commerce-information/pinduoduo-information/is-it-worth-opening-the-monthly-savings-card-of-pinduoduo-is-it-difficult-to-recover-the-cost-actual-calculation-and-avoidance-guide.html" }
+            {
+              "date": "2026-05-17",
+              "price": 4.9,
+              "note": "媒体调研：新用户首月 4.9-5.9 元",
+              "sourceUrl": "https://insight.xiaoduoai.com/e-commerce-information/pinduoduo-information/is-it-worth-opening-the-monthly-savings-card-of-pinduoduo-is-it-difficult-to-recover-the-cost-actual-calculation-and-avoidance-guide.html"
+            },
+            {
+              "date": "2026-12-15",
+              "price": 4.9,
+              "note": "当前新用户首月价（区间下限）",
+              "sourceUrl": "https://insight.xiaoduoai.com/e-commerce-information/pinduoduo-information/is-it-worth-opening-the-monthly-savings-card-of-pinduoduo-is-it-difficult-to-recover-the-cost-actual-calculation-and-avoidance-guide.html"
+            }
           ]
         }
       ],
       "sources": [
-        { "url": "https://apps.apple.com/cn/app/id1044283059", "title": "中国区 App Store：拼多多", "type": "appstore", "accessedAt": "2026-12-15" },
-        { "url": "https://www.pinduoduo.com/", "title": "拼多多官网", "type": "official", "accessedAt": "2026-12-15" },
-        { "url": "https://insight.xiaoduoai.com/e-commerce-information/pinduoduo-information/is-it-worth-opening-the-monthly-savings-card-of-pinduoduo-is-it-difficult-to-recover-the-cost-actual-calculation-and-avoidance-guide.html", "title": "晓多洞察：拼多多省钱月卡实测算账（2026-05-17）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://www.php.cn/faq/2111715.html", "title": "php中文网：拼多多月卡多少钱一个月（2026-02-16）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://www.xiaohongshu.com/discovery/item/69d06db600000000220288b8", "title": "小红书：省钱月卡页面“绝无自动续费·未使用全额退”（2026-04）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://www.xiaohongshu.com/discovery/item/6a47d6390000000007012e44", "title": "小红书：省钱月卡“绝无自动续费”与续费月卡页面（2026-06）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://www.xiaohongshu.com/discovery/item/68f2ce5a0000000007016a75", "title": "小红书：拼多多省钱月卡年卡实付 119 元（2025-10）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://www.xiaohongshu.com/discovery/item/6a39de6e000000001102fa52", "title": "小红书：0.1 元开通 3 个月省钱月卡（2026-07）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://insight.xiaoduoai.com/e-commerce-information/pinduoduo-information/pinduoduo-monthly-card-worth-it-jflbvl.html", "title": "晓多洞察：拼多多月卡 0.1 元 3 个月真相（2026）", "type": "other", "accessedAt": "2026-12-15" }
+        {
+          "url": "https://apps.apple.com/cn/app/id1044283059",
+          "title": "中国区 App Store：拼多多",
+          "type": "appstore",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.pinduoduo.com/",
+          "title": "拼多多官网",
+          "type": "official",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://insight.xiaoduoai.com/e-commerce-information/pinduoduo-information/is-it-worth-opening-the-monthly-savings-card-of-pinduoduo-is-it-difficult-to-recover-the-cost-actual-calculation-and-avoidance-guide.html",
+          "title": "晓多洞察：拼多多省钱月卡实测算账（2026-05-17）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.php.cn/faq/2111715.html",
+          "title": "php中文网：拼多多月卡多少钱一个月（2026-02-16）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/69d06db600000000220288b8",
+          "title": "小红书：省钱月卡页面“绝无自动续费·未使用全额退”（2026-04）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/6a47d6390000000007012e44",
+          "title": "小红书：省钱月卡“绝无自动续费”与续费月卡页面（2026-06）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/68f2ce5a0000000007016a75",
+          "title": "小红书：拼多多省钱月卡年卡实付 119 元（2025-10）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/6a39de6e000000001102fa52",
+          "title": "小红书：0.1 元开通 3 个月省钱月卡（2026-07）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://insight.xiaoduoai.com/e-commerce-information/pinduoduo-information/pinduoduo-monthly-card-worth-it-jflbvl.html",
+          "title": "晓多洞察：拼多多月卡 0.1 元 3 个月真相（2026）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        }
       ],
       "changes": [
         {
@@ -295,7 +475,11 @@
       "officialUrl": "https://www.hema.com/",
       "officialPriceUrl": "https://www.hema.com/",
       "appStoreUrl": "https://apps.apple.com/cn/app/id1063183999",
-      "tags": ["X会员", "会员日88折", "生鲜电商"],
+      "tags": [
+        "X会员",
+        "会员日88折",
+        "生鲜电商"
+      ],
       "highlights": [
         "X黄金每周 1 天会员日 88 折，X钻石线下每日 88 折",
         "每日 1 次免运费（有门槛）及免费菜",
@@ -325,8 +509,18 @@
           "lastChecked": "2026-12-15",
           "confidence": "medium",
           "history": [
-            { "date": "2025-11-30", "price": 38, "note": "活动说明：原价 38 元/月，新用户 1 元开 30 天", "sourceUrl": "https://www.yuque.com/weixiastefun/gxmtdk/vmg7hebb2qg6xhme" },
-            { "date": "2026-12-15", "price": 38, "note": "当前连续包月价", "sourceUrl": "https://www.yuque.com/weixiastefun/gxmtdk/vmg7hebb2qg6xhme" }
+            {
+              "date": "2025-11-30",
+              "price": 38,
+              "note": "活动说明：原价 38 元/月，新用户 1 元开 30 天",
+              "sourceUrl": "https://www.yuque.com/weixiastefun/gxmtdk/vmg7hebb2qg6xhme"
+            },
+            {
+              "date": "2026-12-15",
+              "price": 38,
+              "note": "当前连续包月价",
+              "sourceUrl": "https://www.yuque.com/weixiastefun/gxmtdk/vmg7hebb2qg6xhme"
+            }
           ]
         },
         {
@@ -349,8 +543,18 @@
           "lastChecked": "2026-12-15",
           "confidence": "medium",
           "history": [
-            { "date": "2026-11-17", "price": 228, "note": "自动包年账号被扣 228 元", "sourceUrl": "https://post.smzdm.com/p/apqrq2ox/" },
-            { "date": "2026-12-15", "price": 228, "note": "当前自动包年价", "sourceUrl": "https://post.smzdm.com/p/apqrq2ox/" }
+            {
+              "date": "2026-11-17",
+              "price": 228,
+              "note": "自动包年账号被扣 228 元",
+              "sourceUrl": "https://post.smzdm.com/p/apqrq2ox/"
+            },
+            {
+              "date": "2026-12-15",
+              "price": 228,
+              "note": "当前自动包年价",
+              "sourceUrl": "https://post.smzdm.com/p/apqrq2ox/"
+            }
           ]
         },
         {
@@ -373,8 +577,18 @@
           "lastChecked": "2026-12-15",
           "confidence": "medium",
           "history": [
-            { "date": "2026-11-23", "price": 258, "note": "续费页标准价 258 元，限时减 30 至 228 元", "sourceUrl": "https://post.smzdm.com/p/am9vkvgk/" },
-            { "date": "2026-12-15", "price": 258, "note": "当前标准年费", "sourceUrl": "https://post.smzdm.com/p/am9vkvgk/" }
+            {
+              "date": "2026-11-23",
+              "price": 258,
+              "note": "续费页标准价 258 元，限时减 30 至 228 元",
+              "sourceUrl": "https://post.smzdm.com/p/am9vkvgk/"
+            },
+            {
+              "date": "2026-12-15",
+              "price": 258,
+              "note": "当前标准年费",
+              "sourceUrl": "https://post.smzdm.com/p/am9vkvgk/"
+            }
           ]
         },
         {
@@ -397,9 +611,24 @@
           "lastChecked": "2026-12-15",
           "confidence": "medium",
           "history": [
-            { "date": "2025-08-08", "price": 88, "note": "88VIP 新增权益：88 元购 258 元盒马X会员年卡", "sourceUrl": "https://www.iyiou.com/briefing/202508081808761" },
-            { "date": "2026-11-23", "price": 88, "note": "88VIP 通道仍为 88 元/年", "sourceUrl": "https://post.smzdm.com/p/am9vkvgk/" },
-            { "date": "2026-12-15", "price": 88, "note": "当前 88VIP 专享价", "sourceUrl": "https://post.smzdm.com/p/am9vkvgk/" }
+            {
+              "date": "2025-08-08",
+              "price": 88,
+              "note": "88VIP 新增权益：88 元购 258 元盒马X会员年卡",
+              "sourceUrl": "https://www.iyiou.com/briefing/202508081808761"
+            },
+            {
+              "date": "2026-11-23",
+              "price": 88,
+              "note": "88VIP 通道仍为 88 元/年",
+              "sourceUrl": "https://post.smzdm.com/p/am9vkvgk/"
+            },
+            {
+              "date": "2026-12-15",
+              "price": 88,
+              "note": "当前 88VIP 专享价",
+              "sourceUrl": "https://post.smzdm.com/p/am9vkvgk/"
+            }
           ]
         },
         {
@@ -422,23 +651,88 @@
           "lastChecked": "2026-12-15",
           "confidence": "medium",
           "history": [
-            { "date": "2026-04-03", "price": 658, "note": "用户晒单：X钻石会员年卡含副卡", "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69cf903f0000000023025d93" },
-            { "date": "2026-12-15", "price": 658, "note": "当前年费", "sourceUrl": "https://post.smzdm.com/p/apqrq2ox/" }
+            {
+              "date": "2026-04-03",
+              "price": 658,
+              "note": "用户晒单：X钻石会员年卡含副卡",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69cf903f0000000023025d93"
+            },
+            {
+              "date": "2026-12-15",
+              "price": 658,
+              "note": "当前年费",
+              "sourceUrl": "https://post.smzdm.com/p/apqrq2ox/"
+            }
           ]
         }
       ],
       "sources": [
-        { "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_alibaba_hema/suit_bu1_alibaba_hema202108302158_99955.html", "title": "盒马会员服务协议（官方，2026-10-20 更新；会员与X会员、自动续费条款）", "type": "official", "accessedAt": "2026-12-15" },
-        { "url": "https://pages.tmall.com/wow/hema/act/hyxygs0904?wh_biz=tm", "title": "盒马X会员服务协议变更公示（官方，自动续费条款）", "type": "official", "accessedAt": "2026-12-15" },
-        { "url": "https://post.smzdm.com/p/apqrq2ox/", "title": "什么值得买：88元领鸡蛋、228元自动扣：办盒马卡前先看账号里的价（2026-11-17）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://post.smzdm.com/p/am9vkvgk/", "title": "什么值得买：有人88元，有人258元：盒马续费别靠肌肉记忆（2026-11-23）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://post.smzdm.com/p/anv5md40/", "title": "什么值得买：88元续费送鸡蛋，活动至12月31日（2026-12-12）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://www.iyiou.com/briefing/202508081808761", "title": "亿欧：88VIP 88元可开通盒马X会员年卡（2025-08-08）", "type": "news", "accessedAt": "2026-12-15" },
-        { "url": "https://www.yuque.com/weixiastefun/gxmtdk/vmg7hebb2qg6xhme", "title": "语雀：盒马1元开通X会员月卡，原价38元/月（2025-11-30）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://www.sina.cn/news/article/nkaxxmn9641147.html", "title": "新浪：盒马山姆优惠攻略2026（2026-12-04）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://www.sina.cn/news/article/comos_nirwmwh3931750.html", "title": "新浪：盒马鲜生什么时候最便宜（2026-09-15；月度会员1元起、首月后自动扣费）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://www.xiaohongshu.com/discovery/item/69cf903f0000000023025d93", "title": "小红书：新开盒马钻石会员副卡（2026-04）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://aiqicha.baidu.com/details/ugknowledge?id=9efd531b2dc003dac52f3a9921d387d7", "title": "爱企查：盒马会员卡有主副卡么（2026-12-01）", "type": "other", "accessedAt": "2026-12-15" }
+        {
+          "url": "https://terms.alicdn.com/legal-agreement/terms/suit_bu1_alibaba_hema/suit_bu1_alibaba_hema202108302158_99955.html",
+          "title": "盒马会员服务协议（官方，2026-10-20 更新；会员与X会员、自动续费条款）",
+          "type": "official",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://pages.tmall.com/wow/hema/act/hyxygs0904?wh_biz=tm",
+          "title": "盒马X会员服务协议变更公示（官方，自动续费条款）",
+          "type": "official",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://post.smzdm.com/p/apqrq2ox/",
+          "title": "什么值得买：88元领鸡蛋、228元自动扣：办盒马卡前先看账号里的价（2026-11-17）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://post.smzdm.com/p/am9vkvgk/",
+          "title": "什么值得买：有人88元，有人258元：盒马续费别靠肌肉记忆（2026-11-23）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://post.smzdm.com/p/anv5md40/",
+          "title": "什么值得买：88元续费送鸡蛋，活动至12月31日（2026-12-12）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.iyiou.com/briefing/202508081808761",
+          "title": "亿欧：88VIP 88元可开通盒马X会员年卡（2025-08-08）",
+          "type": "news",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.yuque.com/weixiastefun/gxmtdk/vmg7hebb2qg6xhme",
+          "title": "语雀：盒马1元开通X会员月卡，原价38元/月（2025-11-30）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.sina.cn/news/article/nkaxxmn9641147.html",
+          "title": "新浪：盒马山姆优惠攻略2026（2026-12-04）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.sina.cn/news/article/comos_nirwmwh3931750.html",
+          "title": "新浪：盒马鲜生什么时候最便宜（2026-09-15；月度会员1元起、首月后自动扣费）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/69cf903f0000000023025d93",
+          "title": "小红书：新开盒马钻石会员副卡（2026-04）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://aiqicha.baidu.com/details/ugknowledge?id=9efd531b2dc003dac52f3a9921d387d7",
+          "title": "爱企查：盒马会员卡有主副卡么（2026-12-01）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        }
       ],
       "changes": [
         {
@@ -487,7 +781,11 @@
       "officialUrl": "https://www.100.me/",
       "officialPriceUrl": "https://www.100.me/",
       "appStoreUrl": "https://apps.apple.com/cn/app/id768082524",
-      "tags": ["绿卡会员", "免费菜", "生鲜配送"],
+      "tags": [
+        "绿卡会员",
+        "免费菜",
+        "生鲜配送"
+      ],
       "highlights": [
         "每天免费菜与会员折扣价",
         "每周二半价日与大额专享券",
@@ -517,9 +815,24 @@
           "lastChecked": "2026-12-15",
           "confidence": "medium",
           "history": [
-            { "date": "2026-04-25", "price": 50, "note": "活动价：连续包年 50 元/年（划线168元）", "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69e87bf5000000001b023197" },
-            { "date": "2026-06-27", "price": 88, "note": "续费页显示到期按 88 元/年自动续费", "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6a4fad90000000001003e928" },
-            { "date": "2026-12-15", "price": 88, "note": "当前连续包年价", "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6a4fad90000000001003e928" }
+            {
+              "date": "2026-04-25",
+              "price": 50,
+              "note": "活动价：连续包年 50 元/年（划线168元）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69e87bf5000000001b023197"
+            },
+            {
+              "date": "2026-06-27",
+              "price": 88,
+              "note": "续费页显示到期按 88 元/年自动续费",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6a4fad90000000001003e928"
+            },
+            {
+              "date": "2026-12-15",
+              "price": 88,
+              "note": "当前连续包年价",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6a4fad90000000001003e928"
+            }
           ]
         },
         {
@@ -542,8 +855,18 @@
           "lastChecked": "2026-12-15",
           "confidence": "medium",
           "history": [
-            { "date": "2026-07-06", "price": 88, "note": "骑手专享/活动价 88 元（原价108元）", "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6a657dbd000000000f03cf36" },
-            { "date": "2026-12-15", "price": 108, "note": "当前单次年卡价", "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6a657dbd000000000f03cf36" }
+            {
+              "date": "2026-07-06",
+              "price": 88,
+              "note": "骑手专享/活动价 88 元（原价108元）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6a657dbd000000000f03cf36"
+            },
+            {
+              "date": "2026-12-15",
+              "price": 108,
+              "note": "当前单次年卡价",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6a657dbd000000000f03cf36"
+            }
           ]
         },
         {
@@ -566,8 +889,18 @@
           "lastChecked": "2026-12-15",
           "confidence": "medium",
           "history": [
-            { "date": "2026-03-27", "price": 30, "note": "App 页面：连续包季 30 元/季（划线50元）", "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69bc0a940000000021004a51" },
-            { "date": "2026-12-15", "price": 30, "note": "当前连续包季价", "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69bc0a940000000021004a51" }
+            {
+              "date": "2026-03-27",
+              "price": 30,
+              "note": "App 页面：连续包季 30 元/季（划线50元）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69bc0a940000000021004a51"
+            },
+            {
+              "date": "2026-12-15",
+              "price": 30,
+              "note": "当前连续包季价",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69bc0a940000000021004a51"
+            }
           ]
         },
         {
@@ -590,8 +923,18 @@
           "lastChecked": "2026-12-15",
           "confidence": "medium",
           "history": [
-            { "date": "2026-03-27", "price": 9.9, "note": "App 页面：连续包月 9.9 元/月（划线20元）", "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69bc0a940000000021004a51" },
-            { "date": "2026-12-15", "price": 9.9, "note": "当前连续包月价", "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69bc0a940000000021004a51" }
+            {
+              "date": "2026-03-27",
+              "price": 9.9,
+              "note": "App 页面：连续包月 9.9 元/月（划线20元）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69bc0a940000000021004a51"
+            },
+            {
+              "date": "2026-12-15",
+              "price": 9.9,
+              "note": "当前连续包月价",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69bc0a940000000021004a51"
+            }
           ]
         },
         {
@@ -614,7 +957,12 @@
           "lastChecked": "2026-12-15",
           "confidence": "medium",
           "history": [
-            { "date": "2026-12-15", "price": 15, "note": "当前单次月卡价（2026 年会员调研）", "sourceUrl": "http://mp.weixin.qq.com/s?__biz=MzE5OTIyMTgwMw==&mid=2247483670&idx=1&sn=53fa564ad7c8350e24de71ed25e92098" }
+            {
+              "date": "2026-12-15",
+              "price": 15,
+              "note": "当前单次月卡价（2026 年会员调研）",
+              "sourceUrl": "http://mp.weixin.qq.com/s?__biz=MzE5OTIyMTgwMw==&mid=2247483670&idx=1&sn=53fa564ad7c8350e24de71ed25e92098"
+            }
           ]
         },
         {
@@ -637,19 +985,64 @@
           "lastChecked": "2026-12-15",
           "confidence": "medium",
           "history": [
-            { "date": "2026-12-15", "price": 45, "note": "当前单次季卡价（2026 年会员调研）", "sourceUrl": "http://mp.weixin.qq.com/s?__biz=MzE5OTIyMTgwMw==&mid=2247483670&idx=1&sn=53fa564ad7c8350e24de71ed25e92098" }
+            {
+              "date": "2026-12-15",
+              "price": 45,
+              "note": "当前单次季卡价（2026 年会员调研）",
+              "sourceUrl": "http://mp.weixin.qq.com/s?__biz=MzE5OTIyMTgwMw==&mid=2247483670&idx=1&sn=53fa564ad7c8350e24de71ed25e92098"
+            }
           ]
         }
       ],
       "sources": [
-        { "url": "https://apps.apple.com/cn/app/id768082524", "title": "中国区 App Store：叮咚买菜（官方介绍“绿卡会员”权益）", "type": "appstore", "accessedAt": "2026-12-15" },
-        { "url": "http://mp.weixin.qq.com/s?__biz=MzE5OTIyMTgwMw==&mid=2247483670&idx=1&sn=53fa564ad7c8350e24de71ed25e92098", "title": "会员调研：从预制菜争议看生鲜电商的会员运营之道（2026；含绿卡价格表与喜马拉雅联合会员）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://www.xiaohongshu.com/discovery/item/69bc0a940000000021004a51", "title": "小红书：绿卡 App 页面 88/9.9/30（划线168/20/50）（2026-03）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://www.xiaohongshu.com/discovery/item/6a4fad90000000001003e928", "title": "小红书：绿卡续费页“到期按88元/年自动续费”（2026-06）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://www.xiaohongshu.com/discovery/item/6a657dbd000000000f03cf36", "title": "小红书：原价108元/年，骑手专享价88元/年并赠2个月会员与30元券（2026-07）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://www.xiaohongshu.com/discovery/item/69e87bf5000000001b023197", "title": "小红书：活动期连续包年50元（划线168元）、连续包季30元（2026-04）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://www.xiaohongshu.com/discovery/item/6a4641980000000011007898", "title": "小红书：连续包年78元（划线168元）并赠30元券与60天会员（2026-06）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://www.digitaling.com/articles/402017.html", "title": "数英：叮咚买菜会员体系（连续包年88元、年卡108元、连续包季30元；历史资料）", "type": "other", "accessedAt": "2026-12-15" }
+        {
+          "url": "https://apps.apple.com/cn/app/id768082524",
+          "title": "中国区 App Store：叮咚买菜（官方介绍“绿卡会员”权益）",
+          "type": "appstore",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "http://mp.weixin.qq.com/s?__biz=MzE5OTIyMTgwMw==&mid=2247483670&idx=1&sn=53fa564ad7c8350e24de71ed25e92098",
+          "title": "会员调研：从预制菜争议看生鲜电商的会员运营之道（2026；含绿卡价格表与喜马拉雅联合会员）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/69bc0a940000000021004a51",
+          "title": "小红书：绿卡 App 页面 88/9.9/30（划线168/20/50）（2026-03）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/6a4fad90000000001003e928",
+          "title": "小红书：绿卡续费页“到期按88元/年自动续费”（2026-06）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/6a657dbd000000000f03cf36",
+          "title": "小红书：原价108元/年，骑手专享价88元/年并赠2个月会员与30元券（2026-07）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/69e87bf5000000001b023197",
+          "title": "小红书：活动期连续包年50元（划线168元）、连续包季30元（2026-04）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/6a4641980000000011007898",
+          "title": "小红书：连续包年78元（划线168元）并赠30元券与60天会员（2026-06）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.digitaling.com/articles/402017.html",
+          "title": "数英：叮咚买菜会员体系（连续包年88元、年卡108元、连续包季30元；历史资料）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        }
       ],
       "changes": [
         {
@@ -681,14 +1074,18 @@
       "name": "同程旅行",
       "englishName": "Tongcheng Travel",
       "developer": "同程网络科技股份有限公司",
-      "category": "life",
+      "category": "travel",
       "subcategory": "在线旅行",
       "tagline": "黑鲸会员与出行特权",
       "description": "同程旅行是在线旅行平台。黑鲸会员为付费会籍，覆盖机票、酒店、火车票、打车、机场/高铁贵宾厅、快速安检、抢票加速等出行权益；黑鲸会员权益限本人实名使用。",
       "officialUrl": "https://www.ly.com/",
       "officialPriceUrl": "https://wx.17u.cn/blackwhale/out-h5/blackout.html",
       "appStoreUrl": "https://apps.apple.com/cn/app/id475966832",
-      "tags": ["黑鲸会员", "出行权益", "贵宾厅"],
+      "tags": [
+        "黑鲸会员",
+        "出行权益",
+        "贵宾厅"
+      ],
       "highlights": [
         "机场贵宾厅 1 次、高铁贵宾厅 2 次",
         "火车票/机票/酒店/打车/门票立减券",
@@ -718,7 +1115,12 @@
           "lastChecked": "2026-12-15",
           "confidence": "high",
           "history": [
-            { "date": "2026-12-15", "price": 129, "note": "官方活动页当前价（划线429元）", "sourceUrl": "https://wx.17u.cn/blackwhale/out-h5/blackout.html" }
+            {
+              "date": "2026-12-15",
+              "price": 129,
+              "note": "官方活动页当前价（划线429元）",
+              "sourceUrl": "https://wx.17u.cn/blackwhale/out-h5/blackout.html"
+            }
           ]
         },
         {
@@ -741,9 +1143,24 @@
           "lastChecked": "2026-12-15",
           "confidence": "medium",
           "history": [
-            { "date": "2026-01-28", "price": 1, "note": "黑鲸体验会员活动价 1 元/月（用户晒单）", "sourceUrl": "https://www.xiaohongshu.com/discovery/item/696c8364000000000a031368" },
-            { "date": "2026-05-02", "price": 20, "note": "用户投诉：下单页默认勾选黑鲸月卡 20 元", "sourceUrl": "https://tousu.sina.com.cn/complaint/view/17396689810?sld=0c6e735d4cf9b110f2b07ec21400c51b" },
-            { "date": "2026-12-15", "price": 20, "note": "当前月卡价（投诉口径）", "sourceUrl": "https://tousu.sina.com.cn/complaint/view/17396689810?sld=0c6e735d4cf9b110f2b07ec21400c51b" }
+            {
+              "date": "2026-01-28",
+              "price": 1,
+              "note": "黑鲸体验会员活动价 1 元/月（用户晒单）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/696c8364000000000a031368"
+            },
+            {
+              "date": "2026-05-02",
+              "price": 20,
+              "note": "用户投诉：下单页默认勾选黑鲸月卡 20 元",
+              "sourceUrl": "https://tousu.sina.com.cn/complaint/view/17396689810?sld=0c6e735d4cf9b110f2b07ec21400c51b"
+            },
+            {
+              "date": "2026-12-15",
+              "price": 20,
+              "note": "当前月卡价（投诉口径）",
+              "sourceUrl": "https://tousu.sina.com.cn/complaint/view/17396689810?sld=0c6e735d4cf9b110f2b07ec21400c51b"
+            }
           ]
         },
         {
@@ -766,21 +1183,76 @@
           "lastChecked": "2026-12-15",
           "confidence": "low",
           "history": [
-            { "date": "2026-03-24", "price": 99, "note": "用户晒单：5人团价99元、单人228元", "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69b95531000000001a030b21" },
-            { "date": "2026-04-20", "price": 129, "note": "用户晒单：129元购联名年卡（N选1）", "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69dc1ecf000000001a034f66" },
-            { "date": "2026-12-15", "price": 129, "note": "当前联名年卡档位价", "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69dc1ecf000000001a034f66" }
+            {
+              "date": "2026-03-24",
+              "price": 99,
+              "note": "用户晒单：5人团价99元、单人228元",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69b95531000000001a030b21"
+            },
+            {
+              "date": "2026-04-20",
+              "price": 129,
+              "note": "用户晒单：129元购联名年卡（N选1）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69dc1ecf000000001a034f66"
+            },
+            {
+              "date": "2026-12-15",
+              "price": 129,
+              "note": "当前联名年卡档位价",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69dc1ecf000000001a034f66"
+            }
           ]
         }
       ],
       "sources": [
-        { "url": "https://wx.17u.cn/blackwhale/out-h5/blackout.html", "title": "同程旅行黑鲸会员官方活动页（渲染后显示 129 元/年、划线 429 元/年及 17 项权益）", "type": "official", "accessedAt": "2026-12-15" },
-        { "url": "https://tousu.sina.com.cn/complaint/view/17396689810?sld=0c6e735d4cf9b110f2b07ec21400c51b", "title": "黑猫投诉：2026-05-02 下单默认勾选黑鲸月卡 20 元", "type": "news", "accessedAt": "2026-12-15" },
-        { "url": "https://www.xiaohongshu.com/discovery/item/696c8364000000000a031368", "title": "小红书：同程黑鲸体验会员 1 元/月（2026-01）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://www.xiaohongshu.com/discovery/item/69dc1ecf000000001a034f66", "title": "小红书：黑鲸联名卡 129 元购联名年卡 N 选 1（2026-04）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://www.xiaohongshu.com/discovery/item/69b95531000000001a030b21", "title": "小红书：黑鲸联名年卡 5 人团 99 元、单人 228 元（2026-03）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://tousu.sina.com.cn/complaint/view/17398675110?sld=e4b5858c78a849fd17eb81864f89605d", "title": "黑猫投诉：2026-05-08 黑鲸年卡 148 元/109 元并赠腾讯视频月卡", "type": "news", "accessedAt": "2026-12-15" },
-        { "url": "https://www.xiaohongshu.com/discovery/item/69e0d58300000000220298f3", "title": "小红书：同程千人团 19.9 元开黑鲸年卡（页面称原价199元）（2026-04）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "http://m.manmanbuy.com/d.aspx?id=8380280", "title": "慢慢买：同程旅行学生卡 2.99 元办 1 年黑鲸（2025-04；历史活动）", "type": "other", "accessedAt": "2026-12-15" }
+        {
+          "url": "https://wx.17u.cn/blackwhale/out-h5/blackout.html",
+          "title": "同程旅行黑鲸会员官方活动页（渲染后显示 129 元/年、划线 429 元/年及 17 项权益）",
+          "type": "official",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://tousu.sina.com.cn/complaint/view/17396689810?sld=0c6e735d4cf9b110f2b07ec21400c51b",
+          "title": "黑猫投诉：2026-05-02 下单默认勾选黑鲸月卡 20 元",
+          "type": "news",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/696c8364000000000a031368",
+          "title": "小红书：同程黑鲸体验会员 1 元/月（2026-01）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/69dc1ecf000000001a034f66",
+          "title": "小红书：黑鲸联名卡 129 元购联名年卡 N 选 1（2026-04）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/69b95531000000001a030b21",
+          "title": "小红书：黑鲸联名年卡 5 人团 99 元、单人 228 元（2026-03）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://tousu.sina.com.cn/complaint/view/17398675110?sld=e4b5858c78a849fd17eb81864f89605d",
+          "title": "黑猫投诉：2026-05-08 黑鲸年卡 148 元/109 元并赠腾讯视频月卡",
+          "type": "news",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/69e0d58300000000220298f3",
+          "title": "小红书：同程千人团 19.9 元开黑鲸年卡（页面称原价199元）（2026-04）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "http://m.manmanbuy.com/d.aspx?id=8380280",
+          "title": "慢慢买：同程旅行学生卡 2.99 元办 1 年黑鲸（2025-04；历史活动）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        }
       ],
       "changes": [
         {
@@ -802,14 +1274,18 @@
       "name": "飞猪",
       "englishName": "Fliggy",
       "developer": "杭州淘美航空服务有限公司",
-      "category": "life",
+      "category": "travel",
       "subcategory": "在线旅行",
       "tagline": "F会员成长体系与飞猪省钱卡",
       "description": "飞猪是阿里巴巴旗下旅行平台。飞猪会员 F1-F6 为免费成长体系，按定级里程升级；付费产品为“飞猪省钱卡”，另有不定期“188 元直升 F4 会员”限时活动。",
       "officialUrl": "https://www.fliggy.com/",
       "officialPriceUrl": "https://www.fliggy.com/",
       "appStoreUrl": "https://apps.apple.com/cn/app/id453691481",
-      "tags": ["F会员", "省钱卡", "旅行权益"],
+      "tags": [
+        "F会员",
+        "省钱卡",
+        "旅行权益"
+      ],
       "highlights": [
         "F1-F6 免费成长体系，注册即 F1，F4 需 3000 定级里程并实名",
         "F4/F5/F6 与 88VIP 享国内机票退票手续费 88 折补贴（2026-09 起）",
@@ -839,9 +1315,24 @@
           "lastChecked": "2026-12-15",
           "confidence": "low",
           "history": [
-            { "date": "2023-08-02", "price": 29.9, "note": "用户页面：自动续期 29.9 元、单次不续 32.9 元", "sourceUrl": "https://www.xiaohongshu.com/discovery/item/64dce52e000000001701a4fb" },
-            { "date": "2024-01-06", "price": 29.99, "note": "用户订单：省钱卡 29.99 元/365 天", "sourceUrl": "https://www.xiaohongshu.com/discovery/item/65a8e13c0000000028027f3f" },
-            { "date": "2026-12-15", "price": 29.9, "note": "当前连续包年价", "sourceUrl": "https://www.xiaohongshu.com/discovery/item/65a8e13c0000000028027f3f" }
+            {
+              "date": "2023-08-02",
+              "price": 29.9,
+              "note": "用户页面：自动续期 29.9 元、单次不续 32.9 元",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/64dce52e000000001701a4fb"
+            },
+            {
+              "date": "2024-01-06",
+              "price": 29.99,
+              "note": "用户订单：省钱卡 29.99 元/365 天",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/65a8e13c0000000028027f3f"
+            },
+            {
+              "date": "2026-12-15",
+              "price": 29.9,
+              "note": "当前连续包年价",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/65a8e13c0000000028027f3f"
+            }
           ]
         },
         {
@@ -864,8 +1355,18 @@
           "lastChecked": "2026-12-15",
           "confidence": "low",
           "history": [
-            { "date": "2023-08-02", "price": 32.9, "note": "用户页面：单次不续 32.9 元", "sourceUrl": "https://www.xiaohongshu.com/discovery/item/64dce52e000000001701a4fb" },
-            { "date": "2026-12-15", "price": 32.9, "note": "当前单次年卡价（历史页面沿用）", "sourceUrl": "https://www.xiaohongshu.com/discovery/item/64dce52e000000001701a4fb" }
+            {
+              "date": "2023-08-02",
+              "price": 32.9,
+              "note": "用户页面：单次不续 32.9 元",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/64dce52e000000001701a4fb"
+            },
+            {
+              "date": "2026-12-15",
+              "price": 32.9,
+              "note": "当前单次年卡价（历史页面沿用）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/64dce52e000000001701a4fb"
+            }
           ]
         },
         {
@@ -888,25 +1389,100 @@
           "lastChecked": "2026-12-15",
           "confidence": "medium",
           "history": [
-            { "date": "2026-11-10", "price": 8, "note": "用户反馈：88VIP 权益内飞猪省钱卡 8 元", "sourceUrl": "https://ngabbs.com/read.php?tid=47891114" },
-            { "date": "2026-12-15", "price": 8, "note": "当前 88VIP 优享价（用户口径）", "sourceUrl": "https://ngabbs.com/read.php?tid=47891114" }
+            {
+              "date": "2026-11-10",
+              "price": 8,
+              "note": "用户反馈：88VIP 权益内飞猪省钱卡 8 元",
+              "sourceUrl": "https://ngabbs.com/read.php?tid=47891114"
+            },
+            {
+              "date": "2026-12-15",
+              "price": 8,
+              "note": "当前 88VIP 优享价（用户口径）",
+              "sourceUrl": "https://ngabbs.com/read.php?tid=47891114"
+            }
           ]
         }
       ],
       "sources": [
-        { "url": "https://apps.apple.com/cn/app/id453691481", "title": "中国区 App Store：飞猪旅行", "type": "appstore", "accessedAt": "2026-12-15" },
-        { "url": "https://www.fliggy.com/", "title": "飞猪官网", "type": "official", "accessedAt": "2026-12-15" },
-        { "url": "https://baike.baidu.com/item/%E9%A3%9E%E7%8C%AA%E4%BC%9A%E5%91%98/22791378", "title": "百度百科：飞猪会员（F1-F6 等级与定级里程）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://m.36kr.com/newsflashes/3986888421866505", "title": "36氪：飞猪 F4/F5/F6 及 88VIP 国内机票退票手续费 88 折补贴（2026-09-17）", "type": "news", "accessedAt": "2026-12-15" },
-        { "url": "http://mp.weixin.qq.com/s?__biz=MzIyMDM0OTIzNg==&mid=2247522236&idx=1&sn=a7acf1394a199d319d0053b422ed0ea3", "title": "微信公众号：飞猪 88VIP 挑战/体验 F4 活动（2026-05）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://www.xiaohongshu.com/discovery/item/65a8e13c0000000028027f3f", "title": "小红书：省钱卡 29.99 元/365 天订单（2024-01）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://www.xiaohongshu.com/discovery/item/64dce52e000000001701a4fb", "title": "小红书：省钱卡自动续期 29.9 元、单次不续 32.9 元（2023-08）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://tousu.sina.com.cn/complaint/view/17371614409/", "title": "黑猫投诉：2024-02 飞猪省钱卡默认自动续费 29 元", "type": "news", "accessedAt": "2026-12-15" },
-        { "url": "http://mp.weixin.qq.com/s?__biz=MzkwNDI4NjQxMA==&mid=2247505685&idx=2&sn=731c9b3a9fc9847bc1c20eaebf8c37e1", "title": "微信公众号：付费会员案例·飞猪省钱卡（28.9元/年、88VIP优享版）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://ngabbs.com/read.php?tid=47891114", "title": "NGA：88VIP 权益内飞猪省钱卡 8 元（2026-11-10）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://www.xiaohongshu.com/discovery/item/6a69b819000000000301d564", "title": "小红书：88VIP 权益清单含飞猪省钱卡（2026-07）", "type": "other", "accessedAt": "2026-12-15" },
-        { "url": "https://sd.tousu.sina.com.cn/complaint/view/17401606367?sld=5418bd6780e881f5ef64717277c7c2e3", "title": "黑猫投诉：2025-09-02 以 188 元购买飞猪 F4 会员会籍（2026-09-15 投诉）", "type": "news", "accessedAt": "2026-12-15" },
-        { "url": "https://www.xiaohongshu.com/discovery/item/68bab82d000000001d035266", "title": "小红书：188 元限时直升 F4 会员，有效期1年赠888里程（2025-08）", "type": "other", "accessedAt": "2026-12-15" }
+        {
+          "url": "https://apps.apple.com/cn/app/id453691481",
+          "title": "中国区 App Store：飞猪旅行",
+          "type": "appstore",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.fliggy.com/",
+          "title": "飞猪官网",
+          "type": "official",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://baike.baidu.com/item/%E9%A3%9E%E7%8C%AA%E4%BC%9A%E5%91%98/22791378",
+          "title": "百度百科：飞猪会员（F1-F6 等级与定级里程）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://m.36kr.com/newsflashes/3986888421866505",
+          "title": "36氪：飞猪 F4/F5/F6 及 88VIP 国内机票退票手续费 88 折补贴（2026-09-17）",
+          "type": "news",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "http://mp.weixin.qq.com/s?__biz=MzIyMDM0OTIzNg==&mid=2247522236&idx=1&sn=a7acf1394a199d319d0053b422ed0ea3",
+          "title": "微信公众号：飞猪 88VIP 挑战/体验 F4 活动（2026-05）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/65a8e13c0000000028027f3f",
+          "title": "小红书：省钱卡 29.99 元/365 天订单（2024-01）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/64dce52e000000001701a4fb",
+          "title": "小红书：省钱卡自动续期 29.9 元、单次不续 32.9 元（2023-08）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://tousu.sina.com.cn/complaint/view/17371614409/",
+          "title": "黑猫投诉：2024-02 飞猪省钱卡默认自动续费 29 元",
+          "type": "news",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "http://mp.weixin.qq.com/s?__biz=MzkwNDI4NjQxMA==&mid=2247505685&idx=2&sn=731c9b3a9fc9847bc1c20eaebf8c37e1",
+          "title": "微信公众号：付费会员案例·飞猪省钱卡（28.9元/年、88VIP优享版）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://ngabbs.com/read.php?tid=47891114",
+          "title": "NGA：88VIP 权益内飞猪省钱卡 8 元（2026-11-10）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/6a69b819000000000301d564",
+          "title": "小红书：88VIP 权益清单含飞猪省钱卡（2026-07）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://sd.tousu.sina.com.cn/complaint/view/17401606367?sld=5418bd6780e881f5ef64717277c7c2e3",
+          "title": "黑猫投诉：2025-09-02 以 188 元购买飞猪 F4 会员会籍（2026-09-15 投诉）",
+          "type": "news",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/68bab82d000000001d035266",
+          "title": "小红书：188 元限时直升 F4 会员，有效期1年赠888里程（2025-08）",
+          "type": "other",
+          "accessedAt": "2026-12-15"
+        }
       ],
       "changes": [
         {

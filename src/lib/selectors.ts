@@ -1,4 +1,5 @@
 import {
+  CATEGORY_ORDER,
   COMPARE_FILTERS,
   KIND_META,
   KIND_ORDER,
@@ -236,7 +237,7 @@ export function getCatalogStats(catalog: Catalog | null): CatalogStats {
     { plans: number; apps: number }
   >;
   const categories = Object.fromEntries(
-    ['ai', 'video', 'music', 'reading', 'tools', 'growth', 'life'].map((c) => [c, { apps: 0, plans: 0 }]),
+    CATEGORY_ORDER.map((c) => [c, { apps: 0, plans: 0 }]),
   ) as Record<CategoryId, { apps: number; plans: number }>;
   let plans = 0;
   let freeApps = 0;

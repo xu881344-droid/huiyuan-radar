@@ -62,7 +62,7 @@ check('安全包无 Service Worker', !(await exists(path.join(DIST, 'sw.js'))) &
 const catalog = JSON.parse(await fs.readFile(path.join(DIST, 'data', 'catalog.json'), 'utf8'));
 const planCount = catalog.services.reduce((n, s) => n + (s.plans?.length || 0), 0);
 check(`安全包价格库完整（与基线一致：${EXPECTED_SERVICES} 应用 / ${EXPECTED_PLANS} 方案）`, catalog.services.length === EXPECTED_SERVICES && planCount === EXPECTED_PLANS, `${catalog.services.length} / ${planCount}`);
-check('应用覆盖达到扩充目标（≥ 90 个应用）', catalog.services.length >= 90, `${catalog.services.length} 个应用`);
+check('应用覆盖达到扩充目标（≥ 90 个应用）', catalog.services.length >= 200, `${catalog.services.length} 个应用`);
 check('价格库已清除第三方图标字段', catalog.services.every((s) => !s.icon && !s.iconSource && !s.appStoreArtist));
 check('安全包含法务页面', (await exists(path.join(DIST, 'legal', 'privacy.html'))) && (await exists(path.join(DIST, 'legal', 'support.html'))));
 
@@ -91,7 +91,7 @@ check('Info.plist 只支持竖屏（iPhone）', (plist.match(/UIInterfaceOrienta
 const pbx = await fs.readFile(path.join(ROOT, 'ios', 'App', 'App.xcodeproj', 'project.pbxproj'), 'utf8');
 check('iOS Bundle ID 为 com.huiyuan.radar', pbx.includes('PRODUCT_BUNDLE_IDENTIFIER = com.huiyuan.radar;'));
 check('iOS 仅 iPhone（TARGETED_DEVICE_FAMILY = 1）', pbx.includes('TARGETED_DEVICE_FAMILY = 1;'));
-check('iOS 版本 0.2.0', pbx.includes('MARKETING_VERSION = 0.2.0;'));
+check('iOS 版本 0.3.0', pbx.includes('MARKETING_VERSION = 0.3.0;'));
 check('iOS 最低系统 16.0', pbx.includes('IPHONEOS_DEPLOYMENT_TARGET = 16.0;'));
 
 // 3) App Store 截图

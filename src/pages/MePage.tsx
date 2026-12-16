@@ -105,7 +105,7 @@ export function MePage() {
           <h1 className="page-title">我的</h1>
           <p className="page-subtitle">价格观察台、提醒与数据说明</p>
         </div>
-        <span className="version-chip">V0.2</span>
+        <span className="version-chip">V0.3</span>
       </div>
 
       <section className="profile-card" aria-label="我的价格观察">
@@ -379,7 +379,7 @@ export function MePage() {
       <footer className="me-footer">
         <BrandMark link={false} size={26} />
         <p className="me-footer__tag">国产应用会员价格与关注清单</p>
-        <p className="me-footer__meta">V0.2 · 价格库 {stats.apps} 个应用 / {stats.plans} 个方案</p>
+        <p className="me-footer__meta">V0.3 · 价格库 {stats.apps} 个应用 / {stats.plans} 个方案</p>
         <p className="me-footer__legal">
           应用名称与图标来自各官方渠道及公开 App Store 信息，版权归各自开发者所有。本应用仅用于价格信息展示，不构成购买建议。
         </p>

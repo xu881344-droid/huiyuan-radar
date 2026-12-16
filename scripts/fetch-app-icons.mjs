@@ -137,6 +137,25 @@ const APPS = [
   { id: 'xiaoxiang', query: '小象超市', expect: /小象/ },
 ];
 
+// 自动把 catalog 里新增（尚未写入 APPS 清单）的应用加入抓取队列：
+// 优先用 appStoreUrl 中的 App Store ID 精确 lookup，其次按名称搜索。
+const knownIds = new Set(APPS.map((a) => a.id));
+try {
+  const catalog = JSON.parse(await fs.readFile(path.join(ROOT, 'src', 'data', 'catalog.json'), 'utf8'));
+  for (const service of catalog.services ?? []) {
+    if (knownIds.has(service.id)) continue;
+    const hit = /\/id(\d+)/.exec(String(service.appStoreUrl || ''));
+    if (hit) {
+      APPS.push({ id: service.id, query: service.name, expect: null, appId: Number(hit[1]), auto: true });
+    } else {
+      const escaped = String(service.name || service.id).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      APPS.push({ id: service.id, query: service.name || service.id, expect: new RegExp(escaped), auto: true });
+    }
+  }
+} catch {
+  // catalog 尚不存在时只使用手工清单
+}
+
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function searchApp(app) {
@@ -235,7 +254,7 @@ async function main() {
       report.push({
         id: app.id,
         query: app.query,
-        match: isMatch ? 'exact-ish' : 'FALLBACK',
+        match: app.appId ? 'by-id' : isMatch ? 'exact-ish' : 'FALLBACK',
         chosen: selected.trackName,
         artist: selected.artistName,
         alternatives: results.slice(0, 3).map((r) => `${r.trackName} / ${r.artistName}`),
