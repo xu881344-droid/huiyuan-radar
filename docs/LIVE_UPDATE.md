@@ -326,7 +326,9 @@ node scripts/qa-live.mjs --port=4188    # 主测试端口（默认即 4188）
 node scripts/refresh-prices.mjs --max-pages=8 --delay=500 --app-delay=100
 ```
 
-**最终实测（2026-12-16，写入 `live-data/`）**：81 个 App Store App 全部成功（0 失败）；**363 个可自动核验方案中 314 个高置信命中（86.5%），49 个未匹配，0 个失败**；全库 584 个方案中自动核验覆盖 **53.8%**（其余 218 个官网/媒体/联合会员等保持人工复核；另有 3 个非 CN storefront 方案跳过）。
+**18:39 离线重建（即 APK / App Store 截图的构建基线）**：81 个 App Store App 全部成功（0 失败）；**363 个可自动核验方案中 314 个高置信命中（86.5%），49 个未匹配，0 个失败**；全库 584 个方案中自动核验覆盖 **53.8%**（其余 218 个官网/媒体/联合会员等保持人工复核；另有 3 个非 CN storefront 方案跳过）。
+
+**22:04 在线自动核验（修复 `--no-startup-refresh` 排程后的真实自动运行；桌面服务当前数据）**：81/81 成功；**318/363 命中（87.6%），45 个未匹配，0 失败**；全库覆盖 **54.4%**；新增 2 个调价（快影会员 连续包年 88→128；扇贝大会员 年卡 248→348，App Store 当前为「双11」活动 SKU，已在 note 警示以购买页为准）；累计 15 个调价、`liveVersion=3`，下一轮已排程 22:34。APK/App Store 截图仍为 18:39 构建快照（314/363）。
 
 **执行过程（如实记录）**：
 
@@ -342,7 +344,7 @@ node scripts/refresh-prices.mjs --max-pages=8 --delay=500 --app-delay=100
    - 另修复：扇贝大会员年卡曾误配 `words_bigvip_365`（¥348）→ 现为 `words_bigvip`（扇贝大会员 ¥248），**保持 248**；乐视乐次元月卡曾因 Stage C 误配特价 SKU ¥13 → 现记未匹配、**保持 19**。
 3. **用缓存离线重算并重建 live-data**（`node scripts/refresh-prices.mjs --offline --seed=src/data/catalog.json --interval=30`）：从基线 + `cache/appstore/` + `mapping.overrides.json` 重新生成 `catalog.json`/`live-state.json`/`price-history.json`/`mapping.json`；错误变更全部回滚，`history` 与 `price-history` 与最终价格一致（13 条事件，仅价格变化方案各追加 1 条），`liveVersion=1`、`priceChangedAt` 写入。
 
-**最终 changed 列表（13 个；均经人工复核/可解释，history/price-history 各 13 条）**：
+**构建基线 changed 列表（18:39，13 个；均经人工复核/可解释；22:04 在线运行另新增 2 个，见上）**：
 
 | # | 方案 | 基线 → 当前 | 匹配到的 App Store 商品 / offerName |
 | --- | --- | --- | --- |
@@ -360,7 +362,7 @@ node scripts/refresh-prices.mjs --max-pages=8 --delay=500 --app-delay=100
 | 12 | kuaiying-svip-auto-year 快影SVIP 连续包年 | 108 → 109 | 快影SVIP（年度）`ky.subs.svip01.y1.first89.v1` |
 | 13 | keep-ai-auto-month Keep超级AI会员 连续包月 | 68 → 60 | 超级 AI 会员连包月 `com.gotokeep.monthly.AIprime` |
 
-**未匹配 49 个（按原因）**：`low-confidence` 28、`ambiguous` 13、`price-multiple` 5、`cycle-mismatch` 3、`failed` 0。高频原因：商品名与方案档位/权益不一致（如石墨文档「会员」对应 API「超级会员」、百度网盘「普通会员」多 SKU、Keep AI 年卡 API 无对应年付商品）、多 SKU 同价/同名（如懒人听书、印象笔记、QQ阅读、百度文库 18 元档）、8 页截断（剪映即梦联合、Keep AI 年卡等）。全部保留基线价，清单见 `live-data/live-state.json` 的 `unmatchedPlans`。
+**未匹配（18:39 构建基线 49 个 / 22:04 最新 45 个，按原因）**：`low-confidence`、`ambiguous`、`price-multiple`、`cycle-mismatch`；`failed` 0。高频原因：商品名与方案档位/权益不一致（如石墨文档「会员」对应 API「超级会员」、百度网盘「普通会员」多 SKU、Keep AI 年卡 API 无对应年付商品）、多 SKU 同价/同名（如懒人听书、印象笔记、QQ阅读、百度文库 18 元档）、8 页截断（剪映即梦联合、Keep AI 年卡等）。全部保留基线价，清单见 `live-data/live-state.json` 的 `unmatchedPlans`。
 
 **人工 override（`live-data/mapping.overrides.json`，最终 7 条，均已核对 offerName）**：icourse163-exam-4year、daily-english-vip-2year、eudic-ai-2year、zhangyue-year、migu-music-migu-tianlai-vip-year、aliyun-drive-aliyun-svip-month、aliyun-drive-aliyun-svip-year（见文件）。
 
@@ -393,7 +395,7 @@ node scripts/refresh-prices.mjs --max-pages=8 --delay=500 --app-delay=100
 2. **非 CN storefront 不自动改写**：`/tw/`、`/sk/` 等 3 个方案被跳过；如需自动核验应改用对应地区 API 或手动改 sourceUrl。
 3. **促销/首购不自动改写**：`kind=promo`、首购/首月价不做价格更新；App Store 的 `discounts`（intro offer）不参与取价，因此“新用户首月价”类方案可能记 `unmatched` 或保持人工值。另一方面，App Store 商品的**常规价本身可能处于渠道活动期**（如微信读书 30 天卡当前 ¥6、90 天卡 ¥18，fanqie 部分 SKU 名称自带价格），自动价会如实记录当前渠道价并在 `note` 标注「可能为活动价，以购买页为准」；若活动结束/恢复，下一次核验会记录新的变化。
 4. **API 限流与页面截断**：Apple 网页 API 会返回 429；脚本重试/退避后仍失败的 App 记 `failedApps` 并保留旧价；`--max-pages` 截断可能导致深页商品未匹配（如 10.3 中剪映即梦联合、Keep AI 年卡）；不同 App 内购数量差异大（几十到上百项）。
-5. **匹配保守性**：名称泛化（只叫“连续包月”）、同价多档（如普通/白金同价）、促销变体等场景可能无法高置信匹配而保留旧价（最终 49/363 未匹配）；首次运行若基线价已过期可能错过映射（随后通过名称/映射/持久化逐步收敛）。已加入显式时长守卫（4年/2年/1年/半年等）、周期识别补全（单月/单年/单季等）、价格不一致需强证据、促销/COHORT 降权、Stage C 学习限制；仍无法确定时用 `mapping.overrides.json` 人工指定 `offerName`，或在 `live-data/mapping.json` 中核对映射。实测中曾出现的 7 处错配均已回滚并通过 override/守卫修正（见 10.3），错误变更未保留在 `price-history.json`。
+5. **匹配保守性**：名称泛化（只叫“连续包月”）、同价多档（如普通/白金同价）、促销变体等场景可能无法高置信匹配而保留旧价（18:39 构建基线 49/363，22:04 最新 45/363 未匹配）；首次运行若基线价已过期可能错过映射（随后通过名称/映射/持久化逐步收敛）。已加入显式时长守卫（4年/2年/1年/半年等）、周期识别补全（单月/单年/单季等）、价格不一致需强证据、促销/COHORT 降权、Stage C 学习限制；仍无法确定时用 `mapping.overrides.json` 人工指定 `offerName`，或在 `live-data/mapping.json` 中核对映射。实测中曾出现的 7 处错配均已回滚并通过 override/守卫修正（见 10.3），错误变更未保留在 `price-history.json`；App Store 当前无常规年卡、仅有活动 SKU 的方案（如扇贝双11 ¥348）会在 note 中提示活动价口径。
 6. **取价语义**：取 API 返回的当前常规价（不取 intro/首购 `discounts`）；但 App Store 商品本身可能是渠道活动价或多价位 SKU（如微信读书 30 天 ¥6、90 天 ¥18；fanqie 部分 SKU 名称自带价格），此类当前价会被如实记录并在 `note` 标注「可能为活动价，以购买页为准」。App Store 实际结算价还可能因账号、首购资格、活动、地区、AB 实验不同；`listPrice` 仍主要来自人工基线（仅做失效/同步处理），不保证与 App Store 展示的“原价”完全一致。若业务只希望展示标准价，可将对应方案记入人工复核或用 `mapping.overrides.json` 指定常规 SKU。
 7. **日期粒度**：`plan.lastChecked` 为本地日期（YYYY-MM-DD），`autoCheckedAt` 为 ISO 时间；`plan.history` 与 `price-history.json` 以价格变化为事件，不记录每日未变化的价格点；客户端本机价格记录仍按“关注方案价格变化”追加。
 8. **`service.lastChecked` 不自动更新，但 Home/Me 已展示实时状态**：页面“本页价格核验于”仍为人工核验日期；自动核验时间在 `plan.autoCheckedAt` 与 `live-state`/`catalog.meta.liveCoverage` 中。项目负责人已在 `HomePage` 增加「自动更新中（SSE/轮询）」、在 `MePage` 增加实时服务连接状态、下次自动检查时间、客户端最近同步时间与「更新方式与实时性」说明（静态数据源时提示未连接实时服务）；`<html data-live-mode/data-live-sync-at/data-live-interval>` 仍保留供验收/排查，不再只是 data-live-*。

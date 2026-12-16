@@ -22,7 +22,7 @@
 
 - [x] 价格库：**109 个国产应用 / 584 个方案 / 7 类订阅**（新增 46 个应用、242 个方案）；详情页官方来源与核验日期。
 - [x] **天蓝色视觉改版**：全站设计令牌、Hero/关注/比价/我的深色卡片、桌面侧栏、法律页面、App 图标、Splash、Android/iOS 图标、App Store 三套截图（普通/安全/带标题）。
-- [x] **实时更新链路（本地版）**：`scripts/live-server.mjs` + `scripts/refresh-prices.mjs`；App Store 渠道价格定时自动核验（默认 30 分钟）、SSE/ETag/304、客户端 90 秒轮询+SSE、覆盖率与变更记录；官网活动价保持人工复核。全量实测：**81 个 App Store 应用全部成功；314/363 可自动核验方案命中（86.5%），49 个未匹配保留旧价，13 个调价；全库覆盖 53.8%（314/584）；218 个官网/活动价方案人工复核**；7 处错配经时长守卫/override 修正。
+- [x] **实时更新链路（本地版）**：`scripts/live-server.mjs` + `scripts/refresh-prices.mjs`；App Store 渠道价格定时自动核验（默认 30 分钟）、SSE/ETag/304、客户端 90 秒轮询+SSE、覆盖率与变更记录；官网活动价保持人工复核。实测：**81 个 App Store 应用全部成功**；构建快照 314/363（86.5%）、13 个调价；**最新在线核验 318/363（87.6%）、45 未匹配、累计 15 个调价、全库覆盖 54.4%（318/584）**；218 个官网/活动价方案人工复核；错误匹配经时长守卫/override 修正。
 - [x] 普通构建：PWA + Android APK（0.2.0，debug/release 测试包，debug 签名）+ 桌面快捷方式（启动实时服务）。
 - [x] **安全品牌模式**：`pnpm build:appstore` → `dist-appstore`；无第三方 App 图标、无 WebP、无外链按钮、无 Service Worker、无购买/开通文案。
 - [x] **iOS 工程**：`ios/`（Bundle ID `com.huiyuan.radar`、仅 iPhone、iOS 16+、版本 0.2.0 Build 2、自有天蓝色 AppIcon 与 Splash）；已同步安全包 Web 资源（`pnpm ios:appstore`）。
