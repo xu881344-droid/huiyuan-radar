@@ -1,0 +1,2810 @@
+{
+  "meta": {
+    "researchedAt": "2026-12-16",
+    "categories": [
+      "health"
+    ],
+    "notes": "本文件为“会员雷达”第三轮品类扩充 extra3-health 批次，覆盖健康/健身/医疗 15 个新应用、75 个周期会员/订阅方案（category 均为 health）。价格以 2026-12-16 中国区 App Store 内购列表（top-in-app-purchasables）与官方页面/官方订阅说明为准；App Store 内购通过 Apple 官方目录接口实时拉取。已跳过无公开周期会员或仅有单次问诊/服务的候选（大姨妈、春雨医生、京东健康、壹心理、简单心理、平安好医生等），并将已核验但时间不足未纳入的微医超级会员、好大夫在线小牛会员写入 notes 的 candidateGaps。Keep、薄荷健康为已有应用（将迁入 health），未重复收录。部分应用存在多档 A/B/活动 SKU 或产品页说明与内购价不一致（华为、美柚、悦跑圈、蜗牛睡眠、用药助手、每日瑜伽、Now冥想、潮汐等），已在 priceNote 与 notes 标注。"
+  },
+  "services": [
+    {
+      "id": "codoon",
+      "name": "咕咚",
+      "englishName": "Codoon",
+      "developer": "成都乐动信息技术有限公司",
+      "category": "health",
+      "subcategory": "跑步 / 健身训练",
+      "tagline": "跑步骑行健走与训练计划",
+      "description": "咕咚是覆盖跑步、骑行、健走、登山等运动记录与训练的综合运动健身应用，提供运动数据记录、马拉松赛事报名、训练课程与运动社区。咕咚会员涵盖个性训练计划、AI 配速兔子与语音教练、高级数据分析、跟练课程以及赛事报名优惠等权益。",
+      "officialUrl": "https://www.codoon.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id453480684",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id453480684",
+      "tags": [
+        "跑步",
+        "训练计划",
+        "马拉松"
+      ],
+      "highlights": [
+        "个性训练计划与 AI 配速兔子/语音教练",
+        "高级数据分析与全运动类型跟练课程",
+        "线下赛事报名特惠、装备测评优先权"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 产品页订阅说明（2026-12-16）：咕咚会员连续包月 ¥18/月、连续包季 ¥48/季、连续包年 ¥168/年；内购列表另见 ¥53/季、¥148/年等 SKU。连续包月部分 SKU 首月 ¥9，已按常规续费价 ¥18 收录。另有周卡 ¥6–8、月卡 ¥25、季卡 ¥68、年卡 ¥218、半年卡 ¥118、双年卡 ¥433、免广告/直播课/智能陪跑等独立 SKU，未全部单列；咕咚币为虚拟货币，不作为方案。",
+      "plans": [
+        {
+          "id": "codoon-auto-month",
+          "name": "咕咚会员 连续包月",
+          "tier": "咕咚会员",
+          "cycle": "month",
+          "price": 18,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方订阅说明 ¥18/月；部分 SKU 首月 ¥9。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id453480684",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 18,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id453480684"
+            }
+          ]
+        },
+        {
+          "id": "codoon-auto-quarter",
+          "name": "咕咚会员 连续包季",
+          "tier": "咕咚会员",
+          "cycle": "quarter",
+          "price": 48,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方订阅说明 ¥48/季；内购另见 ¥53/季 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id453480684",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 48,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id453480684"
+            }
+          ]
+        },
+        {
+          "id": "codoon-auto-year",
+          "name": "咕咚会员 连续包年",
+          "tier": "咕咚会员",
+          "cycle": "year",
+          "price": 168,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方订阅说明 ¥168/年；内购另见 ¥148/年 SKU。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id453480684",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 168,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id453480684"
+            }
+          ]
+        },
+        {
+          "id": "codoon-month",
+          "name": "咕咚会员 月卡",
+          "tier": "咕咚会员",
+          "cycle": "month",
+          "price": 25,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；内购另有 ¥16/¥18/¥20 等月卡 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id453480684",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 25,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id453480684"
+            }
+          ]
+        },
+        {
+          "id": "codoon-quarter",
+          "name": "咕咚会员 季卡",
+          "tier": "咕咚会员",
+          "cycle": "quarter",
+          "price": 68,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；内购另有 ¥53/¥59 等季卡 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id453480684",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 68,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id453480684"
+            }
+          ]
+        },
+        {
+          "id": "codoon-year",
+          "name": "咕咚会员 年卡",
+          "tier": "咕咚会员",
+          "cycle": "year",
+          "price": 218,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；内购另有 ¥128/¥148/¥188 等促销/活动年卡 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id453480684",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 218,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id453480684"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id453480684",
+          "title": "App Store 中国区 - 咕咚（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.codoon.com/",
+          "title": "咕咚官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "joyrun",
+      "name": "悦跑圈",
+      "englishName": "Joyrun",
+      "developer": "广州悦跑信息科技有限公司",
+      "category": "health",
+      "subcategory": "跑步 / 跑者社区",
+      "tagline": "跑步记录与跑者社区",
+      "description": "悦跑圈是面向跑者的跑步记录与社区应用，提供 GPS 跑步记录、线上马拉松、跑团社区、装备测评与赛事资讯。悦跑圈会员（JOY 会员）提供个性化语音包、专享商品折扣、外部联名卡、线上赛事等权益。",
+      "officialUrl": "https://www.joyrun.cn/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id881766160",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id881766160",
+      "tags": [
+        "跑步",
+        "线上马拉松",
+        "跑者社区"
+      ],
+      "highlights": [
+        "跑步数据记录与线上马拉松",
+        "会员专属语音包与专享商品折扣",
+        "外部联名卡与赛事权益（以官方说明为准）"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购（2026-12-16）：连续包月 ¥18（产品页订阅说明标示 ¥19/月，以 iAP 当前常规价 ¥18 收录）、连续包季 ¥58（首期优惠 ¥43）、连续包年 ¥218（首期优惠 ¥188）；非自动续费月度会员 ¥25、年度会员 ¥248（另有季度卡 ¥68）。另有悦跑圈×网易云音乐/优酷/同程联合会员（月卡 ¥25、季卡 ¥68、年卡 ¥158–¥178）与 ¥8 即燃月卡；悦钻石为虚拟道具，不收录。",
+      "plans": [
+        {
+          "id": "joyrun-auto-month",
+          "name": "悦跑圈会员 连续包月",
+          "tier": "悦跑圈会员",
+          "cycle": "month",
+          "price": 18,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "产品页订阅说明标示 ¥19/月，App Store 内购当前常规价为 ¥18/月。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id881766160",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 18,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id881766160"
+            }
+          ]
+        },
+        {
+          "id": "joyrun-auto-quarter",
+          "name": "悦跑圈会员 连续包季",
+          "tier": "悦跑圈会员",
+          "cycle": "quarter",
+          "price": 58,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "内购另含首期优惠 ¥43。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id881766160",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 58,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id881766160"
+            }
+          ]
+        },
+        {
+          "id": "joyrun-auto-year",
+          "name": "悦跑圈会员 连续包年",
+          "tier": "悦跑圈会员",
+          "cycle": "year",
+          "price": 218,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "内购另含首期优惠 ¥188。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id881766160",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 218,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id881766160"
+            }
+          ]
+        },
+        {
+          "id": "joyrun-month",
+          "name": "悦跑圈 月度会员",
+          "tier": "悦跑圈会员",
+          "cycle": "month",
+          "price": 25,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；内购另见季度卡 ¥68。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id881766160",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 25,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id881766160"
+            }
+          ]
+        },
+        {
+          "id": "joyrun-year",
+          "name": "悦跑圈 年度会员",
+          "tier": "悦跑圈会员",
+          "cycle": "year",
+          "price": 248,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；内购另见年度联合会员 ¥198 等 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id881766160",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 248,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id881766160"
+            }
+          ]
+        },
+        {
+          "id": "joyrun-wyy-bundle-year",
+          "name": "悦跑圈×网易云音乐 联合会员年卡",
+          "tier": "联合会员",
+          "cycle": "year",
+          "price": 178,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "bundle",
+          "audience": "同时需要跑步会员与音乐会员的用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "含悦跑圈会员服务与网易云音乐会员曲库、音质权益；另有优酷联名年卡 ¥158、同程联名年卡 ¥178，月/季联名卡 ¥25/¥68。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id881766160",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 178,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id881766160"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id881766160",
+          "title": "App Store 中国区 - 悦跑圈（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.joyrun.cn/",
+          "title": "悦跑圈官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "huawei-health",
+      "name": "华为运动健康",
+      "englishName": "Huawei Health",
+      "developer": "华为软件技术有限公司",
+      "category": "health",
+      "subcategory": "智能穿戴 / 运动健康",
+      "tagline": "穿戴数据与活力人生会员",
+      "description": "华为运动健康用于管理华为手表、手环等穿戴设备的运动与健康数据，提供运动记录、睡眠、心率等指标监测与训练课程。活力人生会员提供会员精品课程、智能减脂/训练计划、呼吸训练、助眠音乐、定制食谱、饮食分析与智能睡眠改善计划等权益。",
+      "officialUrl": "https://consumer.huawei.com/cn/support/content/zh-cn15838909/",
+      "officialPriceUrl": "https://consumer.huawei.com/cn/support/content/zh-cn15838909/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1325481372",
+      "tags": [
+        "智能穿戴",
+        "训练计划",
+        "睡眠改善"
+      ],
+      "highlights": [
+        "会员精品课程与智能减脂/训练计划",
+        "定制食谱、饮食分析与会员助眠音乐",
+        "智能睡眠改善计划与会员专属好礼"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "华为官方支持页（2026-12-16）：活力人生会员自动续费连续包月新价格 ¥29（老价格 ¥15）；基础套餐月卡 ¥39、季卡 ¥85、年卡 ¥329。App Store 内购当前连续包月 ¥29（首月 ¥1）、月卡 ¥39、季卡 ¥85、年卡 ¥329；另见 ¥1 月卡、¥49.9 季卡等旧/活动 SKU。App Store 产品页仍写“首月1元、之后每月15元、年卡208元”，与官方支持页和当前内购不一致，已按最新官方支持页/内购价收录，建议主代理复核。",
+      "plans": [
+        {
+          "id": "huawei-health-auto-month",
+          "name": "活力人生会员 连续包月",
+          "tier": "活力人生会员",
+          "cycle": "month",
+          "price": 29,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 大屏（华为智慧屏等；智慧屏暂不支持饮食分析、智能减脂计划、系列课）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "首月 ¥1；官方支持页标注连续包月新价格 ¥29（老价格 ¥15）。App Store 产品页仍写首月 1 元后每月 15 元。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1325481372",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 29,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1325481372"
+            }
+          ]
+        },
+        {
+          "id": "huawei-health-month",
+          "name": "活力人生会员 月卡",
+          "tier": "活力人生会员",
+          "cycle": "month",
+          "price": 39,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 大屏（华为智慧屏等；智慧屏暂不支持饮食分析、智能减脂计划、系列课）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；内购另见 ¥1 月卡 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1325481372",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 39,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1325481372"
+            }
+          ]
+        },
+        {
+          "id": "huawei-health-quarter",
+          "name": "活力人生会员 季卡",
+          "tier": "活力人生会员",
+          "cycle": "quarter",
+          "price": 85,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 大屏（华为智慧屏等；智慧屏暂不支持饮食分析、智能减脂计划、系列课）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；内购另见 ¥49.9 季卡 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1325481372",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 85,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1325481372"
+            }
+          ]
+        },
+        {
+          "id": "huawei-health-year",
+          "name": "活力人生会员 年卡",
+          "tier": "活力人生会员",
+          "cycle": "year",
+          "price": 329,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 大屏（华为智慧屏等；智慧屏暂不支持饮食分析、智能减脂计划、系列课）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；App Store 产品页旧文案写年卡 ¥208，官方支持页与当前内购均为 ¥329。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1325481372",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 329,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1325481372"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1325481372",
+          "title": "App Store 中国区 - 华为运动健康（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://consumer.huawei.com/cn/support/content/zh-cn15838909/",
+          "title": "华为官方支持页：运动健康App活力人生会员权益介绍相关问题",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "xiaomi-health",
+      "name": "小米运动健康",
+      "englishName": "Mi Fitness",
+      "developer": "北京小米移动软件有限公司（Beijing Xiaomi Co., Ltd）",
+      "category": "health",
+      "subcategory": "智能穿戴 / 运动健康",
+      "tagline": "小米穿戴数据与课程会员",
+      "description": "小米运动健康用于连接小米/红米手表与手环，记录跑步、骑行、登山等运动及心率、睡眠等健康数据，并提供健身课程与训练计划。会员权益包括付费表盘免费下载、1500+ 精品课程、100+ 训练计划及智能减重中心等。",
+      "officialUrl": "https://www.mi.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1493500777",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1493500777",
+      "tags": [
+        "智能穿戴",
+        "健身课程",
+        "表盘"
+      ],
+      "highlights": [
+        "付费表盘免费下载",
+        "1500+ 精品课程与 100+ 训练计划",
+        "智能减重中心"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购（2026-12-16）：连续包月 VIP ¥19.9（首月 ¥9.9）、连续包季 VIP ¥52；非自动续费月卡 ¥28、年卡 ¥198（另有 ¥299 年卡 SKU 对应原价）。IT之家 2025-07-01 报道上线时套餐为连续包月 ¥19.9（首月 ¥9.9）、月卡 ¥28、年卡优惠价 ¥198（原价 ¥299）。内购列表另见 ¥9.9–¥16.8 月卡、¥27–¥78 季卡、¥99–¥299 年卡等多个测试/活动 SKU，已按主要档位收录；官方会员价格页未单独检索到。",
+      "plans": [
+        {
+          "id": "xiaomi-health-auto-month",
+          "name": "小米运动健康VIP 连续包月",
+          "tier": "VIP会员",
+          "cycle": "month",
+          "price": 19.9,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 小米穿戴设备（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "首月 ¥9.9。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1493500777",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 19.9,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1493500777"
+            }
+          ]
+        },
+        {
+          "id": "xiaomi-health-auto-quarter",
+          "name": "小米运动健康VIP 连续包季",
+          "tier": "VIP会员",
+          "cycle": "quarter",
+          "price": 52,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 小米穿戴设备（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "内购当前连续包季 ¥52/季。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1493500777",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 52,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1493500777"
+            }
+          ]
+        },
+        {
+          "id": "xiaomi-health-month",
+          "name": "小米运动健康VIP 月卡",
+          "tier": "VIP会员",
+          "cycle": "month",
+          "price": 28,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 小米穿戴设备（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；内购另见 ¥9.9/¥13.8/¥16.8 等月卡 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1493500777",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 28,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1493500777"
+            }
+          ]
+        },
+        {
+          "id": "xiaomi-health-year",
+          "name": "小米运动健康VIP 年卡",
+          "tier": "VIP会员",
+          "cycle": "year",
+          "price": 198,
+          "listPrice": 299,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 小米穿戴设备（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "上线报道优惠价 ¥198（原价 ¥299）；内购同时列有 ¥299 年卡 SKU，另见 ¥99/¥108/¥138/¥148 等 SKU。",
+          "badge": "优惠",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1493500777",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 198,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1493500777"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1493500777",
+          "title": "App Store 中国区 - 小米运动健康（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.mi.com/",
+          "title": "小米官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://m.ithome.com/html/865122.htm",
+          "title": "IT之家：小米运动健康 App 悄悄上线会员服务（2025-07-01）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "meiyou",
+      "name": "美柚",
+      "englishName": "MeetYou",
+      "developer": "厦门美柚股份有限公司",
+      "category": "health",
+      "subcategory": "女性健康 / 经期管理",
+      "tagline": "经期备孕怀孕育儿与女性社区",
+      "description": "美柚是面向女性的经期、备孕、怀孕、育儿记录与交流社区，提供经期预测、健康测评、内容社区与购物返现等服务。美柚会员提供智能分析、桌面小组件、专业健康测评、免除广告等权益。",
+      "officialUrl": "https://www.meiyou.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id634896669",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id634896669",
+      "tags": [
+        "经期管理",
+        "备孕怀孕",
+        "女性社区"
+      ],
+      "highlights": [
+        "经期/备孕/孕期记录与智能分析",
+        "专业健康测评与桌面小组件",
+        "会员免除广告（以官方说明为准）"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购（2026-12-16）：连续包月 ¥12（部分 SKU 首月 ¥5.8–9）、连续包季 ¥33（部分 SKU 首期 ¥25–31）、连续包年 ¥128（部分 SKU 首年 ¥98–118）；家庭会员连续包月 ¥42。产品页订阅说明举例为连续包月 ¥15、包季 ¥42、包年 ¥158，并声明“以 iAP 申请信息为准”，与当前内购价不一致，已按内购当前常规价收录；内购另见大量非自动续费月/季/半年/年卡及 A/B 价格 SKU（月卡 ¥14/¥19 等），未全部单列。",
+      "plans": [
+        {
+          "id": "meiyou-auto-month",
+          "name": "美柚会员 连续包月",
+          "tier": "美柚会员",
+          "cycle": "month",
+          "price": 12,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "常规续费 ¥12/月；部分 SKU 首月 ¥5.8–9。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id634896669",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 12,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id634896669"
+            }
+          ]
+        },
+        {
+          "id": "meiyou-auto-quarter",
+          "name": "美柚会员 连续包季",
+          "tier": "美柚会员",
+          "cycle": "quarter",
+          "price": 33,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "常规续费 ¥33/季；部分 SKU 首期 ¥25–31。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id634896669",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 33,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id634896669"
+            }
+          ]
+        },
+        {
+          "id": "meiyou-auto-year",
+          "name": "美柚会员 连续包年",
+          "tier": "美柚会员",
+          "cycle": "year",
+          "price": 128,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "常规续费 ¥128/年；部分 SKU 首年 ¥98–118。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id634896669",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 128,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id634896669"
+            }
+          ]
+        },
+        {
+          "id": "meiyou-family-auto-month",
+          "name": "美柚家庭会员 连续包月",
+          "tier": "家庭会员",
+          "cycle": "month",
+          "price": 42,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "family",
+          "audience": "家庭/亲友共享",
+          "requires": null,
+          "familyMembers": null,
+          "note": "家庭会员连续包月；具体共享人数与规则以 App 内说明为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id634896669",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 42,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id634896669"
+            }
+          ]
+        },
+        {
+          "id": "meiyou-month",
+          "name": "美柚会员 月卡",
+          "tier": "美柚会员",
+          "cycle": "month",
+          "price": 19,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；内购另见 ¥14 等月卡 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id634896669",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 19,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id634896669"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id634896669",
+          "title": "App Store 中国区 - 美柚（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.meiyou.com/",
+          "title": "美柚官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "tide",
+      "name": "潮汐",
+      "englishName": "Tide",
+      "developer": "Moreless, Inc.",
+      "category": "health",
+      "subcategory": "冥想 / 睡眠助眠",
+      "tagline": "睡眠监测与冥想白噪音",
+      "description": "潮汐是一款睡眠、冥想与专注应用，提供白噪音/声音场景、冥想练习、睡眠故事、睡眠监测与 HRV 压力记录等功能。潮汐 Plus 解锁全部声音场景、冥想练习与睡眠故事；声音卡为仅含声音场景的轻量订阅。",
+      "officialUrl": "https://tide.moreless.io/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1077776989",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1077776989",
+      "tags": [
+        "冥想",
+        "助眠",
+        "白噪音"
+      ],
+      "highlights": [
+        "睡眠监测与 HRV 压力记录",
+        "全部声音场景、冥想练习与睡眠故事（Plus）",
+        "部分连续包年 SKU 含 7 天免费试用"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购（2026-12-16）：潮汐 Plus 连续包月 ¥18（另见 ¥20/¥25/¥28 等版本）、连续包年 ¥198（部分 SKU 含 7 天免费试用或首年 ¥158/¥168 优惠）、家庭连续包年 ¥298；声音卡连续包月 ¥8、连续包年 ¥88。内购列表另见大量不同地区/活动与一次性月卡（¥30/¥38）、年卡（¥228/¥268）、终身（¥1,298 起）及旧版“潮汐会员”¥12/月、¥98/年 SKU，已按主要当前档位收录；周付（¥9.9–¥38）按 schema 不收录。",
+      "plans": [
+        {
+          "id": "tide-plus-auto-month",
+          "name": "潮汐 Plus 连续包月",
+          "tier": "潮汐 Plus",
+          "cycle": "month",
+          "price": 18,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "内购另见 ¥20/¥25/¥28 等版本。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1077776989",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 18,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1077776989"
+            }
+          ]
+        },
+        {
+          "id": "tide-plus-auto-year",
+          "name": "潮汐 Plus 连续包年",
+          "tier": "潮汐 Plus",
+          "cycle": "year",
+          "price": 198,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "部分 SKU 含 7 天免费试用；另见首年 ¥158/¥168 等优惠 SKU。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1077776989",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 198,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1077776989"
+            }
+          ]
+        },
+        {
+          "id": "tide-plus-family-auto-year",
+          "name": "潮汐 Plus 家庭 连续包年",
+          "tier": "潮汐 Plus 家庭",
+          "cycle": "year",
+          "price": 298,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "family",
+          "audience": "家庭共享",
+          "requires": null,
+          "familyMembers": null,
+          "note": "家庭方案，共享人数与规则以 App 内说明为准；另有 ¥228/¥398 等年卡 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1077776989",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 298,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1077776989"
+            }
+          ]
+        },
+        {
+          "id": "tide-sound-auto-month",
+          "name": "声音卡 连续包月",
+          "tier": "声音卡",
+          "cycle": "month",
+          "price": 8,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "仅含全部声音场景及日帖壁纸保存，不含冥想课程；另有 ¥15/月一次性声音卡。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1077776989",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 8,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1077776989"
+            }
+          ]
+        },
+        {
+          "id": "tide-sound-auto-year",
+          "name": "声音卡 连续包年",
+          "tier": "声音卡",
+          "cycle": "year",
+          "price": 88,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "仅含声音场景，不含冥想课程；另有 ¥98/¥328 等一次性声音卡 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1077776989",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 88,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1077776989"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1077776989",
+          "title": "App Store 中国区 - 潮汐（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://tide.moreless.io/",
+          "title": "潮汐官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "now-meditation",
+      "name": "Now冥想",
+      "englishName": "Now Meditation",
+      "developer": "西安伊莫布莱夫信息科技有限公司（Xian iBetterLife Information Technology Co., Ltd.）",
+      "category": "health",
+      "subcategory": "冥想 / 正念",
+      "tagline": "正念冥想与助眠白噪音",
+      "description": "Now冥想是一款专注睡眠、冥想、专注力、身心放松与情绪管理的应用，提供定制冥想计划、正念引导、呼吸训练、助眠音乐、白噪音、睡眠故事与睡眠监测等内容。会员分为 Now 会员、超级会员（增加瑜伽、进阶、读书、运动、轻敲冥想专区）与一卡通（含训练营）等档位。",
+      "officialUrl": "https://apps.apple.com/cn/app/id1048518210",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1048518210",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1048518210",
+      "tags": [
+        "冥想",
+        "助眠",
+        "正念"
+      ],
+      "highlights": [
+        "定制冥想计划与正念引导",
+        "助眠白噪音、睡眠故事与睡眠监测",
+        "超级会员增加瑜伽/进阶/读书/运动/轻敲冥想专区"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购（2026-12-16）：Now会员连续包月 ¥48（部分 SKU 首期 ¥19）、连续包年 ¥158（部分 SKU 首期 ¥138/¥148）；超级会员连续包月 ¥88、连续包年 ¥258；一卡通连续包年 ¥398（含训练营）。产品页另列连续包半年（内购 ¥88–¥198）与月卡/半年卡/年卡，按 schema 仅收录月/季/年周期。内购列表存在大量 A/B 测试价 SKU（如 ¥40/¥50/¥58 月付，¥138–¥218 年付，¥128/¥138 季付等），已选取名称规范、出现频次最高的基础档位，建议主代理复核；未找到可访问的独立官网，官方信息以 App Store 页与公众号为准。",
+      "plans": [
+        {
+          "id": "now-meditation-auto-month",
+          "name": "Now会员 连续包月",
+          "tier": "Now会员",
+          "cycle": "month",
+          "price": 48,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "部分 SKU 首期 ¥19；另有 ¥40/¥50/¥58 等测试价。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1048518210",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 48,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1048518210"
+            }
+          ]
+        },
+        {
+          "id": "now-meditation-auto-year",
+          "name": "Now会员 连续包年",
+          "tier": "Now会员",
+          "cycle": "year",
+          "price": 158,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "部分 SKU 首期 ¥138/¥148；另有 ¥168/¥178/¥188/¥198 等版本。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1048518210",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 158,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1048518210"
+            }
+          ]
+        },
+        {
+          "id": "now-meditation-svip-auto-month",
+          "name": "超级会员 连续包月",
+          "tier": "超级会员",
+          "cycle": "month",
+          "price": 88,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "含 Now 会员 + 瑜伽、进阶、读书、运动、轻敲冥想专区；另有 ¥68 等 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1048518210",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 88,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1048518210"
+            }
+          ]
+        },
+        {
+          "id": "now-meditation-svip-auto-year",
+          "name": "超级会员 连续包年",
+          "tier": "超级会员",
+          "cycle": "year",
+          "price": 258,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "含 Now 会员 + 5 大专区；另见 ¥228/¥238/¥298 等 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1048518210",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 258,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1048518210"
+            }
+          ]
+        },
+        {
+          "id": "now-meditation-yikatong-auto-year",
+          "name": "一卡通会员 连续包年",
+          "tier": "一卡通会员",
+          "cycle": "year",
+          "price": 398,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "含 Now 会员 + 瑜伽/进阶 + 训练营；另见 ¥258/¥268/¥298/¥368/¥488 等 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1048518210",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 398,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1048518210"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1048518210",
+          "title": "App Store 中国区 - Now冥想（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "cosleep",
+      "name": "小睡眠",
+      "englishName": "Cosleep",
+      "developer": "心潮科技（Heartide Inc.）",
+      "category": "health",
+      "subcategory": "睡眠 / 助眠冥想",
+      "tagline": "白噪音助眠与睡眠监测",
+      "description": "小睡眠是一款睡眠监测、助眠白噪音、梦话鼾声记录、无痛唤醒与冥想放松应用，提供海量白噪音、ASMR、脑波、睡眠报告与睡眠数据同步等功能。会员提供连续订阅与月/季/半年/年卡，另有声音卡、宝宝卡等专题订阅。",
+      "officialUrl": "https://www.heartide.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1194338569",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1194338569",
+      "tags": [
+        "助眠",
+        "白噪音",
+        "睡眠监测"
+      ],
+      "highlights": [
+        "睡眠监测、打鼾梦话记录与睡眠报告",
+        "白噪音、ASMR、脑波助眠内容",
+        "支持 Apple Watch 与 HealthKit 同步"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购与产品页（2026-12-16）：小睡眠VIP 连续包月 ¥24（部分 SKU 首期 ¥20/¥22）、连续包季 ¥70、连续包年 ¥198（部分 SKU 含 7 天免费试用）；非自动续费月卡 ¥30、季卡 ¥88、半年卡 ¥158、年卡 ¥268。另有声音卡（连续包月 ¥8/连续包年 ¥88）、宝宝卡（连续包月 ¥12/连续包年 ¥108/季卡 ¥33）等专题订阅，未全部单列；6 个月卡按 schema 不单列，已写入本说明。",
+      "plans": [
+        {
+          "id": "cosleep-auto-month",
+          "name": "小睡眠VIP 连续包月",
+          "tier": "小睡眠VIP",
+          "cycle": "month",
+          "price": 24,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / Apple Watch（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "部分 SKU 首期 ¥20/¥22。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1194338569",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 24,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1194338569"
+            }
+          ]
+        },
+        {
+          "id": "cosleep-auto-quarter",
+          "name": "小睡眠VIP 连续包季",
+          "tier": "小睡眠VIP",
+          "cycle": "quarter",
+          "price": 70,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / Apple Watch（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "内购当前连续包季 ¥70/季。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1194338569",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 70,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1194338569"
+            }
+          ]
+        },
+        {
+          "id": "cosleep-auto-year",
+          "name": "小睡眠VIP 连续包年",
+          "tier": "小睡眠VIP",
+          "cycle": "year",
+          "price": 198,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / Apple Watch（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "部分 SKU 含 7 天免费试用。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1194338569",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 198,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1194338569"
+            }
+          ]
+        },
+        {
+          "id": "cosleep-month",
+          "name": "小睡眠VIP 月卡",
+          "tier": "小睡眠VIP",
+          "cycle": "month",
+          "price": 30,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / Apple Watch（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；产品页标注 ¥30/月。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1194338569",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 30,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1194338569"
+            }
+          ]
+        },
+        {
+          "id": "cosleep-quarter",
+          "name": "小睡眠VIP 季卡",
+          "tier": "小睡眠VIP",
+          "cycle": "quarter",
+          "price": 88,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / Apple Watch（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；产品页标注 ¥88/3个月。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1194338569",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 88,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1194338569"
+            }
+          ]
+        },
+        {
+          "id": "cosleep-year",
+          "name": "小睡眠VIP 年卡",
+          "tier": "小睡眠VIP",
+          "cycle": "year",
+          "price": 268,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / Apple Watch（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；产品页标注 ¥268/年；另有 6 个月卡 ¥158，按 schema 不单列。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1194338569",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 268,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1194338569"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1194338569",
+          "title": "App Store 中国区 - 小睡眠（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.heartide.com/",
+          "title": "心潮科技官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "snail-sleep",
+      "name": "蜗牛睡眠",
+      "englishName": "Snail Sleep",
+      "developer": "赛博龙科技（北京）有限公司（Seblong Technology Co., Ltd.）",
+      "category": "health",
+      "subcategory": "睡眠 / 睡眠监测",
+      "tagline": "睡眠监测、鼾声梦话与助眠",
+      "description": "蜗牛睡眠通过手机记录睡眠过程、鼾声与梦话，提供可视化睡眠报告、睡眠分析、助眠音频与挑战房间等功能。VIP 会员可查看更详细的睡眠报告、会员专属助眠音频、去除广告、查看访客与喜欢、创建挑战房间等。",
+      "officialUrl": "http://www.seblong.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1025313530",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1025313530",
+      "tags": [
+        "睡眠监测",
+        "鼾声记录",
+        "助眠"
+      ],
+      "highlights": [
+        "睡眠监测与可视化睡眠报告",
+        "会员专属助眠音频与更多维度睡眠分析",
+        "去除广告、访客/喜欢记录与挑战房间"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购与产品页（2026-12-16）：连续包月 ¥28（首月 ¥25）、连续包季 ¥68、连续包年 ¥188（另有 ¥98–¥198 多个 A/B/活动年卡 SKU）；非自动续费一个月会员 ¥38、季会员送 1 个月 ¥58、3 年会员 ¥198（长期 SKU 未单列）。产品页订阅说明仍标“一个月 ¥28、三个月 ¥58、十二个月 ¥198”，与当前内购季/年价不一致，已按内购当前常规价收录。",
+      "plans": [
+        {
+          "id": "snail-sleep-auto-month",
+          "name": "蜗牛睡眠VIP 连续包月",
+          "tier": "VIP会员",
+          "cycle": "month",
+          "price": 28,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "部分 SKU 首月 ¥25。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1025313530",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 28,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1025313530"
+            }
+          ]
+        },
+        {
+          "id": "snail-sleep-auto-quarter",
+          "name": "蜗牛睡眠VIP 连续包季",
+          "tier": "VIP会员",
+          "cycle": "quarter",
+          "price": 68,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "产品页说明写“三个月 ¥58”，当前内购常规季付为 ¥68。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1025313530",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 68,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1025313530"
+            }
+          ]
+        },
+        {
+          "id": "snail-sleep-auto-year",
+          "name": "蜗牛睡眠VIP 连续包年",
+          "tier": "VIP会员",
+          "cycle": "year",
+          "price": 188,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "内购另见 ¥98/¥148/¥178/¥198 等活动/渠道 SKU；产品页旧文案写“十二个月 ¥198”。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1025313530",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 188,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1025313530"
+            }
+          ]
+        },
+        {
+          "id": "snail-sleep-month",
+          "name": "蜗牛睡眠VIP 月卡",
+          "tier": "VIP会员",
+          "cycle": "month",
+          "price": 38,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；内购另有 1 年会员 ¥98、3 年会员 ¥198 等长期 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1025313530",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 38,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1025313530"
+            }
+          ]
+        },
+        {
+          "id": "snail-sleep-promo-quarter",
+          "name": "季会员送1个月",
+          "tier": "VIP会员",
+          "cycle": "quarter",
+          "price": 58,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "promo",
+          "audience": "季付用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "促销 SKU，购买季会员赠送 1 个月（共 4 个月），折算约 ¥14.5/月；非自动续费。",
+          "badge": "促销",
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1025313530",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 58,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1025313530"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1025313530",
+          "title": "App Store 中国区 - 蜗牛睡眠（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "http://www.seblong.com/",
+          "title": "蜗牛睡眠官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "tangdou",
+      "name": "糖豆",
+      "englishName": "Tangdou",
+      "developer": "小糖互娱（北京）科技有限公司",
+      "category": "health",
+      "subcategory": "广场舞 / 中老年健身",
+      "tagline": "广场舞教学与中老年健身社区",
+      "description": "糖豆是面向广场舞与中老年健身爱好者的视频社区，提供广场舞、健身操、流行舞、民族舞等教学视频、直播教学与名师课程。糖豆会员提供会员专享内容与服务，另有年度超级会员档位（具体权益以 App 内会员页为准）。",
+      "officialUrl": "https://www.tangdou.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1278869344",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1278869344",
+      "tags": [
+        "广场舞",
+        "中老年健身",
+        "视频教学"
+      ],
+      "highlights": [
+        "广场舞/健身操等教学视频，支持背面、完整版与慢放教学",
+        "支持下载与投屏，名师直播教学",
+        "糖豆会员专享内容与服务（以 App 内为准）"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购与产品页（2026-12-16）：连续包月 ¥15；连续包年 ¥168；产品页另列连续包季 ¥40（当前内购接口未返回对应季付订阅 SKU）。非自动续费：1个月会员 ¥30、3个月会员 ¥60、年度超级会员 ¥298。内购另见 1 天会员 ¥1、1 年会员 ¥138、VIP 年卡 ¥100、年度会员 ¥198 等 SKU，未全部单列。会员具体权益 App Store 说明未逐项列出，以 App 内会员页为准。",
+      "plans": [
+        {
+          "id": "tangdou-auto-month",
+          "name": "糖豆会员 连续包月",
+          "tier": "糖豆会员",
+          "cycle": "month",
+          "price": 15,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / TV（投屏，以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "产品页订阅说明 ¥15/月；此前连续包月产品页文案亦标 ¥15。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1278869344",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 15,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1278869344"
+            }
+          ]
+        },
+        {
+          "id": "tangdou-auto-quarter",
+          "name": "糖豆会员 连续包季",
+          "tier": "糖豆会员",
+          "cycle": "quarter",
+          "price": 40,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / TV（投屏，以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "产品页订阅说明标示 ¥40/季；当前 App Store 内购接口未返回该季付订阅 SKU，建议复核。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1278869344",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 40,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1278869344"
+            }
+          ]
+        },
+        {
+          "id": "tangdou-auto-year",
+          "name": "糖豆会员 连续包年",
+          "tier": "糖豆会员",
+          "cycle": "year",
+          "price": 168,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / TV（投屏，以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "产品页订阅说明 ¥168/年；内购列表当前可见。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1278869344",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 168,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1278869344"
+            }
+          ]
+        },
+        {
+          "id": "tangdou-month",
+          "name": "糖豆会员 1个月",
+          "tier": "糖豆会员",
+          "cycle": "month",
+          "price": 30,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / TV（投屏，以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；内购另见 1 天会员 ¥1 等 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1278869344",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 30,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1278869344"
+            }
+          ]
+        },
+        {
+          "id": "tangdou-quarter",
+          "name": "糖豆会员 3个月",
+          "tier": "糖豆会员",
+          "cycle": "quarter",
+          "price": 60,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / TV（投屏，以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；内购另有 1 年会员 ¥138、年度会员 ¥198 等 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1278869344",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 60,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1278869344"
+            }
+          ]
+        },
+        {
+          "id": "tangdou-super-year",
+          "name": "糖豆年度超级会员",
+          "tier": "年度超级会员",
+          "cycle": "year",
+          "price": 298,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / TV（投屏，以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "高档次年度会员；具体权益与年度会员（¥198）差异以 App 内说明为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1278869344",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 298,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1278869344"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1278869344",
+          "title": "App Store 中国区 - 糖豆（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.tangdou.com/",
+          "title": "糖豆官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "daily-yoga",
+      "name": "每日瑜伽",
+      "englishName": "Daily Yoga",
+      "developer": "西安瑜乐文化科技股份有限公司",
+      "category": "health",
+      "subcategory": "瑜伽 / 健身塑形",
+      "tagline": "瑜伽普拉提与塑形课程",
+      "description": "每日瑜伽提供瑜伽、普拉提、冥想与塑形课程，支持智能定制计划、练习记录与 Apple Watch/AirPlay 投屏等。会员可解锁全站 VIP 课程与智能定制计划等权益。",
+      "officialUrl": "https://www.dailyyoga.com.cn/",
+      "officialPriceUrl": "https://www.dailyyoga.com.cn/faq/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id540679302",
+      "tags": [
+        "瑜伽",
+        "普拉提",
+        "塑形"
+      ],
+      "highlights": [
+        "瑜伽/普拉提/冥想课程与智能定制计划",
+        "全站 VIP 标识课程与练习记录",
+        "支持 Apple Watch 与 AirPlay 投屏"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "每日瑜伽官方 FAQ（2026-12-16）：会员 VIP 包年 ¥188、包季 ¥98、包月 ¥58；面部瑜伽单卡包年 ¥198、包月 ¥98（未单列）。App Store 产品页订阅说明：连续包月 ¥48、连续包年 ¥188；内购当前另见连续包季 ¥58/¥68、连续包月 ¥30–¥58 多个 A/B SKU、非自动续费月卡 ¥45–¥48、季卡 ¥78–¥88、年卡 ¥168–¥228 等。已按官方 FAQ 的包月/包季/包年与产品页连续包月/年价收录，其余活动/A/B SKU 未全部单列。",
+      "plans": [
+        {
+          "id": "daily-yoga-auto-month",
+          "name": "每日瑜伽会员 连续包月",
+          "tier": "会员VIP",
+          "cycle": "month",
+          "price": 48,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电视（AirPlay 投屏）；课程暂不支持下载（官方 FAQ）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "产品页订阅说明 ¥48/月；内购另见首期 ¥19 及 ¥30/¥35/¥58 等 A/B SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id540679302",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 48,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id540679302"
+            }
+          ]
+        },
+        {
+          "id": "daily-yoga-auto-quarter",
+          "name": "每日瑜伽会员 连续包季",
+          "tier": "会员VIP",
+          "cycle": "quarter",
+          "price": 58,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电视（AirPlay 投屏）；课程暂不支持下载（官方 FAQ）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "内购连续包季基础 SKU ¥58（另有 ¥68 A/B SKU）；官方 FAQ 另列非自动续费包季 ¥98。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id540679302",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 58,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id540679302"
+            }
+          ]
+        },
+        {
+          "id": "daily-yoga-auto-year",
+          "name": "每日瑜伽会员 连续包年",
+          "tier": "会员VIP",
+          "cycle": "year",
+          "price": 188,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电视（AirPlay 投屏）；课程暂不支持下载（官方 FAQ）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "产品页订阅说明与官方 FAQ 均为 ¥188/年。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id540679302",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 188,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id540679302"
+            }
+          ]
+        },
+        {
+          "id": "daily-yoga-month",
+          "name": "每日瑜伽会员 包月",
+          "tier": "会员VIP",
+          "cycle": "month",
+          "price": 58,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电视（AirPlay 投屏）；课程暂不支持下载（官方 FAQ）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方 FAQ 标示包月 ¥58；内购另有月卡 ¥45/¥48 等 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://www.dailyyoga.com.cn/faq/",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 58,
+              "note": "当前售价",
+              "sourceUrl": "https://www.dailyyoga.com.cn/faq/"
+            }
+          ]
+        },
+        {
+          "id": "daily-yoga-quarter",
+          "name": "每日瑜伽会员 包季",
+          "tier": "会员VIP",
+          "cycle": "quarter",
+          "price": 98,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电视（AirPlay 投屏）；课程暂不支持下载（官方 FAQ）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方 FAQ 标示包季 ¥98；内购另有季度会员 ¥88 等 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://www.dailyyoga.com.cn/faq/",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 98,
+              "note": "当前售价",
+              "sourceUrl": "https://www.dailyyoga.com.cn/faq/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id540679302",
+          "title": "App Store 中国区 - 每日瑜伽（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.dailyyoga.com.cn/faq/",
+          "title": "每日瑜伽官方 FAQ：会员订阅咨询",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.dailyyoga.com.cn/",
+          "title": "每日瑜伽官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "dxy-drugs",
+      "name": "用药助手",
+      "englishName": "DXY Drug Assistant",
+      "developer": "杭州观澜网络有限公司（Guanlan Networks (Hangzhou) Co. Ltd.，丁香园旗下）",
+      "category": "health",
+      "subcategory": "医生工具 / 临床决策",
+      "tagline": "药品说明书、指南与临床决策工具",
+      "description": "用药助手是丁香园面向临床医生的诊疗与用药查询工具，提供药品说明书、临床指南、临床决策、医学计算、相互作用与配伍禁忌等查询。专业版解锁实用工具与指南等权益，专业版 PLUS 进一步提供“诊疗顾问/临床决策”功能，覆盖 90% 临床常见疾病。",
+      "officialUrl": "https://drugs.dxy.cn/pc",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id540999305",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id540999305",
+      "tags": [
+        "医生工具",
+        "药品说明书",
+        "临床决策"
+      ],
+      "highlights": [
+        "7 万+ 药品说明书与 3 万+ 临床指南",
+        "临床决策/诊疗顾问（PLUS）覆盖 90% 常见疾病",
+        "800+ 医学计算公式与相互作用查询"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "用药助手 App Store 产品页（2026-11-30 更新）自动续费声明：连续包月 ¥45/月、连续包年 ¥348/年（对应“1个月/1年会员连续订阅”SKU，部分首期优惠 ¥9/¥198/¥248）。内购列表同时保留“专业版”连续包月 ¥22、连续包年 ¥178，以及“专业版PLUS”连续包月 ¥30、连续包年 ¥248 的旧价/基础 SKU；非自动续费：专业版PLUS 1个月 ¥68、1年 ¥399（折扣价 ¥248）、专业版延长 1 年 ¥198 等。教育版 1 年 ¥148 面向认证教育用户。已按产品页最新声明收录 PLUS 主档并保留专业版 ¥22/¥178；建议主代理复核 PLUS 新旧价取舍。",
+      "plans": [
+        {
+          "id": "dxy-drugs-pro-auto-month",
+          "name": "专业版 连续包月",
+          "tier": "专业版",
+          "cycle": "month",
+          "price": 22,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "临床医生/医药专业人士",
+          "requires": null,
+          "familyMembers": null,
+          "note": "内购“专业版会员连续包月”¥22。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id540999305",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 22,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id540999305"
+            }
+          ]
+        },
+        {
+          "id": "dxy-drugs-pro-auto-year",
+          "name": "专业版 连续包年",
+          "tier": "专业版",
+          "cycle": "year",
+          "price": 178,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "临床医生/医药专业人士",
+          "requires": null,
+          "familyMembers": null,
+          "note": "内购“专业版会员连续包年”¥178；非自动续费“延长1年专业版会员”¥198、优惠价 ¥148。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id540999305",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 178,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id540999305"
+            }
+          ]
+        },
+        {
+          "id": "dxy-drugs-plus-auto-month",
+          "name": "专业版PLUS 连续包月",
+          "tier": "专业版PLUS",
+          "cycle": "month",
+          "price": 45,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "临床医生/医药专业人士",
+          "requires": null,
+          "familyMembers": null,
+          "note": "产品页最新订阅声明为 ¥45/月（对应“1个月会员连续订阅”SKU）；内购另见专业版PLUS ¥30/月旧价 SKU，部分 SKU 首月 ¥9。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id540999305",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 45,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id540999305"
+            }
+          ]
+        },
+        {
+          "id": "dxy-drugs-plus-auto-year",
+          "name": "专业版PLUS 连续包年",
+          "tier": "专业版PLUS",
+          "cycle": "year",
+          "price": 348,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "临床医生/医药专业人士",
+          "requires": null,
+          "familyMembers": null,
+          "note": "产品页最新订阅声明为 ¥348/年（对应“1年会员连续订阅”SKU）；内购另见 ¥248/年旧价；认证用户/老用户专享首年 ¥198/¥248。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id540999305",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 348,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id540999305"
+            }
+          ]
+        },
+        {
+          "id": "dxy-drugs-plus-month",
+          "name": "专业版PLUS 1个月",
+          "tier": "专业版PLUS",
+          "cycle": "month",
+          "price": 68,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "临床医生/医药专业人士",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；内购另有 30 天升级包 ¥8、90 天 ¥40 等 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id540999305",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 68,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id540999305"
+            }
+          ]
+        },
+        {
+          "id": "dxy-drugs-plus-edu-year",
+          "name": "专业版PLUS 1年（教育版）",
+          "tier": "专业版PLUS",
+          "cycle": "year",
+          "price": 148,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "student",
+          "audience": "医学生/教育用户",
+          "requires": "教育版认证（以官方说明为准）",
+          "familyMembers": null,
+          "note": "内购“专业版PLUS 1年会员（教育版）”¥148；另有非自动续费 1 年 ¥399（折扣价 ¥248）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id540999305",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 148,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id540999305"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id540999305",
+          "title": "App Store 中国区 - 用药助手（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://drugs.dxy.cn/pc",
+          "title": "丁香园用药助手官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://drugs.dxy.cn/pc/medicationExperience/743357/0",
+          "title": "丁香园用药助手：专业版与专业版PLUS功能说明",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "haoqing",
+      "name": "好轻",
+      "englishName": "Haoqing",
+      "developer": "珠海云麦科技有限公司（ZHUHAI YUNMAI TECHNOLOGY CO., LTD.）",
+      "category": "health",
+      "subcategory": "体重管理 / 减脂",
+      "tagline": "AI 减脂与体重管理",
+      "description": "好轻是云麦科技推出的体重管理与减脂应用，提供体重记录与趋势分析、AI 拍照识热量、AI 问答、定制食谱、轻断食追踪与运动课程等。基础功能免费，部分进阶功能如“小轻 AI”需开通轻享权益。",
+      "officialUrl": "https://www.iyunmai.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id889565307",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id889565307",
+      "tags": [
+        "体重管理",
+        "减脂",
+        "AI 识热量"
+      ],
+      "highlights": [
+        "AI 拍照识热量与 AI 问答",
+        "定制食谱、轻断食与运动课程",
+        "小轻 AI 等进阶功能需轻享权益"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购（2026-12-16）：轻享权益连续包月 ¥9.8（首期优惠 ¥6.8；另有首发优惠 ¥3.8、活动优惠 ¥5.8 两个独立连续包月 SKU）；非自动续费月卡 ¥15、季卡 ¥35、年卡 ¥99；年卡优惠权益 ¥69。首月优惠 ¥9.9、首季优惠季卡 ¥25 等为活动 SKU，未单列。",
+      "plans": [
+        {
+          "id": "haoqing-auto-month",
+          "name": "轻享权益 连续包月",
+          "tier": "轻享权益",
+          "cycle": "month",
+          "price": 9.8,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "首期优惠 ¥6.8；另有 ¥3.8 首发优惠、¥5.8 活动优惠两个独立连续包月 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id889565307",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 9.8,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id889565307"
+            }
+          ]
+        },
+        {
+          "id": "haoqing-month",
+          "name": "轻享权益 月卡",
+          "tier": "轻享权益",
+          "cycle": "month",
+          "price": 15,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；另有首月优惠 ¥9.9 活动 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id889565307",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 15,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id889565307"
+            }
+          ]
+        },
+        {
+          "id": "haoqing-quarter",
+          "name": "轻享权益 季卡",
+          "tier": "轻享权益",
+          "cycle": "quarter",
+          "price": 35,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；另有首季优惠季卡 ¥25 活动 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id889565307",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 35,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id889565307"
+            }
+          ]
+        },
+        {
+          "id": "haoqing-year",
+          "name": "轻享权益 年卡",
+          "tier": "轻享权益",
+          "cycle": "year",
+          "price": 99,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；另有年卡优惠权益 ¥69。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id889565307",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 99,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id889565307"
+            }
+          ]
+        },
+        {
+          "id": "haoqing-promo-year",
+          "name": "轻享年卡优惠权益",
+          "tier": "轻享权益",
+          "cycle": "year",
+          "price": 69,
+          "listPrice": 99,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "promo",
+          "audience": "年付用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "活动优惠年卡 SKU（非自动续费），非长期常规价；常规年卡为 ¥99。",
+          "badge": "优惠",
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id889565307",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 69,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id889565307"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id889565307",
+          "title": "App Store 中国区 - 好轻（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.iyunmai.com/",
+          "title": "云麦科技官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "yuedongquan",
+      "name": "悦动圈",
+      "englishName": "Yuedongquan",
+      "developer": "深圳市悦动天下科技有限公司",
+      "category": "health",
+      "subcategory": "跑步 / 健走计步",
+      "tagline": "计步跑步与运动社区",
+      "description": "悦动圈是集健走计步、跑步、健身、骑行记录与运动社区于一体的应用，提供运动数据记录、团队印花赛、PK 抢红包、线上活动与健身计划等。悦动会员提供红包、赛事/奖牌特惠、商城优惠等权益。",
+      "officialUrl": "https://www.51yund.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id872341407",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id872341407",
+      "tags": [
+        "计步",
+        "跑步",
+        "运动社区"
+      ],
+      "highlights": [
+        "健走计步、跑步、骑行记录",
+        "团队印花赛、PK 抢红包等社区玩法",
+        "会员红包、赛事奖牌与商城优惠"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购与产品页（2026-12-16）：1 个月会员（自动续订）¥10；非自动续费月卡 ¥12、季卡 ¥28、年卡 ¥98。内购另见悦动白银/黄金/铂金/钻石月会员（¥16.8/¥19.8/¥29.8/¥24.8）等分层 SKU，未单列；悦豆为虚拟货币，不收录。",
+      "plans": [
+        {
+          "id": "yuedongquan-auto-month",
+          "name": "悦动会员 连续包月",
+          "tier": "悦动会员",
+          "cycle": "month",
+          "price": 10,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / Apple Watch（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "自动续订 1 个月会员 ¥10；内购另见白银/黄金/铂金/钻石月会员 SKU（¥16.8–¥29.8）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id872341407",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 10,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id872341407"
+            }
+          ]
+        },
+        {
+          "id": "yuedongquan-month",
+          "name": "悦动会员 月卡",
+          "tier": "悦动会员",
+          "cycle": "month",
+          "price": 12,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / Apple Watch（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；产品页标示 1 个月会员 ¥12。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id872341407",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 12,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id872341407"
+            }
+          ]
+        },
+        {
+          "id": "yuedongquan-quarter",
+          "name": "悦动会员 季卡",
+          "tier": "悦动会员",
+          "cycle": "quarter",
+          "price": 28,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / Apple Watch（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；产品页标示 3 个月会员 ¥28。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id872341407",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 28,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id872341407"
+            }
+          ]
+        },
+        {
+          "id": "yuedongquan-year",
+          "name": "悦动会员 年卡",
+          "tier": "悦动会员",
+          "cycle": "year",
+          "price": 98,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / Apple Watch（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；产品页标示 12 个月会员 ¥98。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id872341407",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 98,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id872341407"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id872341407",
+          "title": "App Store 中国区 - 悦动圈（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.51yund.com/",
+          "title": "悦动圈官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "dingxiang-doctor",
+      "name": "丁香医生",
+      "englishName": "Dingxiang Doctor",
+      "developer": "杭州丁香健康管理有限公司",
+      "category": "health",
+      "subcategory": "在线问诊 / 健康服务卡",
+      "tagline": "三甲医生在线问诊与健康科普",
+      "description": "丁香医生是面向大众的在线问诊与健康科普平台，提供三甲医生图文/电话/视频问诊、健康百科与科普内容。除单次问诊外，平台面向慢病、备孕孕期与育儿人群推出年度服务卡包，提供全年 24 次 8 折线上问诊券及科普课程。",
+      "officialUrl": "https://dxy.com/",
+      "officialPriceUrl": "https://mp.weixin.qq.com/s/5LGn1iukAXAhPD_5hAuOKg",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id911261462",
+      "tags": [
+        "在线问诊",
+        "健康科普",
+        "服务卡"
+      ],
+      "highlights": [
+        "三甲医生图文/电话/视频问诊",
+        "慢病卡/好孕卡/育儿卡：全年 24 次 8 折线上问诊券",
+        "赠科普课程（以官方说明为准）"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "丁香医生 App Store 内购仅列学习币（¥1–¥98）与“一元看答案”，无会员订阅 SKU。2026-05-12 丁香医生官方公众号推文（新浪财经转载）公开：慢病卡 ¥29、好孕卡 ¥39、育儿卡 ¥49，均为 1 年有效、含全年 24 次 8 折线上问诊券及科普课程；另单次问诊、医生卡（单医生 3 次图文问诊，如 ¥238）不计入会员方案。服务卡包非自动续费、非全站通用会员，价格日期为 2026-05-12，未在 App 内复核，可能调整；建议主代理复核当前是否仍为 ¥29/¥39/¥49。",
+      "plans": [
+        {
+          "id": "dingxiang-doctor-chronic-year",
+          "name": "慢病卡 年卡",
+          "tier": "慢病卡",
+          "cycle": "year",
+          "price": 29,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "丁香医生 App / 微信小程序（以官方说明为准）",
+          "kind": "personal",
+          "audience": "糖尿病、高血压、甲状腺疾病等慢病人群",
+          "requires": "面向慢病人群（以官方说明为准）",
+          "familyMembers": null,
+          "note": "1 年有效，含全年 24 次 8 折线上问诊券及科普课程；非自动续费。价格来自 2026-05-12 官方推文。",
+          "badge": null,
+          "recommended": true,
+          "sourceUrl": "https://finance.sina.com.cn/wm/2026-05-12/doc-inhxqzkq1668684.shtml",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 29,
+              "note": "当前售价",
+              "sourceUrl": "https://finance.sina.com.cn/wm/2026-05-12/doc-inhxqzkq1668684.shtml"
+            }
+          ]
+        },
+        {
+          "id": "dingxiang-doctor-pregnancy-year",
+          "name": "好孕卡 年卡",
+          "tier": "好孕卡",
+          "cycle": "year",
+          "price": 39,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "丁香医生 App / 微信小程序（以官方说明为准）",
+          "kind": "personal",
+          "audience": "备孕及孕期人群",
+          "requires": "面向备孕/孕期人群（以官方说明为准）",
+          "familyMembers": null,
+          "note": "1 年有效，含全年 24 次 8 折线上问诊券及科普课程；非自动续费。价格来自 2026-05-12 官方推文。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://finance.sina.com.cn/wm/2026-05-12/doc-inhxqzkq1668684.shtml",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 39,
+              "note": "当前售价",
+              "sourceUrl": "https://finance.sina.com.cn/wm/2026-05-12/doc-inhxqzkq1668684.shtml"
+            }
+          ]
+        },
+        {
+          "id": "dingxiang-doctor-parenting-year",
+          "name": "育儿卡 年卡",
+          "tier": "育儿卡",
+          "cycle": "year",
+          "price": 49,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "丁香医生 App / 微信小程序（以官方说明为准）",
+          "kind": "personal",
+          "audience": "孕期准爸妈或 0–6 岁宝宝爸妈",
+          "requires": "面向孕期/0–6 岁宝宝家长（以官方说明为准）",
+          "familyMembers": null,
+          "note": "1 年有效，含全年 24 次 8 折线上问诊券及科普课程；非自动续费。价格来自 2026-05-12 官方推文。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://finance.sina.com.cn/wm/2026-05-12/doc-inhxqzkq1668684.shtml",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 49,
+              "note": "当前售价",
+              "sourceUrl": "https://finance.sina.com.cn/wm/2026-05-12/doc-inhxqzkq1668684.shtml"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id911261462",
+          "title": "App Store 中国区 - 丁香医生（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://dxy.com/",
+          "title": "丁香医生官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://mp.weixin.qq.com/s/5LGn1iukAXAhPD_5hAuOKg",
+          "title": "丁香医生官方公众号：丁香医生问诊的价格能不能便宜点？",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://finance.sina.com.cn/wm/2026-05-12/doc-inhxqzkq1668684.shtml",
+          "title": "新浪财经转载丁香医生官方文章（2026-05-12）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    }
+  ]
+}

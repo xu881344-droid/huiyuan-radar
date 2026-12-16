@@ -1,0 +1,3017 @@
+{
+  "meta": {
+    "researchedAt": "2026-12-16",
+    "categories": [
+      "growth",
+      "parenting"
+    ],
+    "notes": "本文件为 extra3「学习/考试 + 母婴/亲子」批次：17 个应用 / 80 个方案（growth 4 个、parenting 13 个）。价格均来自 2026-12-16 中国区 App Store 内购 API（top-in-app-purchasables）与 App Store 页面；所有 plan.sourceUrl 均为对应 App Store 链接。仅收录周期性会员/订阅（月/季/年、连续包月/包年、1 年学籍等）；课程包、学币/学贝/金币/呱豆/树币/亲宝币/洪豆/龙币/K币/少年贝/多点/金豆等充值、永久包、单课与一次性系统包写入各服务 priceNote，不作为 plan。原 K12 大厂（猿辅导、学而思、高途、新东方在线等）经核验 App Store 仅售课程/学币/学贝，无会员订阅，已列入 notes 的 candidateGaps；洋葱学园仅售课程包、少年得到仅售少年贝，亦未纳入。部分应用内购 SKU 超过 140 条（14 页）或同权益多档并存，已尽量选取当前常规价，并在 note/priceNote 标注首期优惠与多 SKU 差异。详细缺口与未核实点见 research/extra3-study-parenting-notes.md。"
+  },
+  "services": [
+    {
+      "id": "xiaoyuan-souti",
+      "name": "小猿搜题",
+      "englishName": "Xiaoyuan Souti",
+      "developer": "Beijing Yuanli Science and Technology Co., Ltd.",
+      "category": "growth",
+      "subcategory": "K12 拍照搜题 / 作业解析",
+      "tagline": "拍照搜题与作业解析，VIP 题目精讲",
+      "description": "小猿搜题是面向中小学的拍照搜题与作业解析工具，覆盖主要学科题库，提供题目搜索、视频/文字解析与知识点讲解。App 内设有“VIP智能家庭教师服务”和“超级VIP”等会员，按连续包月/季/年或固定期限月卡售卖，解锁题目精讲、课文点读、校内外同步学等权益。",
+      "officialUrl": "https://www.yuanfudao.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id906995758",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id906995758",
+      "tags": [
+        "拍照搜题",
+        "作业解析",
+        "K12"
+      ],
+      "highlights": [
+        "VIP 专享题目精讲无限观看、名师大招与举一反三练习",
+        "超级VIP 含校内外同步学、精编学习资源、课文点读",
+        "VIP 连续包月/季/年与单次月卡可选"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购列表（2026-12-16）。VIP智能家庭教师服务：连续包月 ¥18（首月/前 3 月有 ¥1.8/¥3/¥8/¥12/¥15 等优惠 SKU，另有 7 天免费试用）、连续包季 ¥48、连续包年 ¥188（首年优惠 SKU 有 ¥98/¥108/¥148/¥158/¥168，部分“首年 98 续 148”SKU 续费价为 ¥148）；超级VIP：连续包月 ¥42（联合会员/首月等优惠 SKU ¥3/¥15/¥25/¥32）、连续包年 ¥358；非自动续费 VIP 月卡 ¥25。另见 3 个月 ¥40/¥45/¥60/¥68、6 个月 ¥68–¥158、12 个月 ¥168/¥218/¥238、两年卡 ¥188/¥208/¥288/¥328；“优学卡/同步学”会员（连续包月 ¥28、连续包季 ¥68、连续包年 ¥218/¥228）及“优学卡年卡+VIP年卡”组合 ¥358、联合会员（连续包月 ¥42、连续包年 ¥328/¥348/¥658）等未单列。同一权益多 SKU 并存，最终以 App 结算页为准。",
+      "plans": [
+        {
+          "id": "xiaoyuan-souti-vip-auto-month",
+          "name": "VIP智能家庭教师服务 连续包月",
+          "tier": "VIP智能家庭教师服务",
+          "cycle": "month",
+          "price": 18,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "中小学学生/家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "常规续费价 ¥18；首月/前 3 月有 ¥1.8/¥3/¥8/¥12/¥15 等优惠 SKU，另有 7 天免费试用；以结算页为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id906995758",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 18,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id906995758"
+            }
+          ]
+        },
+        {
+          "id": "xiaoyuan-souti-vip-auto-quarter",
+          "name": "VIP智能家庭教师服务 连续包季",
+          "tier": "VIP智能家庭教师服务",
+          "cycle": "quarter",
+          "price": 48,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "中小学学生/家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“VIP智能家庭教师服务连续包季”¥48。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id906995758",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 48,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id906995758"
+            }
+          ]
+        },
+        {
+          "id": "xiaoyuan-souti-vip-auto-year",
+          "name": "VIP智能家庭教师服务 连续包年",
+          "tier": "VIP智能家庭教师服务",
+          "cycle": "year",
+          "price": 188,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "中小学学生/家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "常规续费价取“VIP连续包年”¥188；另有首年优惠 SKU ¥98/¥108/¥148/¥158/¥168，部分“首年 98 续 148”SKU 续费价为 ¥148，以结算页为准。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id906995758",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 188,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id906995758"
+            }
+          ]
+        },
+        {
+          "id": "xiaoyuan-souti-svip-auto-month",
+          "name": "超级VIP 连续包月",
+          "tier": "超级VIP",
+          "cycle": "month",
+          "price": 42,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "中小学学生/家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "常规续费价 ¥42；另有联合会员/首月等优惠 SKU ¥3/¥15/¥25/¥32；超级VIP 含校内外同步学、精编学习资源、课文点读、题目讲解等。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id906995758",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 42,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id906995758"
+            }
+          ]
+        },
+        {
+          "id": "xiaoyuan-souti-svip-auto-year",
+          "name": "超级VIP 连续包年",
+          "tier": "超级VIP",
+          "cycle": "year",
+          "price": 358,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "中小学学生/家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 多档“超级VIP连续包年”均为 ¥358；另有“联合会员连续包年”¥348。超级VIP 含校内外同步学、精编学习资源、课文点读、题目讲解等。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id906995758",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 358,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id906995758"
+            }
+          ]
+        },
+        {
+          "id": "xiaoyuan-souti-vip-month",
+          "name": "VIP会员月卡",
+          "tier": "VIP",
+          "cycle": "month",
+          "price": 25,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "中小学学生/家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非自动续费；App Store 内购名为“VIP会员月卡”¥25，含课文点读、题目讲解等。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id906995758",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 25,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id906995758"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id906995758",
+          "title": "App Store 中国区 · 小猿搜题-32亿题库，作业解析全（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/api/apps/v1/catalog/cn/apps/906995758?platform=web&views=categorizations%2Ctop-in-app-purchasables&l=zh-Hans-CN",
+          "title": "App Store 中国区内购 API（top-in-app-purchasables）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "xiaoyuan-ai",
+      "name": "小猿AI",
+      "englishName": "Xiaoyuan AI",
+      "developer": "Guangzhou Jiuju Technology Co., Ltd",
+      "category": "growth",
+      "subcategory": "K12 作业检查 / 口算与同步学",
+      "tagline": "原小猿口算，作业检查与同步学 VIP",
+      "description": "小猿AI（原名“小猿口算”）是面向小学阶段的作业检查与学习工具，提供口算检查、题目精讲、知识点讲解、拍试卷、试卷下载与同步学等内容。App 内设有小猿AI VIP、超级VIP、学练VIP（天天练）及 VIP 亲友卡等订阅，按连续包月/包年计费。",
+      "officialUrl": "https://apps.apple.com/cn/app/id1325419855",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1325419855",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1325419855",
+      "tags": [
+        "作业检查",
+        "口算",
+        "同步学"
+      ],
+      "highlights": [
+        "VIP 含知识点讲解、题目精讲、拍试卷、试卷下载等",
+        "超级VIP 含校内外同步学、365 天天练、课文点读",
+        "VIP 亲友卡可与亲友一起使用"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购列表（2026-12-16）。App 原名“小猿口算”，内购名称仍沿用“小猿口算”。小猿AI VIP：连续包月 ¥25（首月/前 3 月有 ¥5/¥9/¥12/¥15 等优惠 SKU，另有 7 天免费试用）、连续包年 ¥228（首年优惠 SKU ¥138/¥148/¥158/¥168/¥188/¥198/¥208）；超级VIP：连续包月 ¥48（优惠 SKU ¥5/¥9/¥10/¥18/¥25/¥35）、连续包年 ¥428（首年优惠 SKU ¥258/¥288/¥298/¥388）；学练VIP（天天练）：连续包月 ¥30（首月优惠 ¥5/¥9）、连续包年 ¥258（首年 ¥168/¥178/¥198/¥218）；VIP亲友卡连续包月 ¥30。非自动续费：VIP 月卡 ¥35、3 个月 ¥78/¥88、6 个月 ¥138/¥158、12 个月 ¥178–¥398 多档；超级VIP 月卡 ¥55、3 个月 ¥158、12 个月 ¥328/¥388/¥428；学练VIP 月卡 ¥40、3 个月 ¥98、12 个月 ¥178/¥258/¥388；另有数学思维年卡（¥128–¥218）与“VIP+天天练/思维年卡”组合（¥298/¥388/¥488）。",
+      "plans": [
+        {
+          "id": "xiaoyuan-ai-vip-auto-month",
+          "name": "小猿AI VIP 连续包月",
+          "tier": "小猿AI VIP",
+          "cycle": "month",
+          "price": 25,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "小学阶段学生/家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购名为“小猿口算VIP连续包月”¥25；首月/前 3 月有 ¥5/¥9/¥12/¥15 等优惠 SKU，另有 7 天免费试用。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1325419855",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 25,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1325419855"
+            }
+          ]
+        },
+        {
+          "id": "xiaoyuan-ai-vip-auto-year",
+          "name": "小猿AI VIP 连续包年",
+          "tier": "小猿AI VIP",
+          "cycle": "year",
+          "price": 228,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "小学阶段学生/家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "常规续费价 ¥228；首年优惠 SKU 有 ¥138/¥148/¥158/¥168/¥188/¥198/¥208，以结算页为准。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1325419855",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 228,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1325419855"
+            }
+          ]
+        },
+        {
+          "id": "xiaoyuan-ai-svip-auto-month",
+          "name": "超级VIP 连续包月",
+          "tier": "超级VIP",
+          "cycle": "month",
+          "price": 48,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "小学阶段学生/家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "常规价 ¥48；另有 ¥5/¥9/¥10/¥18/¥25/¥35 等优惠/活动 SKU；含校内外同步学、365 天天练、课文点读等。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1325419855",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 48,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1325419855"
+            }
+          ]
+        },
+        {
+          "id": "xiaoyuan-ai-svip-auto-year",
+          "name": "超级VIP 连续包年",
+          "tier": "超级VIP",
+          "cycle": "year",
+          "price": 428,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "小学阶段学生/家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "常规价 ¥428；首年优惠 SKU ¥258/¥288/¥298/¥388。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1325419855",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 428,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1325419855"
+            }
+          ]
+        },
+        {
+          "id": "xiaoyuan-ai-ttl-auto-year",
+          "name": "学练VIP（天天练）连续包年",
+          "tier": "学练VIP",
+          "cycle": "year",
+          "price": 258,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "小学阶段学生/家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购名“学练VIP连续包年/天天练（学练VIP）连续包年”¥258；首年优惠 SKU ¥168/¥178/¥198/¥218；另有连续包月 ¥30（首月优惠 ¥5/¥9）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1325419855",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 258,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1325419855"
+            }
+          ]
+        },
+        {
+          "id": "xiaoyuan-ai-family-auto-month",
+          "name": "VIP 亲友卡 连续包月",
+          "tier": "小猿AI VIP 亲友卡",
+          "cycle": "month",
+          "price": 30,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "family",
+          "audience": "亲友共享（人数以 App 内说明为准）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购名“小猿AI VIP亲友卡连续包月”¥30，描述为“和亲友一起用~”；具体共享人数与规则以 App 内说明为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1325419855",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 30,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1325419855"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1325419855",
+          "title": "App Store 中国区 · 小猿AI - 原「小猿口算」检查作业神器（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/api/apps/v1/catalog/cn/apps/1325419855?platform=web&views=categorizations%2Ctop-in-app-purchasables&l=zh-Hans-CN",
+          "title": "App Store 中国区内购 API（top-in-app-purchasables）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "hundun",
+      "name": "混沌学园",
+      "englishName": "Hundun Academy",
+      "developer": "Hundun Times Beijing Education Technology Co., Ltd.",
+      "category": "growth",
+      "subcategory": "商业思维 / 知识付费",
+      "tagline": "商业思维在线学习，研习社/商学院学籍",
+      "description": "混沌（混沌学园）是面向职场人与创业者的商业思维在线学习平台，提供研习社、商学院等课程与直播回放。App 内以“学籍资格”形式售卖 1 年期会员，研习社新学员 ¥1298、老学员续费 ¥998，商学院 1 年有效期 ¥1298。",
+      "officialUrl": "https://www.hundun.cn/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1112797670",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1112797670",
+      "tags": [
+        "商业思维",
+        "知识付费",
+        "学籍"
+      ],
+      "highlights": [
+        "研习社学籍 1 年有效，有效期内学习研习社内容",
+        "老同学在有效期内续费享 ¥998",
+        "商学院 1 年有效期可观看商学院全部课程直播和回放"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购列表（2026-12-16）。研习社学籍资格（1 年）¥1298（新用户），续费 ¥998（老同学在有效期内续费）；商学院 1 年有效期 ¥1298（可观看商学院全部课程直播和回放）。App 内另有“混沌¥X学习权益”（¥6–¥2998，一次性课程/学习权益）、“研值”充值（¥1–¥998）与赞赏（¥6–¥6998），以及“创新院 2018 年全年课程”¥2998，均不属于周期性会员，未列入 plans。部分学籍 SKU 创建时间较早（offerName 含 2018 等），是否仍可购买以 App 结算页为准。",
+      "plans": [
+        {
+          "id": "hundun-yxs-year",
+          "name": "混沌研习社学籍资格 1年",
+          "tier": "研习社学籍",
+          "cycle": "year",
+          "price": 1298,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "商业学习者/职场人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "新用户加入研习社 1 年学费；App Store 中为一次性购买，无自动续费。",
+          "badge": null,
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1112797670",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 1298,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1112797670"
+            }
+          ]
+        },
+        {
+          "id": "hundun-yxs-renew-year",
+          "name": "混沌研习社学籍资格 1年（续费）",
+          "tier": "研习社学籍",
+          "cycle": "year",
+          "price": 998,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "老学员",
+          "requires": "老同学在有效期内续费",
+          "familyMembers": null,
+          "note": "App Store 内购名“混沌研习社学籍资格（1年，续费）”¥998；描述为老同学在有效期内续费可享。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1112797670",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 998,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1112797670"
+            }
+          ]
+        },
+        {
+          "id": "hundun-sxy-year",
+          "name": "混沌商学院 1年有效期",
+          "tier": "商学院",
+          "cycle": "year",
+          "price": 1298,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "商业学习者/职场人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购名“商学院1年有效期”¥1298；有效期内可观看商学院全部课程直播和回放。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1112797670",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 1298,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1112797670"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1112797670",
+          "title": "App Store 中国区 · 混沌-商业思维在线学习（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/api/apps/v1/catalog/cn/apps/1112797670?platform=web&views=categorizations%2Ctop-in-app-purchasables&l=zh-Hans-CN",
+          "title": "App Store 中国区内购 API（top-in-app-purchasables）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "keke-english",
+      "name": "可可英语",
+      "englishName": "Keke English",
+      "developer": "Beijing Coco Education Technology Co., Ltd.",
+      "category": "growth",
+      "subcategory": "英语听力 / 口语",
+      "tagline": "英语听力口语训练，多档会员卡",
+      "description": "可可英语提供英语听力、口语、词汇与考试等学习资源，App 内设 VIP、白金会员与畅学会员等多档付费会员，覆盖月、季、年及长期使用。App Store 中会员以固定期限卡形式售卖。",
+      "officialUrl": "https://www.kekenet.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id557537604",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id557537604",
+      "tags": [
+        "英语听力",
+        "口语",
+        "会员"
+      ],
+      "highlights": [
+        "VIP 月卡/年卡与两年卡、3 年卡",
+        "白金会员季卡/年卡与终身卡",
+        "畅学会员年卡/终身卡"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购列表（2026-12-16）。App Store 将以下商品标为订阅型内购，但均无自动续费周期字段，名称也均为月卡/季卡/年卡/两年卡，故按非自动续费卡处理。另见：普通 VIP 3 年卡（买 2 送 1）¥198、VIP 终身卡 ¥368、白金会员终身卡 ¥998、畅学会员终身卡 ¥3298；体验卡 5 天 ¥1（普通）/¥3（白金）；晨读训练营（¥698/¥998）为课程，可可币（¥1–¥698）为充值，未列入。",
+      "plans": [
+        {
+          "id": "keke-english-vip-month",
+          "name": "可可英语VIP月卡",
+          "tier": "VIP",
+          "cycle": "month",
+          "price": 29,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "英语学习者",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购名“可可英语VIP月卡”¥29，购买 1 个月 VIP 会员；无自动续费字段。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id557537604",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 29,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id557537604"
+            }
+          ]
+        },
+        {
+          "id": "keke-english-vip-year",
+          "name": "可可英语VIP年卡",
+          "tier": "VIP",
+          "cycle": "year",
+          "price": 99,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "英语学习者",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购名“可可英语VIP年卡”¥99，购买 12 个月 VIP 会员。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id557537604",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 99,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id557537604"
+            }
+          ]
+        },
+        {
+          "id": "keke-english-vip-2year",
+          "name": "可可英语VIP两年卡",
+          "tier": "VIP",
+          "cycle": "year",
+          "price": 188,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "英语学习者",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购名“普通VIP两年卡”¥188，按 year 归档，有效期 2 年；另有“普通VIP 3年卡（买2送1）”¥198，未单列。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id557537604",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 188,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id557537604"
+            }
+          ]
+        },
+        {
+          "id": "keke-english-bj-quarter",
+          "name": "可可英语白金会员季卡",
+          "tier": "白金会员",
+          "cycle": "quarter",
+          "price": 118,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "英语学习者",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购名“可可英语白金会员季卡”¥118，购买 3 个月白金会员。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id557537604",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 118,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id557537604"
+            }
+          ]
+        },
+        {
+          "id": "keke-english-bj-year",
+          "name": "可可英语白金会员年卡",
+          "tier": "白金会员",
+          "cycle": "year",
+          "price": 298,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "英语学习者",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购名“可可英语白金会员年卡”¥298；另有同价“可可白金会员年卡”SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id557537604",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 298,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id557537604"
+            }
+          ]
+        },
+        {
+          "id": "keke-english-cx-year",
+          "name": "可可英语畅学会员年卡",
+          "tier": "畅学会员",
+          "cycle": "year",
+          "price": 998,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "英语学习者",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购名“可可英语畅学会员年卡”¥998；另有同价“可可畅学会员年卡”SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id557537604",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 998,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id557537604"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id557537604",
+          "title": "App Store 中国区 · 可可英语-英语听力口语训练神器（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/api/apps/v1/catalog/cn/apps/557537604?platform=web&views=categorizations%2Ctop-in-app-purchasables&l=zh-Hans-CN",
+          "title": "App Store 中国区内购 API（top-in-app-purchasables）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "babytree",
+      "name": "宝宝树孕育",
+      "englishName": "Babytree Pregnancy",
+      "developer": "宝宝树(北京)信息技术有限公司",
+      "category": "parenting",
+      "subcategory": "备孕孕期 / 育儿社区",
+      "tagline": "备孕孕期育儿社区与 AI 会员",
+      "description": "宝宝树孕育覆盖经期、备孕、怀孕与育儿阶段，提供孕育知识、社区交流与记录工具。App 内设宝宝树会员、AI 超级会员、AI 白金会员及米卡大会员等付费方案，会员可按月/季/年订阅，可免费听部分付费课程、部分实物商品享折扣。",
+      "officialUrl": "https://www.babytree.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id523063187",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id523063187",
+      "tags": [
+        "备孕",
+        "孕期",
+        "育儿"
+      ],
+      "highlights": [
+        "会员可免费听部分 App 内付费课程",
+        "部分实物商品享打折购买优惠",
+        "AI 超级/白金会员与米卡大会员"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购列表（2026-12-16）。宝宝树会员：连续包月 ¥9、连续包季 ¥25、连续包年 ¥60；AI 超级会员连续包月 ¥15；AI 白金会员月卡 ¥25；米卡大会员：连续包月 ¥28、单季 ¥98、单年 ¥298。另见单月会员 ¥18/¥20、3 个月 ¥58、12 个月 ¥98、7 天 ¥8；“周知”订阅（7 天 ¥7 自动续费、4 周 ¥28、52 周 ¥398）；联合会员连续包月 ¥29.9。树币（¥1–¥308）为充值，未列入。",
+      "plans": [
+        {
+          "id": "babytree-vip-auto-month",
+          "name": "宝宝树会员 连续包月",
+          "tier": "宝宝树会员",
+          "cycle": "month",
+          "price": 9,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "备孕/孕期/育儿人群",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“宝宝树会员连续包月”¥9；会员可免费听部分付费课程、部分实物商品打折。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id523063187",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 9,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id523063187"
+            }
+          ]
+        },
+        {
+          "id": "babytree-vip-auto-quarter",
+          "name": "宝宝树会员 连续包季",
+          "tier": "宝宝树会员",
+          "cycle": "quarter",
+          "price": 25,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "备孕/孕期/育儿人群",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“宝宝树连续包季会员”¥25。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id523063187",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 25,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id523063187"
+            }
+          ]
+        },
+        {
+          "id": "babytree-vip-auto-year",
+          "name": "宝宝树会员 连续包年",
+          "tier": "宝宝树会员",
+          "cycle": "year",
+          "price": 60,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "备孕/孕期/育儿人群",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“宝宝树会员连续包年”¥60；另有单月 ¥18/¥20、3 个月 ¥58、12 个月 ¥98 等固定期限 SKU。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id523063187",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 60,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id523063187"
+            }
+          ]
+        },
+        {
+          "id": "babytree-ai-super-auto-month",
+          "name": "宝宝树AI超级会员 连续包月",
+          "tier": "AI超级会员",
+          "cycle": "month",
+          "price": 15,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "备孕/孕期/育儿人群",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“宝宝树AI超级会员连续包月”¥15，自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id523063187",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 15,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id523063187"
+            }
+          ]
+        },
+        {
+          "id": "babytree-ai-platinum-month",
+          "name": "宝宝树AI白金会员 月卡",
+          "tier": "AI白金会员",
+          "cycle": "month",
+          "price": 25,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "备孕/孕期/育儿人群",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“宝宝树AI白金会员月卡”¥25，API 标注为 P1M 自动续费订阅；权益与 AI 超级会员差异以 App 内说明为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id523063187",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 25,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id523063187"
+            }
+          ]
+        },
+        {
+          "id": "babytree-mika-auto-month",
+          "name": "米卡大会员 连续包月",
+          "tier": "米卡大会员",
+          "cycle": "month",
+          "price": 28,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "备孕/孕期/育儿人群",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“米卡大会员-连续包月”¥28；另有单季 ¥98、单年 ¥298（未单列）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id523063187",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 28,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id523063187"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id523063187",
+          "title": "App Store 中国区 · 宝宝树孕育-经期备孕怀孕妈妈育儿AI管家（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/api/apps/v1/catalog/cn/apps/523063187?platform=web&views=categorizations%2Ctop-in-app-purchasables&l=zh-Hans-CN",
+          "title": "App Store 中国区内购 API（top-in-app-purchasables）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "qbb",
+      "name": "亲宝宝",
+      "englishName": "Qinbaobao",
+      "developer": "Dianwang (Beijing) Cloud Computing Co., Ltd.",
+      "category": "parenting",
+      "subcategory": "成长记录 / 科学育儿",
+      "tagline": "成长记录云空间与科学育儿会员",
+      "description": "亲宝宝提供宝宝成长记录云空间、科学育儿知识与家庭共享等功能，帮助家庭记录和陪伴孩子成长。App 内设亲宝宝会员，提供连续包月、连续包年及固定期限月卡/年卡，享会员专属服务。",
+      "officialUrl": "https://www.qbb6.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id672984826",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id672984826",
+      "tags": [
+        "成长记录",
+        "科学育儿",
+        "云空间"
+      ],
+      "highlights": [
+        "成长记录云空间，全程记录宝宝成长",
+        "会员享专属服务",
+        "连续包月/包年自动续费"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购列表（2026-12-16）。亲宝宝会员连续包月 ¥35、连续包年 ¥248、月卡 ¥50、年卡 ¥298。App Store 另有“连续包月会员 ¥1”“连续包年 ¥3”两个疑似新人首期优惠 SKU，未作为常规价；亲宝币（¥6–¥699）、发育测评 ¥49.9、直播课/专家课（¥19.9–¥399）为一次性消费，未列入。",
+      "plans": [
+        {
+          "id": "qbb-auto-month",
+          "name": "亲宝宝会员 连续包月",
+          "tier": "亲宝宝会员",
+          "cycle": "month",
+          "price": 35,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "孕产/育儿家庭",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“亲宝宝会员连续包月”¥35，自动续费 1 个月会员。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id672984826",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 35,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id672984826"
+            }
+          ]
+        },
+        {
+          "id": "qbb-auto-year",
+          "name": "亲宝宝会员 连续包年",
+          "tier": "亲宝宝会员",
+          "cycle": "year",
+          "price": 248,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "孕产/育儿家庭",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“亲宝宝会员连续包年”¥248，自动续费 1 年会员。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id672984826",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 248,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id672984826"
+            }
+          ]
+        },
+        {
+          "id": "qbb-month",
+          "name": "亲宝宝会员 月卡",
+          "tier": "亲宝宝会员",
+          "cycle": "month",
+          "price": 50,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "孕产/育儿家庭",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“亲宝宝会员月卡”¥50，固定 1 个月，非自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id672984826",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 50,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id672984826"
+            }
+          ]
+        },
+        {
+          "id": "qbb-year",
+          "name": "亲宝宝会员 年卡",
+          "tier": "亲宝宝会员",
+          "cycle": "year",
+          "price": 298,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "孕产/育儿家庭",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“亲宝宝会员年卡”¥298，固定 1 年，非自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id672984826",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 298,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id672984826"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id672984826",
+          "title": "App Store 中国区 · 亲宝宝-记录成长,科学育儿（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/api/apps/v1/catalog/cn/apps/672984826?platform=web&views=categorizations%2Ctop-in-app-purchasables&l=zh-Hans-CN",
+          "title": "App Store 中国区内购 API（top-in-app-purchasables）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "xiaobanlong",
+      "name": "小伴龙",
+      "englishName": "Xiaobanlong",
+      "developer": "Shenzhen Youban Technology Co.,Ltd.",
+      "category": "parenting",
+      "subcategory": "儿童启蒙 / 故事绘本",
+      "tagline": "儿童早教故事绘本，会员与 SVIP",
+      "description": "小伴龙是面向 0–6 岁儿童的早教启蒙 App，提供儿歌、故事、绘本动画与互动内容。App 内设小伴龙会员与 SVIP 两档，支持连续包月/包季，也提供 1 年会员及绘本卡等固定期限方案。",
+      "officialUrl": "https://www.youban.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id555615190",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id555615190",
+      "tags": [
+        "儿童启蒙",
+        "故事绘本",
+        "早教"
+      ],
+      "highlights": [
+        "儿童早教故事、儿歌与绘本动画",
+        "会员与 SVIP 两档订阅",
+        "连续包月/包季与 1 年会员可选"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购列表（2026-12-16）。小伴龙会员：连续包月 ¥15、连续包季 ¥45；SVIP：连续包月 ¥25、连续包季 ¥58；固定期限：1 年会员 ¥98、SVIP 1 年 ¥148（SKU 名为“148元会员商品”，商品标识为 year.SVIP）、月卡 ¥28、2 年会员新用户专享 ¥168；绘本卡：月卡 ¥18、季卡 ¥40、年卡 ¥88。App Store 另有大量“X 元会员商品”活动/历史 SKU（¥3–¥698），未逐一列入；龙币（¥1–¥188）为充值。",
+      "plans": [
+        {
+          "id": "xiaobanlong-vip-auto-month",
+          "name": "小伴龙会员 连续包月",
+          "tier": "小伴龙会员",
+          "cycle": "month",
+          "price": 15,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“连续包月会员”¥15，自动续费；另有单月会员 ¥28（非自动续费）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id555615190",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 15,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id555615190"
+            }
+          ]
+        },
+        {
+          "id": "xiaobanlong-vip-auto-quarter",
+          "name": "小伴龙会员 连续包季",
+          "tier": "小伴龙会员",
+          "cycle": "quarter",
+          "price": 45,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“连续包季会员”¥45，自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id555615190",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 45,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id555615190"
+            }
+          ]
+        },
+        {
+          "id": "xiaobanlong-svip-auto-month",
+          "name": "小伴龙SVIP 连续包月",
+          "tier": "SVIP",
+          "cycle": "month",
+          "price": 25,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“SVIP连续包月会员”¥25，自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id555615190",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 25,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id555615190"
+            }
+          ]
+        },
+        {
+          "id": "xiaobanlong-svip-auto-quarter",
+          "name": "小伴龙SVIP 连续包季",
+          "tier": "SVIP",
+          "cycle": "quarter",
+          "price": 58,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“SVIP连续包季会员”¥58，自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id555615190",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 58,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id555615190"
+            }
+          ]
+        },
+        {
+          "id": "xiaobanlong-vip-year",
+          "name": "小伴龙会员 1年",
+          "tier": "小伴龙会员",
+          "cycle": "year",
+          "price": 98,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“1年会员”¥98，固定 1 年，非自动续费。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id555615190",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 98,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id555615190"
+            }
+          ]
+        },
+        {
+          "id": "xiaobanlong-svip-year",
+          "name": "小伴龙SVIP 1年",
+          "tier": "SVIP",
+          "cycle": "year",
+          "price": 148,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购名称为“148元会员商品”，商品标识为 com.youban.xbl.vip.year.SVIP，按 SVIP 年卡归档；SKU 名称未写明年卡，置信度 medium。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id555615190",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 148,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id555615190"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id555615190",
+          "title": "App Store 中国区 · 小伴龙-儿童早教益智启蒙故事绘本（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/api/apps/v1/catalog/cn/apps/555615190?platform=web&views=categorizations%2Ctop-in-app-purchasables&l=zh-Hans-CN",
+          "title": "App Store 中国区内购 API（top-in-app-purchasables）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "erge-duoduo",
+      "name": "儿歌多多",
+      "englishName": "Erge Duoduo",
+      "developer": "Beijing DuoBaoLingDong Technology Co., Ltd",
+      "category": "parenting",
+      "subcategory": "儿歌动画 / 儿童启蒙",
+      "tagline": "儿歌动画绘本，儿童启蒙 VIP",
+      "description": "儿歌多多面向儿童提供儿歌、动画、绘本、故事、识字、拼音与英语字母等启蒙内容。App 内设 VIP 会员，支持连续包月/包年，也提供 3/6/12 个月、3 年及永久 VIP 等固定期限或一次性方案，会员可去广告并畅享会员资源。",
+      "officialUrl": "https://apps.apple.com/cn/app/id894495836",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id894495836",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id894495836",
+      "tags": [
+        "儿歌",
+        "动画",
+        "儿童启蒙"
+      ],
+      "highlights": [
+        "会员可去广告、会员资源随意用",
+        "超清视频与独家课件",
+        "连续包月/包年与多年卡可选"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购列表（2026-12-16）。VIP 连续包月存在 ¥12、¥16、¥48 三个 SKU（另有“活动VIP连续包月”¥16），本表取出现较多的 ¥16；VIP 连续包年 ¥298。固定期限：1 个月 ¥16/¥18/¥28，3 个月 ¥42/¥45，6 个月 ¥78/¥88（半年不在月/季/年口径内，未列入 plans），12 个月 ¥108/¥120/¥138，3 年 ¥198/¥249（按 year 归档），永久 VIP ¥399/¥599/¥618（一次性，未列入）。连续包年 ¥298 与 12 个月非自动续费 SKU（¥108 起）价差较大，且同周期多 SKU 并存，建议以 App 结算页为准；“多点”充值（¥6–¥488）与启蒙优惠包（¥12–¥28）为一次性内容，未列入。",
+      "plans": [
+        {
+          "id": "erge-duoduo-vip-auto-month",
+          "name": "VIP连续包月",
+          "tier": "VIP",
+          "cycle": "month",
+          "price": 16,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 存在 ¥12、¥16、¥48 三档连续包月 SKU（另有“活动VIP连续包月”¥16），本表取出现较多的 ¥16；实际扣费以结算页为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id894495836",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 16,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id894495836"
+            }
+          ]
+        },
+        {
+          "id": "erge-duoduo-vip-quarter",
+          "name": "儿歌多多3个月VIP",
+          "tier": "VIP",
+          "cycle": "quarter",
+          "price": 45,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“儿歌多多3个月VIP”¥45；另有“VIP3个月”¥42。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id894495836",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 45,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id894495836"
+            }
+          ]
+        },
+        {
+          "id": "erge-duoduo-vip-year",
+          "name": "儿歌多多12个月VIP",
+          "tier": "VIP",
+          "cycle": "year",
+          "price": 108,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“儿歌多多12个月VIP”¥108；另有 12 个月 SKU ¥120/¥138，以及自动续费年卡 ¥298，以结算页为准。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id894495836",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 108,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id894495836"
+            }
+          ]
+        },
+        {
+          "id": "erge-duoduo-vip-auto-year",
+          "name": "VIP连续包年",
+          "tier": "VIP",
+          "cycle": "year",
+          "price": 298,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“VIP连续包年(12个月)”¥298，自动续费；与非自动续费 12 个月 SKU（¥108 起）价差较大，以结算页为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id894495836",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 298,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id894495836"
+            }
+          ]
+        },
+        {
+          "id": "erge-duoduo-vip-3year",
+          "name": "儿歌多多3年VIP",
+          "tier": "VIP",
+          "cycle": "year",
+          "price": 198,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“儿歌多多3年VIP”¥198，按 year 归档，有效期 3 年；另有“VIP-3年”¥249。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id894495836",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 198,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id894495836"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id894495836",
+          "title": "App Store 中国区 · 儿歌多多-看动画绘本听音乐故事识汉字拼音学英语字母（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/api/apps/v1/catalog/cn/apps/894495836?platform=web&views=categorizations%2Ctop-in-app-purchasables&l=zh-Hans-CN",
+          "title": "App Store 中国区内购 API（top-in-app-purchasables）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "palfish-huiben",
+      "name": "伴鱼绘本",
+      "englishName": "Palfish Reading",
+      "developer": "Wuhan Qinxuan Technology Co., LTD",
+      "category": "parenting",
+      "subcategory": "儿童英语绘本",
+      "tagline": "儿童中英文绘本，VIP/SVIP 订阅",
+      "description": "伴鱼绘本是面向儿童的英文绘本阅读 App，官方称与牛津、培生等合作，提供原版绘本与分级阅读内容。App 内设 VIP 与 SVIP 连续包月、连续包季、连续包年，以及年卡、终身 VIP 和自然拼读/童谣课程包。",
+      "officialUrl": "https://apps.apple.com/cn/app/id1203189645",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1203189645",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1203189645",
+      "tags": [
+        "儿童英语",
+        "绘本",
+        "分级阅读"
+      ],
+      "highlights": [
+        "牛津、培生全球合作伙伴，甄选全球原版绘本",
+        "VIP 连续包月/季/年与 SVIP 连续包月",
+        "畅读 4000 本国际知名绘本（年卡描述）"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购列表（2026-12-16）。VIP 连续包月 ¥40（首月优惠 SKU ¥30/¥38）、连续包季 ¥108、连续包年 ¥328；SVIP 连续包月 ¥40（与 VIP 同价，权益差异以 App 内说明为准）；固定期限年卡 ¥268；终身 VIP ¥598（一次性，未列入）。自然拼读、鹅妈妈童谣、初级童谣等课程包（¥68–¥598，多为非续期订阅）及“买 1 年送 1 年”类 SKU 未列入。",
+      "plans": [
+        {
+          "id": "palfish-huiben-vip-auto-month",
+          "name": "伴鱼绘本VIP连续包月",
+          "tier": "VIP",
+          "cycle": "month",
+          "price": 40,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 多档“伴鱼绘本VIP连续包月”为 ¥40；另有首月优惠 SKU ¥30/¥38（订阅组“首月优惠包月VIP”）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1203189645",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 40,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1203189645"
+            }
+          ]
+        },
+        {
+          "id": "palfish-huiben-svip-auto-month",
+          "name": "伴鱼绘本SVIP连续包月",
+          "tier": "SVIP",
+          "cycle": "month",
+          "price": 40,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 中 SVIP 连续包月与 VIP 连续包月同为 ¥40，权益差异以 App 内说明为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1203189645",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 40,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1203189645"
+            }
+          ]
+        },
+        {
+          "id": "palfish-huiben-vip-auto-quarter",
+          "name": "伴鱼绘本VIP连续包季",
+          "tier": "VIP",
+          "cycle": "quarter",
+          "price": 108,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“伴鱼绘本VIP连续包季”¥108。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1203189645",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 108,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1203189645"
+            }
+          ]
+        },
+        {
+          "id": "palfish-huiben-vip-auto-year",
+          "name": "伴鱼绘本VIP连续包年",
+          "tier": "VIP",
+          "cycle": "year",
+          "price": 328,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“伴鱼绘本一年自动续期VIP”¥328；“首月优惠包月VIP”组内另有年卡 SKU ¥328。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1203189645",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 328,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1203189645"
+            }
+          ]
+        },
+        {
+          "id": "palfish-huiben-year",
+          "name": "伴鱼绘本年卡",
+          "tier": "VIP",
+          "cycle": "year",
+          "price": 268,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“伴鱼绘本年卡”¥268（非自动续期）；官方描述：畅读 4000 本国际知名绘本。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1203189645",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 268,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1203189645"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1203189645",
+          "title": "App Store 中国区 · 伴鱼绘本-儿童中英文绘本故事（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/api/apps/v1/catalog/cn/apps/1203189645?platform=web&views=categorizations%2Ctop-in-app-purchasables&l=zh-Hans-CN",
+          "title": "App Store 中国区内购 API（top-in-app-purchasables）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "babybus-erge",
+      "name": "宝宝巴士儿歌",
+      "englishName": "BabyBus Kids Songs",
+      "developer": "BABYBUS CO.,LTD",
+      "category": "parenting",
+      "subcategory": "儿歌动画 / 儿童启蒙",
+      "tagline": "儿童儿歌动画，SVIP 连续订阅",
+      "description": "宝宝巴士儿歌提供儿童儿歌、动画、故事与音乐等启蒙内容，是宝宝巴士旗下的儿歌内容 App。App 内设 SVIP 会员，支持连续包月/包季/包年，也提供 1 个月至 3 年等固定期限 SVIP 方案。",
+      "officialUrl": "https://www.babybus.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1278795670",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1278795670",
+      "tags": [
+        "儿歌",
+        "动画",
+        "儿童启蒙"
+      ],
+      "highlights": [
+        "SVIP 连续包月/季/年",
+        "固定期限 1 个月至 3 年 SVIP",
+        "G 币充值用于单内容消费"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购列表（2026-12-16）。SVIP 连续包月 ¥22、连续包季 ¥58、连续包年 ¥178；固定期限：1 个月 ¥30、2 个月 ¥35、3 个月 ¥45/¥78、6 个月 ¥118（半年不在月/季/年口径内，未列入 plans）、1 年 ¥198/¥218、3 年 ¥388；“买 1 年送 1 年”¥198（及搭售卡片机/古诗词卡等 ¥213–¥293）为活动 SKU；G 币（¥8–¥298）为充值，未列入。同周期多 SKU 并存，以结算页为准。",
+      "plans": [
+        {
+          "id": "babybus-erge-svip-auto-month",
+          "name": "连续包月SVIP",
+          "tier": "SVIP",
+          "cycle": "month",
+          "price": 22,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 多档“连续包月SVIP”均为 ¥22（含 4market 等渠道 SKU），描述“每天仅 0.7 元”。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1278795670",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 22,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1278795670"
+            }
+          ]
+        },
+        {
+          "id": "babybus-erge-svip-auto-quarter",
+          "name": "连续包季SVIP",
+          "tier": "SVIP",
+          "cycle": "quarter",
+          "price": 58,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 多档“连续包季SVIP”均为 ¥58，描述“每天仅 0.6 元”。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1278795670",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 58,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1278795670"
+            }
+          ]
+        },
+        {
+          "id": "babybus-erge-svip-auto-year",
+          "name": "连续包年SVIP",
+          "tier": "SVIP",
+          "cycle": "year",
+          "price": 178,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 多档“连续包年SVIP”均为 ¥178，描述“每月仅 14.8 元”。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1278795670",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 178,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1278795670"
+            }
+          ]
+        },
+        {
+          "id": "babybus-erge-svip-month",
+          "name": "1个月SVIP",
+          "tier": "SVIP",
+          "cycle": "month",
+          "price": 30,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“1个月SVIP”¥30，非自动续费（描述“尝鲜价”）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1278795670",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 30,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1278795670"
+            }
+          ]
+        },
+        {
+          "id": "babybus-erge-svip-quarter",
+          "name": "3个月SVIP",
+          "tier": "SVIP",
+          "cycle": "quarter",
+          "price": 78,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“3个月SVIP”¥78；另有 ¥45 的 3 个月 SKU（可能为活动价）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1278795670",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 78,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1278795670"
+            }
+          ]
+        },
+        {
+          "id": "babybus-erge-svip-year",
+          "name": "1年SVIP",
+          "tier": "SVIP",
+          "cycle": "year",
+          "price": 218,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“1年SVIP”¥218；另有 ¥198（买 1 年送 1 年）活动 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1278795670",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 218,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1278795670"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1278795670",
+          "title": "App Store 中国区 · 宝宝巴士儿歌-儿童动画故事音乐家庭早教育儿软件（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/api/apps/v1/catalog/cn/apps/1278795670?platform=web&views=categorizations%2Ctop-in-app-purchasables&l=zh-Hans-CN",
+          "title": "App Store 中国区内购 API（top-in-app-purchasables）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "beva",
+      "name": "贝瓦儿歌",
+      "englishName": "Beva Kids Songs",
+      "developer": "Beijing Slanissue Technology Co., Ltd.",
+      "category": "parenting",
+      "subcategory": "儿歌动画 / 儿童启蒙",
+      "tagline": "儿歌动画故事，VIP 连续订阅",
+      "description": "贝瓦儿歌提供儿歌、动画、故事与绘本等儿童启蒙内容，官方称拥有 5 万+儿歌动画片库与热门 IP 内容。App 内设 VIP 会员，支持连续包月/包季/包年自动续订，也提供 1 个月至 3 年等固定期限 VIP。",
+      "officialUrl": "https://www.beva.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id716603240",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id716603240",
+      "tags": [
+        "儿歌",
+        "动画",
+        "儿童启蒙"
+      ],
+      "highlights": [
+        "5 万+儿歌动画片库",
+        "热门 IP 高清内容",
+        "连续包月/季/年自动续订"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购列表（2026-12-16）。连续包月 VIP ¥25、连续包季 VIP ¥68、连续包年 VIP ¥233（自动续订，可随时取消）；固定期限：1 个月 ¥38、3 个月 ¥78、6 个月 ¥148（半年不在月/季/年口径内，未列入 plans）、12 个月 ¥198、两年 ¥268、三年 ¥298。贝壳（¥8–¥398）为充值，未列入。",
+      "plans": [
+        {
+          "id": "beva-vip-auto-month",
+          "name": "贝瓦儿歌连续包月VIP",
+          "tier": "VIP",
+          "cycle": "month",
+          "price": 25,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“贝瓦儿歌连续包月VIP”¥25，每月自动续订。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id716603240",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 25,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id716603240"
+            }
+          ]
+        },
+        {
+          "id": "beva-vip-auto-quarter",
+          "name": "连续包季VIP",
+          "tier": "VIP",
+          "cycle": "quarter",
+          "price": 68,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“连续包季VIP”¥68，到期自动续订，可随时取消。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id716603240",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 68,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id716603240"
+            }
+          ]
+        },
+        {
+          "id": "beva-vip-auto-year",
+          "name": "连续包年VIP",
+          "tier": "VIP",
+          "cycle": "year",
+          "price": 233,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“连续包年VIP”¥233，到期自动订阅，可随时取消。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id716603240",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 233,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id716603240"
+            }
+          ]
+        },
+        {
+          "id": "beva-vip-month",
+          "name": "1个月",
+          "tier": "VIP",
+          "cycle": "month",
+          "price": 38,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“1个月”¥38（贝瓦儿歌 1 个月 VIP，非自动续费）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id716603240",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 38,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id716603240"
+            }
+          ]
+        },
+        {
+          "id": "beva-vip-quarter",
+          "name": "3个月",
+          "tier": "VIP",
+          "cycle": "quarter",
+          "price": 78,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“3个月”¥78（贝瓦儿歌 3 个月 VIP，非自动续费）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id716603240",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 78,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id716603240"
+            }
+          ]
+        },
+        {
+          "id": "beva-vip-year",
+          "name": "12个月",
+          "tier": "VIP",
+          "cycle": "year",
+          "price": 198,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“12个月”¥198（贝瓦儿歌 12 个月 VIP，非自动续费）；另有 6 个月 ¥148、两年 ¥268、三年 ¥298。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id716603240",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 198,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id716603240"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id716603240",
+          "title": "App Store 中国区 · 贝瓦儿歌-绘本动画故事儿歌大全（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/api/apps/v1/catalog/cn/apps/716603240?platform=web&views=categorizations%2Ctop-in-app-purchasables&l=zh-Hans-CN",
+          "title": "App Store 中国区内购 API（top-in-app-purchasables）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "kaishu",
+      "name": "凯叔讲故事",
+      "englishName": "Kaishu Stories",
+      "developer": "北京凯声文化传媒有限责任公司",
+      "category": "parenting",
+      "subcategory": "儿童故事 / 亲子内容",
+      "tagline": "儿童睡前故事与听书会员",
+      "description": "凯叔讲故事是面向儿童的睡前故事与音频内容 App，提供故事、名著、国学与听书等内容。App 内设凯叔会员（连续包月、季卡、年卡）与凯叔听书会员等付费方案，会员可畅听精品内容并享商城、课程等权益。",
+      "officialUrl": "https://apps.apple.com/cn/app/id998790080",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id998790080",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id998790080",
+      "tags": [
+        "儿童故事",
+        "听书",
+        "亲子内容"
+      ],
+      "highlights": [
+        "畅听海量精品内容、享专属礼包（连续包月描述）",
+        "听书会员免费听百部名著、每周讲一本好书",
+        "年卡可享内容畅听、课程会员价与商城会员价"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购列表（2026-12-16）。凯叔连续包月会员 ¥35；季卡 ¥68/¥78（本表取 ¥78）；年卡会员多档 ¥198–¥648（本表取基础 SKU ¥348）；凯叔听书会员：半年卡 ¥178（半年不在月/季/年口径内，未列入 plans）、年卡 ¥198（另有 ¥348/¥388 年卡 SKU）；“AI 智能会员”：季卡 ¥128、半年卡 ¥198/¥298、年卡 ¥348、两年卡 ¥588（部分为一次性 BUY）。K 币/K 贝（¥1–¥1998）为充值，未列入。年卡与听书会员多 SKU 并存，常规价以结算页为准。",
+      "plans": [
+        {
+          "id": "kaishu-auto-month",
+          "name": "凯叔连续包月会员",
+          "tier": "凯叔会员",
+          "cycle": "month",
+          "price": 35,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“凯叔连续包月会员”¥35，自动续费；描述含畅听海量精品内容、专属礼包、凯叔优选商城全场包邮等。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id998790080",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 35,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id998790080"
+            }
+          ]
+        },
+        {
+          "id": "kaishu-quarter",
+          "name": "凯叔讲故事季卡会员",
+          "tier": "凯叔会员",
+          "cycle": "quarter",
+          "price": 78,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“凯叔讲故事季卡会员”¥78；另有 ¥68 季卡 SKU（可能为活动价）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id998790080",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 78,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id998790080"
+            }
+          ]
+        },
+        {
+          "id": "kaishu-year",
+          "name": "凯叔讲故事年卡会员",
+          "tier": "凯叔会员",
+          "cycle": "year",
+          "price": 348,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 年卡 SKU 多档（¥198–¥648），本表取“凯叔讲故事年卡会员”基础 SKU ¥348；另有“凯叔讲故事会员”¥388/¥488/¥588/¥648 等 SKU，以结算页为准。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id998790080",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 348,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id998790080"
+            }
+          ]
+        },
+        {
+          "id": "kaishu-ts-year",
+          "name": "凯叔听书会员 年卡",
+          "tier": "凯叔听书会员",
+          "cycle": "year",
+          "price": 198,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“凯叔听书会员”年卡 ¥198，免费听百部名著、每周讲一本好书；另有 ¥348/¥388 年卡 SKU 及半年卡 ¥178。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id998790080",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 198,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id998790080"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id998790080",
+          "title": "App Store 中国区 · 凯叔讲故事—儿童睡前故事大全（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/api/apps/v1/catalog/cn/apps/998790080?platform=web&views=categorizations%2Ctop-in-app-purchasables&l=zh-Hans-CN",
+          "title": "App Store 中国区内购 API（top-in-app-purchasables）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "ihuman-shizi",
+      "name": "洪恩识字",
+      "englishName": "iHuman Chinese",
+      "developer": "iHuman Inc.",
+      "category": "parenting",
+      "subcategory": "儿童识字启蒙",
+      "tagline": "儿童识字与子集绘本订阅",
+      "description": "洪恩识字是 iHuman 旗下的儿童识字启蒙 App，通过互动内容帮助儿童识字，并配套“子集绘本”阅读内容。App 内订阅为“识字+子集绘本”月卡、季卡、年卡，另有永久包、拼音/英语等组合永久权益。",
+      "officialUrl": "https://www.ihuman.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1139733348",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1139733348",
+      "tags": [
+        "识字",
+        "儿童启蒙",
+        "绘本"
+      ],
+      "highlights": [
+        "识字 + 子集绘本月/季/年卡",
+        "App Store 标注为 P1M/P3M/P1Y 订阅",
+        "永久包与多科组合永久权益可选"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购列表（2026-12-16）。订阅为“识字+子集绘本”月卡 ¥24、季卡 ¥68、年卡 ¥198（P1M/P3M/P1Y，自动续费；另有同价“优惠价”SKU）。非周期项：识字+子集绘本永久包 ¥388/¥363、识字+子集绘本+拼音永久包 ¥568、识字+拼音+思维+ABC 永久包 ¥1148、子集绘本包 ¥158、识字+子集绘本+成语永久包 ¥448、拼音/英语启蒙/思维永久权益、洪豆充值（¥6–¥98）等；“AI快读老客专享年卡”¥200（老客专享）未单列。",
+      "plans": [
+        {
+          "id": "ihuman-shizi-month",
+          "name": "识字+子集绘本月卡",
+          "tier": "VIP",
+          "cycle": "month",
+          "price": 24,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“识字 + 子集绘本月卡”¥24，P1M 订阅；另有同价“优惠价”SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1139733348",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 24,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1139733348"
+            }
+          ]
+        },
+        {
+          "id": "ihuman-shizi-quarter",
+          "name": "识字+子集绘本季卡",
+          "tier": "VIP",
+          "cycle": "quarter",
+          "price": 68,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“识字 + 子集绘本季卡”¥68，P3M 订阅；另有同价“优惠价”SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1139733348",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 68,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1139733348"
+            }
+          ]
+        },
+        {
+          "id": "ihuman-shizi-year",
+          "name": "识字+子集绘本年卡",
+          "tier": "VIP",
+          "cycle": "year",
+          "price": 198,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“识字 + 子集绘本年卡”¥198，P1Y 订阅；另有同价“优惠价”SKU。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1139733348",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 198,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1139733348"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1139733348",
+          "title": "App Store 中国区 · 洪恩识字-儿童识字启蒙必备（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/api/apps/v1/catalog/cn/apps/1139733348?platform=web&views=categorizations%2Ctop-in-app-purchasables&l=zh-Hans-CN",
+          "title": "App Store 中国区内购 API（top-in-app-purchasables）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "ihuman-pinyin",
+      "name": "洪恩拼音",
+      "englishName": "iHuman Pinyin",
+      "developer": "iHuman Inc.",
+      "category": "parenting",
+      "subcategory": "儿童拼音启蒙",
+      "tagline": "儿童拼音拼读，季卡/年卡订阅",
+      "description": "洪恩拼音是 iHuman 旗下的儿童拼音启蒙 App，通过趣味互动帮助儿童学习拼音拼读，并可与识字、数学等科目组合。App 内订阅为拼音季卡、拼音年卡，以及“识字（含子集）+拼音+数学”多科年卡。",
+      "officialUrl": "https://www.ihuman.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1460344926",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1460344926",
+      "tags": [
+        "拼音",
+        "儿童启蒙",
+        "拼读"
+      ],
+      "highlights": [
+        "拼音季卡/年卡订阅",
+        "识字（含子集）+拼音+数学多科年卡",
+        "拼音永久包与全科题库可选"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购列表（2026-12-16）。拼音季卡 ¥98、拼音年卡 ¥198（P3M/P1Y 订阅）；“识字（含子集）+拼音+数学年卡订阅”¥598（P1Y 多科组合）。App Store 未上架拼音月卡。非周期项：拼音永久包 ¥228、全科题库 ¥98、拼音+全科题库永久包 ¥288、拼音+思维永久包 ¥473、识字+子集绘本+拼音永久包 ¥568、识字+拼音+思维+ABC 永久包 ¥1148 等，未列入。",
+      "plans": [
+        {
+          "id": "ihuman-pinyin-quarter",
+          "name": "拼音季卡",
+          "tier": "VIP会员",
+          "cycle": "quarter",
+          "price": 98,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“拼音季卡”¥98，P3M 订阅；App Store 未上架拼音月卡。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1460344926",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 98,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1460344926"
+            }
+          ]
+        },
+        {
+          "id": "ihuman-pinyin-year",
+          "name": "拼音年卡",
+          "tier": "VIP会员",
+          "cycle": "year",
+          "price": 198,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“拼音年卡”¥198，P1Y 订阅。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1460344926",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 198,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1460344926"
+            }
+          ]
+        },
+        {
+          "id": "ihuman-pinyin-bundle-year",
+          "name": "识字（含子集）+拼音+数学 年卡订阅",
+          "tier": "多科年卡",
+          "cycle": "year",
+          "price": 598,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "bundle",
+          "audience": "需要识字+拼音+数学组合学习的儿童",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“识字（含子集）+拼音+数学年卡订阅”¥598，P1Y 订阅，按多科组合 bundle 归档。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1460344926",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 598,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1460344926"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1460344926",
+          "title": "App Store 中国区 · 洪恩拼音 - 儿童趣味拼音拼读（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/api/apps/v1/catalog/cn/apps/1460344926?platform=web&views=categorizations%2Ctop-in-app-purchasables&l=zh-Hans-CN",
+          "title": "App Store 中国区内购 API（top-in-app-purchasables）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "ihuman-english",
+      "name": "洪恩英语",
+      "englishName": "iHuman English",
+      "developer": "iHuman Inc.",
+      "category": "parenting",
+      "subcategory": "儿童英语启蒙",
+      "tagline": "儿童英语启蒙，畅享会员与小学系统课",
+      "description": "洪恩英语是 iHuman 旗下的儿童英语启蒙 App，覆盖字母启蒙、主题系统课与小学阶段内容。App 内设包月/季/年畅享会员与“小学系统课年卡订阅”，另有 VIP/SVIP 永久会员及多类课程永久包。",
+      "officialUrl": "https://www.ihuman.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1176835541",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1176835541",
+      "tags": [
+        "儿童英语",
+        "英语启蒙",
+        "自然拼读"
+      ],
+      "highlights": [
+        "包月/季/年畅享会员自动续费",
+        "小学系统课年卡订阅",
+        "VIP/SVIP 永久会员可选"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购列表（2026-12-16）。包月畅享会员 ¥28、季卡 ¥78、包年畅享会员 ¥268（P1M/P3M/P1Y 自动续费）；小学系统课年卡订阅 ¥398（P1Y）。非周期/一次性项：小学系统课 1 年卡 ¥398、双年卡 ¥788、三年卡 ¥998；VIP 永久会员 ¥388、SVIP 永久会员 ¥568、“VIP+小学培优”永久会员 ¥1288；主题系统课、分级阅读、牛津全阶等课程包（¥1–¥958）；均未列入。",
+      "plans": [
+        {
+          "id": "ihuman-english-auto-month",
+          "name": "包月畅享会员",
+          "tier": "VIP",
+          "cycle": "month",
+          "price": 28,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“包月畅享会员”¥28，P1M 订阅（洪恩少儿英语 VIP 包月畅享会员）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1176835541",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 28,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1176835541"
+            }
+          ]
+        },
+        {
+          "id": "ihuman-english-quarter",
+          "name": "季卡",
+          "tier": "VIP",
+          "cycle": "quarter",
+          "price": 78,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“季卡”¥78，P3M 订阅。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1176835541",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 78,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1176835541"
+            }
+          ]
+        },
+        {
+          "id": "ihuman-english-auto-year",
+          "name": "包年畅享会员",
+          "tier": "VIP",
+          "cycle": "year",
+          "price": 268,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“包年畅享会员”¥268，P1Y 订阅。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1176835541",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 268,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1176835541"
+            }
+          ]
+        },
+        {
+          "id": "ihuman-english-primary-year",
+          "name": "小学系统课年卡订阅",
+          "tier": "小学VIP",
+          "cycle": "year",
+          "price": 398,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "小学阶段儿童",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“小学系统课年卡订阅”¥398，P1Y 订阅；另有同名一次性 1 年卡 ¥398。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1176835541",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 398,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1176835541"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1176835541",
+          "title": "App Store 中国区 · 洪恩英语  — 启蒙小学全覆盖（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/api/apps/v1/catalog/cn/apps/1176835541?platform=web&views=categorizations%2Ctop-in-app-purchasables&l=zh-Hans-CN",
+          "title": "App Store 中国区内购 API（top-in-app-purchasables）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "jiao-jiao",
+      "name": "叫叫",
+      "englishName": "JoJo Reading",
+      "developer": "Shusheng Chengdu Technology Co., Ltd.",
+      "category": "parenting",
+      "subcategory": "儿童阅读 / 伴读",
+      "tagline": "儿童阅读与伴读权益",
+      "description": "叫叫是面向儿童的阅读与数字内容平台，提供阅读内容与“伴读”音视频板块。App 内付费会员为“伴读权益”，分周卡、月卡、季卡与 1 年 VIP，另有阅读系统包、体验课与训练营等一次性产品。",
+      "officialUrl": "https://apps.apple.com/cn/app/id1452464635",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1452464635",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1452464635",
+      "tags": [
+        "儿童阅读",
+        "伴读",
+        "儿童启蒙"
+      ],
+      "highlights": [
+        "伴读板块音视频内容免费使用",
+        "伴读权益月卡/季卡/1 年 VIP",
+        "系统包与体验课可选"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购列表（2026-12-16）。伴读权益月卡 ¥35、季卡 ¥108、1 年 VIP 权益 ¥398；另有周卡 ¥9.9（周期为周，未列入月/季/年 plans）。非周期项：系统包 ¥1988（一次性）、1 元体验包、1 元轻课、9.9 元训练营/主题课，未列入。App Store 将上述商品标为订阅型内购，但均无自动续费周期字段，故按固定期限卡处理。",
+      "plans": [
+        {
+          "id": "jiao-jiao-bandu-month",
+          "name": "伴读权益月卡",
+          "tier": "伴读权益",
+          "cycle": "month",
+          "price": 35,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“伴读权益月卡”¥35，购买后可获得伴读板块 30 天体验时长；无自动续费周期字段。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1452464635",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 35,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1452464635"
+            }
+          ]
+        },
+        {
+          "id": "jiao-jiao-bandu-quarter",
+          "name": "伴读权益季卡",
+          "tier": "伴读权益",
+          "cycle": "quarter",
+          "price": 108,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“伴读权益季卡”¥108，可获得伴读板块 90 天体验时长。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1452464635",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 108,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1452464635"
+            }
+          ]
+        },
+        {
+          "id": "jiao-jiao-bandu-year",
+          "name": "伴读 1 年 VIP 权益",
+          "tier": "伴读权益",
+          "cycle": "year",
+          "price": 398,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“伴读 1 年 VIP 权益”¥398，可免费使用伴读更多音视频内容。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1452464635",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 398,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1452464635"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1452464635",
+          "title": "App Store 中国区 · 叫叫-学阅读选叫叫（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/api/apps/v1/catalog/cn/apps/1452464635?platform=web&views=categorizations%2Ctop-in-app-purchasables&l=zh-Hans-CN",
+          "title": "App Store 中国区内购 API（top-in-app-purchasables）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "kada-reading",
+      "name": "KaDa阅读",
+      "englishName": "KaDa Reading",
+      "developer": "杭州红花朵朵网络技术有限公司",
+      "category": "parenting",
+      "subcategory": "儿童绘本阅读",
+      "tagline": "0–15 岁儿童绘本阅读会员",
+      "description": "KaDa阅读（原 KaDa 故事）是面向 0–15 岁儿童的绘本与故事阅读平台，提供绘本、故事、国学与科普等内容。App 内设季卡、年度会员、SVIP 年卡、两年卡等会员方案，另有金豆充值与单本绘本/故事购买。",
+      "officialUrl": "https://apps.apple.com/cn/app/id990142347",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id990142347",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id990142347",
+      "tags": [
+        "儿童绘本",
+        "阅读",
+        "儿童启蒙"
+      ],
+      "highlights": [
+        "0–15 岁儿童精品图书馆（官方描述）",
+        "季卡/年度会员/SVIP 年卡",
+        "两年卡与 5 年会员可选"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购列表（2026-12-16）。可见：季卡会员 ¥128、年度会员 ¥398、SVIP 会员年卡 ¥388（另有“购买SVIP年卡”¥328）、两年卡会员 ¥498、5 年会员 ¥498、“购买会员1048”¥998，以及大量“购买会员 ¥118–¥698”SKU。部分内购描述中的金额与商品名不一致（如“季卡会员”描述为 ¥118、“年度会员”描述为 ¥348），疑为历史/活动 SKU；金豆充值（¥6–¥998）、单本绘本/故事（¥8–¥148）、优才计划 ¥398 未列入。常规价与周期以 App 结算页为准。",
+      "plans": [
+        {
+          "id": "kada-reading-quarter",
+          "name": "季卡会员",
+          "tier": "会员",
+          "cycle": "quarter",
+          "price": 128,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“季卡会员”¥128；该 SKU 描述写“支付118元”，与商品名价格不一致，以结算页为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id990142347",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 128,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id990142347"
+            }
+          ]
+        },
+        {
+          "id": "kada-reading-year",
+          "name": "年度会员",
+          "tier": "会员",
+          "cycle": "year",
+          "price": 398,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“年度会员”¥398；该 SKU 描述写“支付348元”，与商品名价格不一致，以结算页为准。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id990142347",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 398,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id990142347"
+            }
+          ]
+        },
+        {
+          "id": "kada-reading-svip-year",
+          "name": "SVIP 会员年卡",
+          "tier": "SVIP",
+          "cycle": "year",
+          "price": 388,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“购买SVIP会员年卡”¥388；另有“购买SVIP年卡”¥328，疑为活动/历史 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id990142347",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 388,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id990142347"
+            }
+          ]
+        },
+        {
+          "id": "kada-reading-2year",
+          "name": "两年卡会员",
+          "tier": "会员",
+          "cycle": "year",
+          "price": 498,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "儿童及家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“两年卡会员”¥498，按 year 归档，有效期 2 年；另有“5年会员”¥498、“购买会员1048”¥998。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id990142347",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 498,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id990142347"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id990142347",
+          "title": "App Store 中国区 · KaDa阅读-儿童绘本故事启蒙大全（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/api/apps/v1/catalog/cn/apps/990142347?platform=web&views=categorizations%2Ctop-in-app-purchasables&l=zh-Hans-CN",
+          "title": "App Store 中国区内购 API（top-in-app-purchasables）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    }
+  ]
+}
