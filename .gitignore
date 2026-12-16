@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# build outputs
+dist/
+dist-appstore/
+live-data/
+qa/screenshots/
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+ios/App/App/public/
+ios/App/Pods/
+ios/App/App.xcworkspace/xcuserdata/
+ios/App/App.xcodeproj/xcuserdata/
+.DS_Store
+
+# local toolchain / secrets
+.toolchains/
+.env.local
+.env.*.local
+legal.config.local.json
+
+# 本地打包产物（体积较大；交付时另行提供）
+release/*.apk
+release/logs/
+*.keystore

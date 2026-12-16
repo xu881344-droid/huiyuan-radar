@@ -1,0 +1,53 @@
+{
+  "name": "huiyuan-radar",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "会员雷达 — 国产应用会员价格与关注清单（PWA）",
+  "scripts": {
+    "dev": "node scripts/sync-data.mjs && vite --host 127.0.0.1 --port 5173",
+    "build": "node scripts/sync-data.mjs && tsc -b && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "sync:data": "node scripts/sync-data.mjs",
+    "merge:data": "node scripts/merge-research.mjs",
+    "icons": "node scripts/build-app-icons.mjs",
+    "pwa-assets": "node scripts/build-app-icons.mjs",
+    "ios:assets": "node scripts/build-ios-assets.mjs",
+    "legal:build": "node scripts/build-legal.mjs",
+    "typecheck": "tsc -b --pretty false",
+    "qa": "node scripts/qa.mjs",
+    "qa:appstore": "node scripts/qa-appstore.mjs",
+    "serve:appstore": "node scripts/serve.mjs --dir=dist-appstore --port=4180",
+    "build:appstore": "node scripts/sync-data.mjs && tsc -b && vite build --mode appstore && node scripts/postbuild-appstore.mjs",
+    "store:assets": "node scripts/build-store-assets.mjs",
+    "store:assets:safe": "node scripts/build-store-assets.mjs --base=http://127.0.0.1:4180 --out=app-store-assets/screenshots-safe",
+    "store:captioned": "node scripts/build-store-captioned.mjs",
+    "ios:appstore": "node scripts/sync-ios-appstore.mjs",
+    "ios:appstore:sync": "node scripts/sync-ios-appstore.mjs --sync",
+    "desktop:package": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/package-desktop.ps1",
+    "android:assets": "node scripts/android-assets.mjs",
+    "android:build": "node scripts/android-build.mjs",
+    "android:build:fast": "node scripts/android-build.mjs --skip-web",
+    "android:release": "node scripts/android-build.mjs --release",
+    "android:verify": "node scripts/android-verify.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource-variable/noto-sans-sc": "^5.3.2",
+    "lucide-react": "^1.92.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.2.0",
+    "playwright-core": "^1.66.0",
+    "sharp": "^0.35.6",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.8",
+    "vite-plugin-pwa": "^2.0.0"
+  }
+}

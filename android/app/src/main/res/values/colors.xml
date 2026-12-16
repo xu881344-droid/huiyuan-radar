@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 会员雷达品牌色（取自应用图标） -->
+    <color name="colorPrimary">#082A44</color>
+    <color name="colorPrimaryDark">#082A44</color>
+    <color name="colorAccent">#9FE1FF</color>
+    <color name="splash_background">#082A44</color>
+    <color name="app_background">#EEF7FF</color>
+</resources>
