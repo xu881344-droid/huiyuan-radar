@@ -12,31 +12,31 @@ const iconSvg = (size = 512) => `
 <svg width="${size}" height="${size}" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <radialGradient id="bg" cx="82%" cy="6%" r="112%">
-      <stop offset="0%" stop-color="#314A34"/>
-      <stop offset="48%" stop-color="#17241B"/>
-      <stop offset="100%" stop-color="#0A0F0C"/>
+      <stop offset="0%" stop-color="#6FCBFF"/>
+      <stop offset="48%" stop-color="#1E8FE0"/>
+      <stop offset="100%" stop-color="#0A3E66"/>
     </radialGradient>
     <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#D9F36B" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#D9F36B" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#EAF9FF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#EAF9FF" stop-opacity="0"/>
     </linearGradient>
     <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="10"/>
     </filter>
   </defs>
   <rect width="512" height="512" fill="url(#bg)"/>
-  <circle cx="256" cy="256" r="224" fill="none" stroke="#D9F36B" stroke-opacity="0.08" stroke-width="2"/>
-  <circle cx="256" cy="256" r="172" fill="none" stroke="#D9F36B" stroke-opacity="0.16" stroke-width="2"/>
-  <circle cx="256" cy="256" r="120" fill="none" stroke="#D9F36B" stroke-opacity="0.28" stroke-width="3"/>
+  <circle cx="256" cy="256" r="224" fill="none" stroke="#EAF9FF" stroke-opacity="0.10" stroke-width="2"/>
+  <circle cx="256" cy="256" r="172" fill="none" stroke="#EAF9FF" stroke-opacity="0.18" stroke-width="2"/>
+  <circle cx="256" cy="256" r="120" fill="none" stroke="#EAF9FF" stroke-opacity="0.32" stroke-width="3"/>
   <path d="M256 256 L256 32 A224 224 0 0 1 449 128 Z" fill="url(#sweep)" opacity="0.45"/>
-  <path d="M256 84 A172 172 0 0 1 414 180" fill="none" stroke="#D9F36B" stroke-width="10" stroke-linecap="round"/>
-  <path d="M256 136 A120 120 0 0 1 362 196" fill="none" stroke="#D9F36B" stroke-width="5" stroke-linecap="round" stroke-opacity="0.75"/>
-  <circle cx="405" cy="164" r="34" fill="#FF6A45" opacity="0.22" filter="url(#soft)"/>
-  <circle cx="405" cy="164" r="20" fill="#FF6A45"/>
-  <circle cx="405" cy="164" r="30" fill="none" stroke="#FF6A45" stroke-opacity="0.4" stroke-width="3"/>
-  <circle cx="256" cy="256" r="78" fill="#F6F2E1"/>
-  <circle cx="256" cy="256" r="78" fill="none" stroke="#D9F36B" stroke-opacity="0.55" stroke-width="3"/>
-  <g stroke="#131714" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <path d="M256 84 A172 172 0 0 1 414 180" fill="none" stroke="#EAF9FF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M256 136 A120 120 0 0 1 362 196" fill="none" stroke="#EAF9FF" stroke-width="5" stroke-linecap="round" stroke-opacity="0.75"/>
+  <circle cx="405" cy="164" r="34" fill="#FF7A52" opacity="0.22" filter="url(#soft)"/>
+  <circle cx="405" cy="164" r="20" fill="#FF7A52"/>
+  <circle cx="405" cy="164" r="30" fill="none" stroke="#FF7A52" stroke-opacity="0.4" stroke-width="3"/>
+  <circle cx="256" cy="256" r="78" fill="#F8FCFF"/>
+  <circle cx="256" cy="256" r="78" fill="none" stroke="#C8F0FF" stroke-opacity="0.65" stroke-width="3"/>
+  <g stroke="#0A3556" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <path d="M220 214 L256 256 L292 214"/>
     <path d="M256 256 V310"/>
     <path d="M224 268 H288"/>
@@ -55,7 +55,7 @@ async function png(size, file, maskable = false) {
     // 留出安全区：内容缩到 84%
     const inner = Math.round(size * 0.84);
     const canvas = sharp({
-      create: { width: size, height: size, channels: 4, background: '#0D1310' },
+      create: { width: size, height: size, channels: 4, background: '#0A3E66' },
     });
     const layer = await sharp(svgBuffer).resize(inner, inner).png().toBuffer();
     const offset = Math.round((size - inner) / 2);
@@ -78,7 +78,7 @@ const storeDir = path.join(ROOT, 'app-store-assets');
 await fs.mkdir(storeDir, { recursive: true });
 await sharp(svgBuffer)
   .resize(1024, 1024)
-  .flatten({ background: '#0D1310' })
+  .flatten({ background: '#0A3E66' })
   .png()
   .toFile(path.join(storeDir, 'AppIcon-1024.png'));
 

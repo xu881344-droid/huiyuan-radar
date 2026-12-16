@@ -255,7 +255,7 @@ export function AppDetailPage() {
         <div
           className="detail-glow"
           style={
-            service.icon
+            service.icon && !safeStore
               ? { backgroundImage: `url("${service.icon.replace(/^\//, '')}")` }
               : undefined
           }

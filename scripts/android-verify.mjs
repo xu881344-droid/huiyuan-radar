@@ -190,7 +190,7 @@ async function verifyApk(apk) {
   const checks = [
     ['包名 applicationId', packageName === 'com.huiyuan.radar', `期望 com.huiyuan.radar，实际 "${packageName}"`],
     ['versionName', versionName === expectedVersion, `期望 ${expectedVersion}，实际 "${versionName}"`],
-    ['versionCode', versionCode === '1', `期望 1，实际 "${versionCode}"`],
+      ['versionCode', versionCode === '2', `期望 2，实际 "${versionCode}"`],
     ['minSdk', minSdk === '26', `期望 26（Android 8.0），实际 "${minSdk}"`],
     ['targetSdk', targetSdk === '37', `期望 37，实际 "${targetSdk}"`],
     ['compileSdk', compileSdk === '37', `期望 37，实际 "${compileSdk}"`],

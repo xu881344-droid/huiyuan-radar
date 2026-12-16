@@ -1,0 +1,1569 @@
+{
+  "meta": {
+    "researchedAt": "2026-12-16",
+    "categories": [
+      "growth"
+    ],
+    "notes": "本文件为“扩充应用组 3（学习/教育/健康）”10 个应用中的 8 个，共 40 个订阅/会员方案；墨墨背单词（仅一次性单词上限/补签卡，无会员订阅）与不背单词（会员通过酷币兑换，App Store 仅售酷币，无公开可核验会员价）跳过，详见 research/extra2-growth-notes.md。价格以 2026-12-16 中国区 App Store 内购列表或官方页面为准；粉笔按官方 FAQ 标注不自动续费；华图/中公会员在官方商城/网校售卖；网易云课堂、中国大学MOOC、每日英语听力、欧路词典、作业帮来自 App Store 内购列表；作业帮同一权益多 SKU 并存，已标注。个别长期/终身/4年 SKU 按 year 归档并在 note 说明，一次性课程/学习币/单词上限写入 priceNote。"
+  },
+  "services": [
+    {
+      "id": "fenbi",
+      "name": "粉笔",
+      "englishName": "Fenbi",
+      "developer": "北京粉笔蓝天科技有限公司",
+      "category": "growth",
+      "subcategory": "公考 / 事业单位 / 教师备考",
+      "tagline": "公考事考教招笔试会员与题库",
+      "description": "粉笔覆盖公务员、事业单位、教师、法考、考研等考试，提供题库、直播课与会员服务；笔试会员按科目和时长分为行测/申论单科、双会员及 SVIP 等，解锁视频解析、申论批改、模考报告等权益。",
+      "officialUrl": "https://www.fenbi.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id584660358",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id584660358",
+      "tags": [
+        "公考",
+        "事业单位",
+        "教资"
+      ],
+      "highlights": [
+        "行测会员：真题视频解析、考情分析、会员经典课与模考报告",
+        "申论会员：单题/套卷智能批改与视频解析",
+        "会员到期不自动续费，需手动续购"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购列表（2026-12-16）显示：行测/申论单科 1个月 ¥39、3个月 ¥89、6个月 ¥169、1年 ¥309；行测+申论双会员 1个月 ¥66、2个月 ¥106、3个月 ¥136、6个月 ¥258、1年 ¥458；行测SVIP 1个月 ¥49（另见 ¥62 SKU）、双SVIP 1个月 ¥89（另见 ¥112 SKU）。另售 7天/15天/省考/国考等短期或考季会员（如行测7天 ¥9.9、职测+综应15天 ¥26、省考双会员至2027-03-14 ¥125）及直播课币（¥1–¥108）、面试会员等，未单列。按官方 FAQ，会员到期不自动续费；2026-12-03 官方公告称 12-07 起调整笔试会员价格，最终以 App 结算页为准。",
+      "plans": [
+        {
+          "id": "fenbi-xingce-month",
+          "name": "行测会员 1个月",
+          "tier": "行测会员",
+          "cycle": "month",
+          "price": 39,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "公考/事考考生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“行测会员一个月”¥39；按粉笔官方 FAQ，会员到期不自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id584660358",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 39,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id584660358"
+            }
+          ]
+        },
+        {
+          "id": "fenbi-shenlun-month",
+          "name": "申论会员 1个月",
+          "tier": "申论会员",
+          "cycle": "month",
+          "price": 39,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "公考/事考考生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“申论会员一个月”¥39；不自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id584660358",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 39,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id584660358"
+            }
+          ]
+        },
+        {
+          "id": "fenbi-dual-month",
+          "name": "行测+申论双会员 1个月",
+          "tier": "行测+申论双会员",
+          "cycle": "month",
+          "price": 66,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "公考/事考考生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“一月行测申论双会员”¥66；不自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id584660358",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 66,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id584660358"
+            }
+          ]
+        },
+        {
+          "id": "fenbi-dual-quarter",
+          "name": "行测+申论双会员 3个月",
+          "tier": "行测+申论双会员",
+          "cycle": "quarter",
+          "price": 136,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "公考/事考考生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“行测申论双会员3月”¥136（约¥45.3/月）；不自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id584660358",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 136,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id584660358"
+            }
+          ]
+        },
+        {
+          "id": "fenbi-dual-year",
+          "name": "行测+申论双会员 1年",
+          "tier": "行测+申论双会员",
+          "cycle": "year",
+          "price": 458,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "公考/事考考生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“行测+申论会员1年”¥458（约¥38.2/月）；不自动续费，到期需手动续购。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id584660358",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 458,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id584660358"
+            }
+          ]
+        },
+        {
+          "id": "fenbi-xingce-svip-month",
+          "name": "行测SVIP会员 1个月",
+          "tier": "行测SVIP",
+          "cycle": "month",
+          "price": 49,
+          "listPrice": 62,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "公考/事考考生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 同时列有“行测SVIP会员1个月”¥62 与“行测SVIP 1个月”¥49（2026jj）两个 SKU；2026-12-03 官方调价公告列示行测/申论SVIP 1个月 ¥49，以结算页为准。",
+          "badge": "优惠中",
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id584660358",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 49,
+              "note": "当前优惠价（另见 ¥62 SKU）",
+              "sourceUrl": "https://apps.apple.com/cn/app/id584660358"
+            }
+          ]
+        },
+        {
+          "id": "fenbi-dual-svip-month",
+          "name": "行测+申论双SVIP 1个月",
+          "tier": "双SVIP",
+          "cycle": "month",
+          "price": 89,
+          "listPrice": 112,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "公考/事考考生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 同时列有“双SVIP会员1个月”¥112 与“行测申论双SVIP会员1个月”¥89（2026jj）两个 SKU；以结算页为准。",
+          "badge": "优惠中",
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id584660358",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 89,
+              "note": "当前优惠价（另见 ¥112 SKU）",
+              "sourceUrl": "https://apps.apple.com/cn/app/id584660358"
+            }
+          ]
+        },
+        {
+          "id": "fenbi-xingce-year",
+          "name": "行测会员 1年",
+          "tier": "行测会员",
+          "cycle": "year",
+          "price": 309,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "公考/事考考生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“行测会员1年”¥309（约¥25.8/月）；另有行测会员6个月 ¥169、3个月 ¥89、2个月 ¥66；不自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id584660358",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 309,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id584660358"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id584660358",
+          "title": "粉笔 App Store 页面（官方内购列表：行测/申论/双会员/SVIP）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://fenbi.com/depot/fenbi-qa-center/index.html",
+          "title": "粉笔常见问题：会员服务期、购买后不自动续费",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://news.qq.com/rain/a/20261203A0DKLB00",
+          "title": "粉笔：公务员事业单位教师笔试会员12月7日中午12点将进行调价（2026-12-03）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.fenbi.com/",
+          "title": "粉笔官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "huatu",
+      "name": "华图在线",
+      "englishName": "Huatu Online",
+      "developer": "华图教育科技有限公司",
+      "category": "growth",
+      "subcategory": "公考 / 事业单位",
+      "tagline": "华图大会员与公考课程",
+      "description": "华图在线是华图教育旗下在线教育平台，覆盖公务员、事业单位、教师、三支一扶、医疗等招录考试培训；官方商城另售“华图大会员”，含事业单位和公务员基础权益及尊享特权。",
+      "officialUrl": "https://www.huatu.com/",
+      "officialPriceUrl": "https://www.huatu.com/page/xd/collectionList?collectionCode=R89051SL1&shopGoodsId=G39Q",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id940376535",
+      "tags": [
+        "公考",
+        "事业单位",
+        "华图大会员"
+      ],
+      "highlights": [
+        "华图大会员含事业单位和公务员基础权益及尊享特权",
+        "课程有效期5年内可观看",
+        "App Store 内购为图贝充值，会员在官方商城售卖"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "华图在线 App Store 内购仅为图贝充值（¥1–¥698 等，部分档位赠送图币），未见订阅型会员内购；会员与课程在官方商城/华图在线 App 内单独售卖。华图大会员另有 6个月 ¥200（原价 ¥210，立减 ¥10）未计入 plans；官方页面另见“华图会员”（基础权益）3个月 ¥82 等旧/低档 SKU，以及已下架的“华图VIP会员 12个月 ¥199”，均未单列。会员为固定期限产品，非自动续费；价格以商城结算页为准。",
+      "plans": [
+        {
+          "id": "huatu-bigvip-month",
+          "name": "华图大会员 1个月",
+          "tier": "华图大会员",
+          "cycle": "month",
+          "price": 39,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（华图在线）",
+          "kind": "personal",
+          "audience": "公考/事业单位考生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "华图官方商城“华图大会员 1个月”¥39；包含事业单位和公务员基础权益及尊享特权；一次性购买，非自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://www.huatu.com/page/xd/courseDetail/KCW1Q3OA78?collectionCode=R89051SL1&shopGoodsId=DYCs",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 39,
+              "note": "当前售价",
+              "sourceUrl": "https://www.huatu.com/page/xd/courseDetail/KCW1Q3OA78?collectionCode=R89051SL1&shopGoodsId=DYCs"
+            }
+          ]
+        },
+        {
+          "id": "huatu-bigvip-quarter",
+          "name": "华图大会员 3个月",
+          "tier": "华图大会员",
+          "cycle": "quarter",
+          "price": 111,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（华图在线）",
+          "kind": "personal",
+          "audience": "公考/事业单位考生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方商城“华图大会员 3个月”¥111（约¥37/月）；一次性购买，非自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://www.huatu.com/page/xd/courseDetail/KC228EGUF5?collectionCode=R89051SL1&shopGoodsId=DYCs",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 111,
+              "note": "当前售价",
+              "sourceUrl": "https://www.huatu.com/page/xd/courseDetail/KC228EGUF5?collectionCode=R89051SL1&shopGoodsId=DYCs"
+            }
+          ]
+        },
+        {
+          "id": "huatu-bigvip-year",
+          "name": "华图大会员 12个月",
+          "tier": "华图大会员",
+          "cycle": "year",
+          "price": 359,
+          "listPrice": 369,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（华图在线）",
+          "kind": "personal",
+          "audience": "公考/事业单位考生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方商城“华图大会员 12个月”¥359（原价 ¥369，页面显示优惠立减 ¥10）；约¥29.9/月；一次性购买，非自动续费。",
+          "badge": "限时优惠",
+          "recommended": true,
+          "sourceUrl": "https://www.huatu.com/page/xd/courseDetail/KC4T97PG0U?shopGoodsId=G39Q&collectionCode=R89051SL1",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 359,
+              "note": "当前优惠价（原价 ¥369）",
+              "sourceUrl": "https://www.huatu.com/page/xd/courseDetail/KC4T97PG0U?shopGoodsId=G39Q&collectionCode=R89051SL1"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id940376535",
+          "title": "华图在线 App Store 页面（内购为图贝充值；官方描述含“会员权益全新升级”）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.huatu.com/page/xd/courseDetail/KCW1Q3OA78?collectionCode=R89051SL1&shopGoodsId=DYCs",
+          "title": "华图官方商城：华图大会员 1个月（¥39）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.huatu.com/page/xd/courseDetail/KC228EGUF5?collectionCode=R89051SL1&shopGoodsId=DYCs",
+          "title": "华图官方商城：华图大会员 3个月（¥111）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.huatu.com/page/xd/courseDetail/KC2577FWJW?goodsNum=KC2577FWJW&shopGoodsId=G39R",
+          "title": "华图官方商城：华图大会员 6个月（¥200，原价 ¥210）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.huatu.com/page/xd/courseDetail/KC4T97PG0U?shopGoodsId=G39Q&collectionCode=R89051SL1",
+          "title": "华图官方商城：华图大会员 12个月（¥359，原价 ¥369）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.huatu.com/",
+          "title": "华图官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "offcn",
+      "name": "中公教育",
+      "englishName": "Offcn",
+      "developer": "北京中公教育科技股份有限公司",
+      "category": "growth",
+      "subcategory": "公考 / 事业单位 / 职业教育",
+      "tagline": "中公网校会员与职业培训",
+      "description": "中公教育是大型多品类职业教育机构，覆盖招录考试培训、学历提升与职业能力培训；中公网校另售“中公网校会员”，提供会员免费专区、课程优惠与专属顾问等权益。",
+      "officialUrl": "https://www.offcn.com/",
+      "officialPriceUrl": "https://www.eoffcn.com/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id735754930",
+      "tags": [
+        "公考",
+        "事业单位",
+        "中公会员"
+      ],
+      "highlights": [
+        "会员免费专区",
+        "专栏课免费、热门课1折起",
+        "专属顾问等会员特权"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "中公教育 App Store 内购仅有学币充值（1学币 ¥8、8学币 ¥8、12学币 ¥15、30学币 ¥38、50学币 ¥58、108学币 ¥98），未见会员/订阅内购；会员在中公网校售卖。中公网校会员开通/支付页（2026-12-16）显示：月卡 ¥39.9（31天）、年卡 ¥42、终身卡 ¥122；官网页头另有“特惠开通42元/年”。终身卡为一次购买长期有效，非周期订阅，未计入 plans；部分页面另见“年度会员 ¥68 / 终身会员 ¥198”模块，与上述价格不一致，可能为不同活动或旧版页面。会员协议列有季卡90天/半年卡180天，但本次未见公开标价。",
+      "plans": [
+        {
+          "id": "offcn-member-month",
+          "name": "中公网校会员 月卡",
+          "tier": "中公网校会员",
+          "cycle": "month",
+          "price": 39.9,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（中公网校）",
+          "kind": "personal",
+          "audience": "公考/事业单位考生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "中公网校会员开通页显示月卡 ¥39.9，有效期31天（会员协议：月卡30天/季卡90天/半年卡180天/年卡365天）；一次性购买，非自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://i.offcn.com/order/confirm-pay?orderId=DOW260802204710923173&channel=0&sf=zgjy&buyVIP=1&kc=0&isAppPay=0&goodsPractice=0&isAi=0",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 39.9,
+              "note": "当前售价",
+              "sourceUrl": "https://i.offcn.com/order/confirm-pay?orderId=DOW260802204710923173&channel=0&sf=zgjy&buyVIP=1&kc=0&isAppPay=0&goodsPractice=0&isAi=0"
+            }
+          ]
+        },
+        {
+          "id": "offcn-member-year",
+          "name": "中公网校会员 年卡",
+          "tier": "中公网校会员",
+          "cycle": "year",
+          "price": 42,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（中公网校）",
+          "kind": "personal",
+          "audience": "公考/事业单位考生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "中公网校会员开通页显示年卡 ¥42，官网页头“特惠开通42元/年”；价格明显低于月卡 ¥39.9，疑为特惠/活动口径，以结算页为准。",
+          "badge": "特惠",
+          "recommended": true,
+          "sourceUrl": "https://i.offcn.com/order/confirm-pay?orderId=DOW260802204710923173&channel=0&sf=zgjy&buyVIP=1&kc=0&isAppPay=0&goodsPractice=0&isAi=0",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 42,
+              "note": "当前售价",
+              "sourceUrl": "https://i.offcn.com/order/confirm-pay?orderId=DOW260802204710923173&channel=0&sf=zgjy&buyVIP=1&kc=0&isAppPay=0&goodsPractice=0&isAi=0"
+            }
+          ]
+        },
+        {
+          "id": "offcn-member-lifetime",
+          "name": "中公网校会员 终身卡（一次购买，长期有效）",
+          "tier": "中公网校会员",
+          "cycle": "year",
+          "price": 122,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（中公网校）",
+          "kind": "other",
+          "audience": "长期备考用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "中公网校会员开通页显示终身卡 ¥122；一次购买、长期有效，非年度订阅；为便于归档置于 year 周期。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://i.offcn.com/order/confirm-pay?orderId=DOW260802204710923173&channel=0&sf=zgjy&buyVIP=1&kc=0&isAppPay=0&goodsPractice=0&isAi=0",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 122,
+              "note": "当前售价",
+              "sourceUrl": "https://i.offcn.com/order/confirm-pay?orderId=DOW260802204710923173&channel=0&sf=zgjy&buyVIP=1&kc=0&isAppPay=0&goodsPractice=0&isAi=0"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id735754930",
+          "title": "中公教育 App Store 页面（内购为学币充值）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.eoffcn.com/",
+          "title": "中公网校官网（页头“特惠开通42元/年”）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://i.offcn.com/order/confirm-pay?orderId=DOW260802204710923173&channel=0&sf=zgjy&buyVIP=1&kc=0&isAppPay=0&goodsPractice=0&isAi=0",
+          "title": "中公网校会员开通/确认支付页（中公网校会员：月卡 ¥39.9、年卡 ¥42、终身卡 ¥122）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.eoffcn.com/kaoshi/zhijiao/?memberPoster=1",
+          "title": "中公网校会员权益页（memberPoster：最低42/年）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.offcn.com/",
+          "title": "中公教育官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "study163",
+      "name": "网易云课堂",
+      "englishName": "NetEase Cloud Classroom",
+      "developer": "杭州网易临界点教育科技有限公司（Hangzhou Wangyi Critical Point Education Technology Co., Ltd.）",
+      "category": "growth",
+      "subcategory": "成人教育 / 职业技能",
+      "tagline": "实用技能与职业考证课程",
+      "description": "网易云课堂是网易旗下成人终身学习平台，覆盖考研、职业考证、实用英语、编程开发、数字技能、职场提升等；VIP 会员可免费观看千门课程并享付费课折扣。",
+      "officialUrl": "https://study.163.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id880452926",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id880452926",
+      "tags": [
+        "在线课程",
+        "职业技能",
+        "考证"
+      ],
+      "highlights": [
+        "超过1000个课程免费观看",
+        "超过1300个课程享受VIP折扣价",
+        "连续包月首月15元、次月起每月30元"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 官方说明与内购列表（2026-12-16）：网易云课堂连续包月会员 ¥30（首月 ¥15，自动续费，到期前24小时扣费）；VIP会员 1个月 ¥45.8、3个月 ¥108、12个月 ¥348（非自动续费 SKU）。App 内另售单门课程（如“和秋叶一起学PPT”¥148、“Excel学习的最佳方式-表格之道”¥98、“手机摄影达人速成”¥88 等）及学习币（¥1–¥208），为一次性课程/消耗型内购，未计入 plans。未发现公开学生/家庭方案。",
+      "plans": [
+        {
+          "id": "study163-vip-auto-month",
+          "name": "网易云课堂VIP 连续包月",
+          "tier": "VIP会员",
+          "cycle": "month",
+          "price": 30,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 官方说明：订阅周期1个月，首月15元，次月起每月30元；通过 iTunes 账户自动续费，到期前24小时扣费。",
+          "badge": "首月特惠",
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id880452926",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 30,
+              "note": "续费价（首月 ¥15）",
+              "sourceUrl": "https://apps.apple.com/cn/app/id880452926"
+            }
+          ]
+        },
+        {
+          "id": "study163-vip-month",
+          "name": "网易云课堂VIP会员 1个月（非自动续费）",
+          "tier": "VIP会员",
+          "cycle": "month",
+          "price": 45.8,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“网易云课堂VIP会员（1个月）”¥45.80（非自动续费 SKU）；一次性购买。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id880452926",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 45.8,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id880452926"
+            }
+          ]
+        },
+        {
+          "id": "study163-vip-quarter",
+          "name": "网易云课堂VIP会员 3个月（非自动续费）",
+          "tier": "VIP会员",
+          "cycle": "quarter",
+          "price": 108,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“网易云课堂VIP会员（3个月）”¥108.00；一次性购买，折合¥36/月。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id880452926",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 108,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id880452926"
+            }
+          ]
+        },
+        {
+          "id": "study163-vip-year",
+          "name": "网易云课堂VIP会员 12个月（非自动续费）",
+          "tier": "VIP会员",
+          "cycle": "year",
+          "price": 348,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“网易云课堂VIP会员（12个月）”¥348.00；一次性购买，折合¥29/月。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id880452926",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 348,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id880452926"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id880452926",
+          "title": "网易云课堂 App Store 页面（官方连续包月说明与内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://study.163.com/",
+          "title": "网易云课堂官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "icourse163",
+      "name": "中国大学MOOC",
+      "englishName": "China University MOOC",
+      "developer": "杭州网易临界点教育科技有限公司（Hangzhou Wangyi Critical Point Education Technology Co., Ltd.）",
+      "category": "growth",
+      "subcategory": "MOOC / 大学课程",
+      "tagline": "名校慕课与期末考试会员",
+      "description": "中国大学MOOC由网易与教育部爱课程网联合推出，汇集中国顶尖高校慕课课程；基础课程免费，App Store 另售“期末考试会员”及 Pro 版，覆盖期末突击、高分课畅学与 AI 期末辅导等权益（权益以 App 内说明为准）。",
+      "officialUrl": "https://www.icourse163.org/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id977883304",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id977883304",
+      "tags": [
+        "MOOC",
+        "大学课程",
+        "期末考试"
+      ],
+      "highlights": [
+        "汇集中国顶尖高校MOOC课程",
+        "免费课程与认证证书",
+        "期末考试会员/Pro（1年/4年）"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "中国大学MOOC 基础课程免费；App Store 付费内购除学习币（1/6/12/25/30/40/50/60/68/98 个等，¥1–¥98）外，还有“期末考试会员”（半年 ¥99、1年 ¥159、4年 ¥299；另有1天 ¥9.9、2天 ¥19.9 短期 SKU）与“期末考试会员pro”（半年 ¥139、1年 ¥219、4年 ¥399），以及“期末AI私教1门课（限时）”¥1。半年及短期 SKU 未计入 plans（周期不在月/季/年口径内）；4年 SKU 按 year 周期归档并注明有效期。会员为固定期限，App Store 未标明“连续/自动续费”，是否自动续费以结算页为准。未发现学生/家庭方案。",
+      "plans": [
+        {
+          "id": "icourse163-exam-year",
+          "name": "期末考试会员 1年",
+          "tier": "期末考试会员",
+          "cycle": "year",
+          "price": 159,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（中国大学MOOC）",
+          "kind": "personal",
+          "audience": "大学生（期末备考）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“期末考试会员1年”¥159；按固定期限会员处理，是否自动续费以结算页为准（名称未标“连续”）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id977883304",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 159,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id977883304"
+            }
+          ]
+        },
+        {
+          "id": "icourse163-exam-4year",
+          "name": "期末考试会员 4年",
+          "tier": "期末考试会员",
+          "cycle": "year",
+          "price": 299,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（中国大学MOOC）",
+          "kind": "personal",
+          "audience": "大学生（期末备考）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“期末考试会员4年”¥299（折合约¥74.75/年）；一次购买4年有效期；按 year 周期归档。",
+          "badge": "四年畅学",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id977883304",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 299,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id977883304"
+            }
+          ]
+        },
+        {
+          "id": "icourse163-exam-pro-year",
+          "name": "期末考试会员Pro 1年",
+          "tier": "期末考试会员Pro",
+          "cycle": "year",
+          "price": 219,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（中国大学MOOC）",
+          "kind": "personal",
+          "audience": "大学生（期末备考）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“期末考试会员pro 1年”¥219；Pro 版权益以 App 内说明为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id977883304",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 219,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id977883304"
+            }
+          ]
+        },
+        {
+          "id": "icourse163-exam-pro-4year",
+          "name": "期末考试会员Pro 4年",
+          "tier": "期末考试会员Pro",
+          "cycle": "year",
+          "price": 399,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（中国大学MOOC）",
+          "kind": "personal",
+          "audience": "大学生（期末备考）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“期末考试会员pro 4年”¥399（折合约¥99.75/年）；一次购买4年有效期；按 year 周期归档。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id977883304",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 399,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id977883304"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id977883304",
+          "title": "中国大学MOOC App Store 页面（官方内购列表：期末考试会员/Pro、学习币）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.icourse163.org/",
+          "title": "中国大学MOOC官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "daily-english",
+      "name": "每日英语听力",
+      "englishName": "English Listening",
+      "developer": "上海千言网络科技有限公司（Shanghai Qianyan Network Co., Ltd.）",
+      "category": "growth",
+      "subcategory": "英语听力 / 英语学习",
+      "tagline": "每日更新的英语泛听资源库",
+      "description": "每日英语听力提供每天更新的 VOA/BBC/NPR 等听力资源、单句精听与跟读打分，并与欧路词典集成；VIP 解锁全部 VIP 频道、查看所有译文、智能单词提示与无广告体验。",
+      "officialUrl": "https://www.eudic.net/v4/en/app/ting",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id570118289",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id570118289",
+      "tags": [
+        "英语听力",
+        "四六级",
+        "雅思托福"
+      ],
+      "highlights": [
+        "访问所有VIP频道、查看所有译文",
+        "智能单词提示、无广告",
+        "与欧路词典无缝集成"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购（2026-12-16）：每日英语听力VIP订阅 ¥28/月（auto_renew；另有“一月VIP权限”¥28）、VIP连续包季 ¥58（含欧路词典VIP，auto_renew）、VIP订阅 ¥128/年（auto_renew；另有一次性“一年VIP权限”¥128）、2年VIP权限 ¥198、长期VIP权限 ¥398（一次性长期授权）；另有“半年VIP权限”¥88 与“VIP订阅”¥88（约半年/半年自动续费），周期不在月/季/年口径内未单列。“每日外刊”订阅 ¥63/30天为独立内容订阅。课程类一次性内购（如2025年度TOP100外刊精读 ¥198、雅思单词小课 ¥98、口语/语法课 ¥8–¥618 等）未计入。未发现公开学生/家庭方案。",
+      "plans": [
+        {
+          "id": "daily-english-vip-auto-month",
+          "name": "每日英语听力VIP 连续包月",
+          "tier": "VIP",
+          "cycle": "month",
+          "price": 28,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（每日英语听力）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“每日英语听力VIP订阅”¥28（自动续费 SKU）；另有“一月VIP权限”¥28 单独 SKU；到期自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id570118289",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 28,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id570118289"
+            }
+          ]
+        },
+        {
+          "id": "daily-english-vip-quarter-bundle",
+          "name": "VIP连续包季（含欧路词典VIP）",
+          "tier": "VIP（含欧路词典VIP）",
+          "cycle": "quarter",
+          "price": 58,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（每日英语听力 + 欧路词典）",
+          "kind": "bundle",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“VIP连续包季”¥58，说明为“每日英语听力+欧路词典VIP会员”，可同时使用两款软件；到期自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id570118289",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 58,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id570118289"
+            }
+          ]
+        },
+        {
+          "id": "daily-english-vip-auto-year",
+          "name": "每日英语听力VIP 连续包年",
+          "tier": "VIP",
+          "cycle": "year",
+          "price": 128,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（每日英语听力）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“每日英语听力VIP订阅”¥128（自动续费 SKU）；另有“一年VIP权限”¥128 一次性 SKU；到期自动续费。",
+          "badge": "年付最省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id570118289",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 128,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id570118289"
+            }
+          ]
+        },
+        {
+          "id": "daily-english-vip-2year",
+          "name": "2年VIP权限",
+          "tier": "VIP",
+          "cycle": "year",
+          "price": 198,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（每日英语听力）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“2年VIP权限”¥198（折合约¥99/年）；App Store 列为订阅型内购但名称未标“连续”，是否自动续费以结算页为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id570118289",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 198,
+              "note": "当前售价（2年）",
+              "sourceUrl": "https://apps.apple.com/cn/app/id570118289"
+            }
+          ]
+        },
+        {
+          "id": "daily-english-vip-longterm",
+          "name": "长期VIP权限（一次付费）",
+          "tier": "VIP",
+          "cycle": "year",
+          "price": 398,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（每日英语听力）",
+          "kind": "other",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“长期VIP权限”¥398，一次付费获得长期VIP授权；非按年订阅，具体授权期限以官方说明为准；按 year 周期归档。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id570118289",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 398,
+              "note": "当前售价（长期授权）",
+              "sourceUrl": "https://apps.apple.com/cn/app/id570118289"
+            }
+          ]
+        },
+        {
+          "id": "daily-english-foreign-journal",
+          "name": "每日外刊 订阅（30天）",
+          "tier": "每日外刊",
+          "cycle": "month",
+          "price": 63,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板",
+          "kind": "other",
+          "audience": "英语外刊学习者",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“《每日外刊》订阅”¥63，订阅30天；独立外刊内容订阅，不等于VIP；到期自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id570118289",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 63,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id570118289"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id570118289",
+          "title": "每日英语听力 App Store 页面（官方内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.eudic.net/v4/en/app/ting",
+          "title": "每日英语听力官方产品页",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.eudic.net/",
+          "title": "欧路软件官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "eudic",
+      "name": "欧路词典",
+      "englishName": "Eudic",
+      "developer": "上海千言网络科技有限公司（Shanghai Qianyan Network Co., Ltd.）",
+      "category": "growth",
+      "subcategory": "词典 / 翻译 / 英语学习",
+      "tagline": "离线词典与 AI 翻译",
+      "description": "欧路词典是英语学习者常用的离线词典与翻译工具，支持多语种查词、扩展词库、AI 翻译、同声传译与口语写作辅助；“欧路翻译AI超级会员”在词典 VIP 基础上增加 AI 大模型翻译、AI 解释等能力。",
+      "officialUrl": "https://www.eudic.net/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id367278030",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id367278030",
+      "tags": [
+        "词典",
+        "AI翻译",
+        "英语学习"
+      ],
+      "highlights": [
+        "AI大模型翻译、AI解释",
+        "同声传译、口语训练、写作辅助",
+        "一次付费升级增强版，永久使用"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购（2026-12-16）：欧路翻译AI超级会员 1个月 ¥28（自动续费；另有 v2 SKU）、3个月 ¥68（自动续费；另有 v2 SKU）、1年 ¥168（自动续费）、2年 ¥298（订阅型内购，名称未标“连续”，是否自动续费以结算页为准）；“升级增强版”¥108 为一次付费永久使用（非订阅，移除广告、支持在线同步等），“AI资源(10万词)”¥12、“AI资源(100万词)”¥88 为消耗型内购，均未计入 plans。App Store 另有买断版“欧路词典 Eudic 增强版”（ID 393670998）未纳入。未发现公开学生/家庭方案。",
+      "plans": [
+        {
+          "id": "eudic-ai-auto-month",
+          "name": "欧路翻译AI超级会员 连续包月",
+          "tier": "欧路翻译AI超级会员",
+          "cycle": "month",
+          "price": 28,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（欧路词典）",
+          "kind": "personal",
+          "audience": "英语学习/翻译用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“欧路翻译AI超级会员(1个月)”¥28（自动续费 SKU）；在欧路词典VIP基础上增加AI大模型翻译、AI解释、同声传译、口语训练、写作辅助等。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id367278030",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 28,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id367278030"
+            }
+          ]
+        },
+        {
+          "id": "eudic-ai-auto-quarter",
+          "name": "欧路翻译AI超级会员 连续包季",
+          "tier": "欧路翻译AI超级会员",
+          "cycle": "quarter",
+          "price": 68,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（欧路词典）",
+          "kind": "personal",
+          "audience": "英语学习/翻译用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“欧路翻译AI超级会员(3个月)”¥68（自动续费 SKU）；折合约¥22.7/月。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id367278030",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 68,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id367278030"
+            }
+          ]
+        },
+        {
+          "id": "eudic-ai-auto-year",
+          "name": "欧路翻译AI超级会员 连续包年",
+          "tier": "欧路翻译AI超级会员",
+          "cycle": "year",
+          "price": 168,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（欧路词典）",
+          "kind": "personal",
+          "audience": "英语学习/翻译用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“欧路翻译AI超级会员(1年)”¥168（自动续费 SKU）；折合约¥14/月。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id367278030",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 168,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id367278030"
+            }
+          ]
+        },
+        {
+          "id": "eudic-ai-2year",
+          "name": "欧路翻译AI超级会员 2年",
+          "tier": "欧路翻译AI超级会员",
+          "cycle": "year",
+          "price": 298,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（欧路词典）",
+          "kind": "personal",
+          "audience": "英语学习/翻译用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“欧路翻译AI超级会员(2年)”¥298（折合约¥149/年）；App Store 列为订阅型内购但名称未标“连续”，是否自动续费以结算页为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id367278030",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 298,
+              "note": "当前售价（2年）",
+              "sourceUrl": "https://apps.apple.com/cn/app/id367278030"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id367278030",
+          "title": "欧路词典 App Store 页面（官方内购列表与 AI 超级会员订阅说明）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.eudic.net/",
+          "title": "欧路词典官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.eudic.net/v4/en/home/service",
+          "title": "欧路软件服务/自动续费规则页（App Store 描述所附）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "zuoyebang",
+      "name": "作业帮",
+      "englishName": "Zuoyebang",
+      "developer": "Guangzhou Polar Future Culture Technology Co., Ltd",
+      "category": "growth",
+      "subcategory": "K12 / 作业辅导",
+      "tagline": "原题精讲与教材同步学",
+      "description": "作业帮是专注学习答疑的智能辅导平台，拥有 21 亿题库，提供 AI 智能答疑、作业批改、教材同步学与视频讲解；会员分为 VIP 与 SVIP，并有写作 Pro、听学卡及联合会员等增值订阅。",
+      "officialUrl": "https://www.zuoyebang.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id803781859",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id803781859",
+      "tags": [
+        "K12",
+        "作业辅导",
+        "AI答疑"
+      ],
+      "highlights": [
+        "21亿题库，AI智能答疑",
+        "93%超高讲解覆盖率",
+        "SVIP含校内同步学、专属解题视频与海量习题精选"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "作业帮 App Store 内购 SKU 极多（2026-12-16 抓取 110+ 条），同一权益存在多档价格/活动 SKU；本次收录相对常见档位并标注多 SKU 情况。SVIP 连续包月 ¥40；SVIP 季卡 ¥128（另见 ¥80 等 SKU）；SVIP 年卡 ¥263（另有 ¥439/¥248/¥220 等 SKU）；VIP 年卡 ¥108（另见 ¥98/¥118/¥128/¥138 等 SKU；2026 开学季渠道称“VIP会员年卡 108元起”）；写作Pro 连续包月 ¥25（另见 ¥15/¥35 等 SKU）；VIP+听学卡联合年卡 ¥168（另见 ¥178 特惠 SKU）；SVIP+写作Pro 年卡 ¥359（另见 ¥469 联合年卡 SKU）；听学卡年卡 ¥98（另见 ¥148/¥88 特惠 SKU）。另有 SVIP月卡 ¥208、SVIP+写作月卡 ¥243、同步学大招/小课包 ¥458–¥498、课本点读、听学卡月/季卡、练习包等一次性或短期 SKU，未单列。未发现公开学生/家庭方案。",
+      "plans": [
+        {
+          "id": "zuoyebang-svip-auto-month",
+          "name": "作业帮SVIP 连续包月",
+          "tier": "SVIP",
+          "cycle": "month",
+          "price": 40,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（作业帮）",
+          "kind": "personal",
+          "audience": "中小学生/家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“连续包月”¥40，说明“到期前以40元/月续费，可随时取消”；含校内同步学、专属解题视频与海量习题精选。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id803781859",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 40,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id803781859"
+            }
+          ]
+        },
+        {
+          "id": "zuoyebang-svip-quarter",
+          "name": "作业帮SVIP 季卡（3个月）",
+          "tier": "SVIP",
+          "cycle": "quarter",
+          "price": 128,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（作业帮）",
+          "kind": "personal",
+          "audience": "中小学生/家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“SVIP季卡”¥128；另见 ¥80 等 SKU，以结算页为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id803781859",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 128,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id803781859"
+            }
+          ]
+        },
+        {
+          "id": "zuoyebang-svip-year",
+          "name": "作业帮SVIP 年卡（12个月）",
+          "tier": "SVIP",
+          "cycle": "year",
+          "price": 263,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（作业帮）",
+          "kind": "personal",
+          "audience": "中小学生/家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“SVIP年卡”¥263；2026 暑假/双十二活动亦见“263一年”；另见 ¥439/¥248/¥220 等 SKU，以结算页为准。",
+          "badge": "年付最省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id803781859",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 263,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id803781859"
+            }
+          ]
+        },
+        {
+          "id": "zuoyebang-vip-year",
+          "name": "作业帮VIP 年卡（12个月）",
+          "tier": "VIP",
+          "cycle": "year",
+          "price": 108,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（作业帮）",
+          "kind": "personal",
+          "audience": "中小学生/家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“VIP年卡”¥108（另有 ¥98/¥118/¥128/¥138 等多档 SKU）；2026 开学季渠道称“VIP会员年卡 108元起”；以结算页为准。",
+          "badge": "入门首选",
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id803781859",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 108,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id803781859"
+            }
+          ]
+        },
+        {
+          "id": "zuoyebang-writing-auto-month",
+          "name": "作业帮写作Pro 连续包月",
+          "tier": "写作Pro",
+          "cycle": "month",
+          "price": 25,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（作业帮）",
+          "kind": "personal",
+          "audience": "中小学生/家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“作业帮写作会员_连续包月”¥25，说明“到期前以25元/月续费，可随时取消”；含作文AI批改与润色、单元作文和写作技法讲解。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id803781859",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 25,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id803781859"
+            }
+          ]
+        },
+        {
+          "id": "zuoyebang-vip-listen-year",
+          "name": "作业帮VIP+听学卡 联合年卡",
+          "tier": "VIP+听学卡",
+          "cycle": "year",
+          "price": 168,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（作业帮）",
+          "kind": "bundle",
+          "audience": "中小学生/家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“作业帮VIP+听学卡联合会员年卡”¥168；另有 ¥178 特惠 SKU，以结算页为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id803781859",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 168,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id803781859"
+            }
+          ]
+        },
+        {
+          "id": "zuoyebang-svip-writing-year",
+          "name": "作业帮SVIP+写作Pro 年卡",
+          "tier": "SVIP+写作Pro",
+          "cycle": "year",
+          "price": 359,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（作业帮）",
+          "kind": "bundle",
+          "audience": "中小学生/家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“SVIP+写作Pro年卡”¥359；另见 ¥469 联合年卡 SKU；含校内同步学、专属解题视频与作文批改。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id803781859",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 359,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id803781859"
+            }
+          ]
+        },
+        {
+          "id": "zuoyebang-listen-year",
+          "name": "听学卡 年卡（12个月）",
+          "tier": "听学卡",
+          "cycle": "year",
+          "price": 98,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（作业帮）",
+          "kind": "other",
+          "audience": "中小学生/家长",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购“听学卡年卡”¥98，12个月，含全部听学音频内容；另有 ¥148 年卡与 ¥88 特惠 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id803781859",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 98,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id803781859"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id803781859",
+          "title": "作业帮 App Store 页面（官方内购列表与 VIP 订阅周期说明）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.zuoyebang.com/",
+          "title": "作业帮官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.zuoyebang.com.cn/",
+          "title": "作业帮官网（App Store 提供的开发者网址）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://gth5.zuoyebang.com/perform/privacy/VIP_homework_service",
+          "title": "作业帮会员开通协议（App Store 描述所附）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    }
+  ]
+}

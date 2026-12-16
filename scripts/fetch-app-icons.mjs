@@ -16,7 +16,7 @@ const APPS = [
   { id: 'doubao', query: '豆包', expect: /豆包/ },
   { id: 'kimi', query: 'Kimi', expect: /Kimi/i },
   { id: 'wenxin', query: '文心一言', expect: /文心/ },
-  { id: 'tongyi', query: '通义', expect: /通义/ },
+  { id: 'tongyi', query: '通义', expect: /通义|千问/, appId: 6466733523 },
   { id: 'yuanbao', query: '腾讯元宝', expect: /元宝/ },
   { id: 'qingyan', query: '智谱清言', expect: /智谱|清言/ },
   { id: 'deepseek', query: 'DeepSeek', expect: /DeepSeek/i },
@@ -84,7 +84,6 @@ const APPS = [
   { id: 'fliggy', query: '飞猪', expect: /飞猪/ },
   // 扩充组 1：AI/创作/视频直播/音乐
   { id: 'metaso', query: '秘塔AI搜索', expect: /秘塔/ },
-  { id: 'tingwu', query: '通义听悟', expect: /通义听悟|听悟/ },
   { id: 'xunfei-tingjian', query: '讯飞听见', expect: /讯飞听见|听见/ },
   { id: 'gaoding', query: '稿定设计', expect: /稿定/ },
   { id: 'kuaiying', query: '快影', expect: /快影/ },
@@ -102,10 +101,10 @@ const APPS = [
   { id: 'qq-read', query: 'QQ阅读', expect: /QQ阅读/i },
   { id: 'zhangyue', query: '掌阅', expect: /掌阅/ },
   { id: 'douban-read', query: '豆瓣阅读', expect: /豆瓣阅读|豆瓣/ },
-  { id: '115', query: '115网盘', expect: /115/ },
+  { id: '115', query: '115网盘', expect: /115/, appId: 1469012999 },
   { id: 'tianyi-cloud', query: '天翼云盘', expect: /天翼/ },
   { id: 'weiyun', query: '腾讯微云', expect: /微云/ },
-  { id: 'nutstore', query: '坚果云', expect: /坚果云/ },
+  { id: 'nutstore', query: '坚果云', expect: /坚果云/, appId: 444442371 },
   { id: 'feishu', query: '飞书', expect: /飞书/ },
   { id: 'dingtalk', query: '钉钉', expect: /钉钉/ },
   { id: 'tencent-meeting', query: '腾讯会议', expect: /腾讯会议/ },
@@ -114,8 +113,8 @@ const APPS = [
   { id: 'shimo', query: '石墨文档', expect: /石墨/ },
   // 扩充组 3：学习/健康
   { id: 'fenbi', query: '粉笔', expect: /粉笔/ },
-  { id: 'huatu', query: '华图在线', expect: /华图/ },
-  { id: 'offcn', query: '中公教育', expect: /中公/ },
+  { id: 'huatu', query: '华图在线', expect: /华图/, appId: 940376535 },
+  { id: 'offcn', query: '中公教育', expect: /中公/, appId: 735754930 },
   { id: 'study163', query: '网易云课堂', expect: /网易云课堂|云课堂/ },
   { id: 'icourse163', query: '中国大学MOOC', expect: /中国大学MOOC|慕课/ },
   { id: 'daily-english', query: '每日英语听力', expect: /每日英语听力/ },
@@ -141,6 +140,22 @@ const APPS = [
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function searchApp(app) {
+  if (app.appId) {
+    const url = new URL('https://itunes.apple.com/lookup');
+    url.searchParams.set('id', String(app.appId));
+    url.searchParams.set('country', 'cn');
+    url.searchParams.set('entity', 'software');
+    url.searchParams.set('lang', 'zh_cn');
+    try {
+      const res = await fetch(url, { signal: AbortSignal.timeout(20000) });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      const results = data.results || [];
+      return { app, results, matched: results };
+    } catch (err) {
+      return { app, results: [], matched: [], error: String(err) };
+    }
+  }
   const url = new URL('https://itunes.apple.com/search');
   url.searchParams.set('term', app.query);
   url.searchParams.set('country', 'cn');
@@ -177,7 +192,9 @@ async function main() {
 
   const report = [];
   const apps = [];
-  const queue = [...APPS];
+  const onlyArg = process.argv.find((a) => a.startsWith('--only='));
+  const only = onlyArg ? new Set(onlyArg.slice('--only='.length).split(',').map((x) => x.trim()).filter(Boolean)) : null;
+  const queue = [...APPS].filter((a) => !only || only.has(a.id));
   const workers = Array.from({ length: 2 }, async () => {
     while (queue.length) {
       const app = queue.shift();
@@ -228,10 +245,13 @@ async function main() {
   });
   await Promise.all(workers);
 
+  const merged = { ...existing };
+  for (const item of apps) merged[item.id] = item;
+  const finalApps = Object.values(merged).sort((a, b) => a.id.localeCompare(b.id));
   await fs.mkdir(path.dirname(META_FILE), { recursive: true });
   await fs.writeFile(
     META_FILE,
-    JSON.stringify({ fetchedAt: new Date().toISOString(), apps: apps.sort((a, b) => a.id.localeCompare(b.id)) }, null, 2) + '\n',
+    JSON.stringify({ fetchedAt: new Date().toISOString(), apps: finalApps }, null, 2) + '\n',
     'utf8',
   );
   console.log(JSON.stringify({ total: apps.length, missing: report.filter((r) => r.status), report }, null, 2));

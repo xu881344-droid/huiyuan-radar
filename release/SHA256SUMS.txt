@@ -1,9 +1,12 @@
-93f3fcf056ad41a64a91a2e534f252106089353695f9f1525063f063cee7e0f9  release/huiyuan-radar-0.1.0-debug.apk
-34db922c944e01fccc19dbbd35a0a997e145b0771ae9aebf44936845ff441b6c  release/huiyuan-radar-0.1.0-release.apk
-2d30503956d7a96e7b654c51d750705e7fef0768881cd53aebfd362f0df53343  dist/index.html
-d73985f1ddb94c720ba71bbc36f0db814166ae02a4417d4b386ca2654e2232c9  dist/assets/index-DZgoPmFY.js
-e4f95699570987006620183df096edd51baa2f78b55b0613823e4147e3549cc2  dist/assets/index-CVUxo6Z8.css
-39170dcf7b267e640cd7e33f2c4be3fe3c35b4659d82bde3ce6ac3896fd39c14  dist/data/catalog.json
-c6da46303c4f2b710fc59c3a64f453dd3a6db140612cc52fa9cb13ac3857522e  public/icons/icon-512.png
-f8b6f6711fe5c5905c32dc35934959420424ae9b42c40950d7205890431b31f5  public/icons/icon-maskable-512.png
+# 会员雷达 V0.2 · 2026-12-16 18:50 (UTC+8)
+# 校验：Get-FileHash <file> -Algorithm SHA256 或 sha256sum -c
+fd092e4b1d8d04821f921d5a9b2e0a6514aa91adef47ee9ef040e583c927d22b  release/huiyuan-radar-0.2.0-debug.apk
+25a5bcb11285bd1b93cdd9835e38b3d3b3e2f5169ab2f9b8629d6b02db8d2129  release/huiyuan-radar-0.2.0-release.apk
+6735efb8f223ce6430424923462234f7dcdc3b3f63eb02fc3f6b09f673d6d623  dist/index.html
+2b0ff0be1ebf3eed2d970727093e8577db1e03ae3330f693010e5bcabc09e78e  dist/assets/index-DCfnFOKt.js
+04d6b65c13a2b148f239697b75f6d013b9bd276b7056234a0e46a6bc7cce58c0  dist/assets/index-B8tDwNCN.css
+3e25b86f302e0b1c7ae11780bada1640298b790d8a6ce23aa2c6e35924e45527  dist/data/catalog.json
+17f54f84f09bcfc09bc99535a0ab76846cda5d36c935c2677a9fe200d9941283  public/icons/icon-512.png
+01d1259e4c8f9932880728a78333995e52b03b1e7da9664e1c0f89571d390db4  public/icons/icon-maskable-512.png
+d27575d5ba145e1dce978eede620c6d40a7fad193e4c7207f47246582382fb93  app-store-assets/AppIcon-1024.png
 d91aef51f70e70e213396ea044e23232a3edd131ba8c31261d93d6581193b751  capacitor.config.ts

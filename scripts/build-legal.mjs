@@ -160,16 +160,16 @@ function buildReplaceMap(config) {
 
 const css = `/* 会员雷达法务页面 · 与主应用一致的视觉语言 */
 :root {
-  --bg: #f4f3ee;
+  --bg: #eef7ff;
   --surface: #ffffff;
-  --ink: #161915;
-  --ink-soft: #3d413b;
-  --muted: #7b7e76;
-  --line: #e8e6df;
-  --accent: #2b5bff;
-  --lime: #d9f36b;
-  --dark: #121713;
-  --cream: #f8f5e9;
+  --ink: #0d2438;
+  --ink-soft: #2b465e;
+  --muted: #64819a;
+  --line: #d9eaf7;
+  --accent: #0d8ce8;
+  --lime: #9fe1ff;
+  --dark: #082a44;
+  --cream: #f1f9ff;
 }
 * { box-sizing: border-box; }
 body {
@@ -208,7 +208,7 @@ a:hover { text-decoration: underline; }
 }
 .legal-brand img { width: 30px; height: 30px; border-radius: 9px; }
 .legal-nav { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; }
-.legal-nav a { color: rgba(248, 245, 233, 0.72); }
+.legal-nav a { color: rgba(241, 249, 255, 0.72); }
 .legal-nav a.is-current { color: var(--lime); font-weight: 700; }
 .legal-wrap { max-width: 760px; margin: 0 auto; padding: 26px 18px 56px; }
 .legal-card {
@@ -216,7 +216,7 @@ a:hover { text-decoration: underline; }
   border: 1px solid var(--line);
   border-radius: 24px;
   padding: 28px 26px;
-  box-shadow: 0 10px 28px rgba(22, 25, 21, 0.05);
+  box-shadow: 0 10px 28px rgba(8, 41, 68, 0.06);
 }
 .legal-warning {
   margin-bottom: 18px;
@@ -240,14 +240,14 @@ a:hover { text-decoration: underline; }
 .legal-card blockquote {
   margin: 0 0 20px;
   padding: 12px 14px;
-  background: #f8f7f3;
+  background: #f4faff;
   border: 1px solid var(--line);
   border-radius: 14px;
   color: var(--muted);
   font-size: 13px;
 }
 .legal-card blockquote p { margin: 0; color: var(--muted); }
-.legal-card code { padding: 1px 5px; border-radius: 5px; background: #f8f7f3; border: 1px solid var(--line); font-size: 13px; }
+.legal-card code { padding: 1px 5px; border-radius: 5px; background: #f4faff; border: 1px solid var(--line); font-size: 13px; }
 .legal-foot {
   max-width: 760px;
   margin: 18px auto 0;

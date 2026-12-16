@@ -31,6 +31,8 @@ export interface Plan {
   recommended?: boolean;
   sourceUrl?: string | null;
   lastChecked?: string | null;
+  /** 最近一次 App Store 渠道自动核验时间（ISO）；仅 App Store 渠道方案会写入 */
+  autoCheckedAt?: string | null;
   confidence?: Confidence | null;
   history?: PlanHistoryPoint[] | null;
 }
@@ -86,6 +88,23 @@ export interface Service {
 export interface CatalogMeta {
   updatedAt: string;
   version?: string;
+  /** 实时更新链路写入：每次成功刷新递增，客户端据此判断价格库版本 */
+  liveVersion?: number;
+  /** 最近一次 live 刷新成功核验时间（ISO） */
+  liveUpdatedAt?: string;
+  /** 最近一次发现价格变化的时间（ISO） */
+  priceChangedAt?: string;
+  /** 自动核验覆盖摘要（仅 App Store 渠道方案；官网活动价仍为人工复核） */
+  liveCoverage?: {
+    appStoreEligiblePlans?: number;
+    appStoreMatchedPlans?: number;
+    appStoreChangedPlans?: number;
+    appStoreUnmatchedPlans?: number;
+    appStoreFailedPlans?: number;
+    manuallyReviewedPlans?: number;
+    totalPlans?: number;
+    coverageRatio?: number;
+  };
   researchedAt?: string;
   notes?: string;
   sources?: string[];

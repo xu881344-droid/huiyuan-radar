@@ -1,13 +1,18 @@
 Option Explicit
 ' Member Radar - desktop launcher (ASCII only for WSH compatibility)
-' 1) Start the local Node static server in the background if it is not running
+' 1) Start the local Node live server (auto price refresh + SSE) if it is not running
 ' 2) Open the app in Chrome/Edge app mode for a native-like window
-Dim sh, fso, root, scriptPath, url, nodeExe, chrome, edge, i, ready
+Dim sh, fso, root, scriptPath, liveScript, url, nodeExe, chrome, edge, i, ready
 Set sh = CreateObject("WScript.Shell")
 Set fso = CreateObject("Scripting.FileSystemObject")
 
 root = fso.GetParentFolderName(fso.GetParentFolderName(WScript.ScriptFullName))
-scriptPath = root & "\scripts\serve.mjs"
+liveScript = root & "\scripts\live-server.mjs"
+If fso.FileExists(liveScript) Then
+  scriptPath = liveScript
+Else
+  scriptPath = root & "\scripts\serve.mjs"
+End If
 url = "http://127.0.0.1:4173/"
 nodeExe = "C:\Program Files\nodejs\node.exe"
 chrome = "C:\Program Files\Google\Chrome\Application\chrome.exe"

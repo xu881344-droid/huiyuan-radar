@@ -1,0 +1,2758 @@
+{
+  "meta": {
+    "researchedAt": "2026-12-16",
+    "categories": [
+      "reading",
+      "tools"
+    ],
+    "notes": "调研日期 2026-12-16（Asia/Shanghai）。覆盖阅读 4 款（七猫免费小说、QQ阅读、掌阅、豆瓣阅读）与工具网盘/办公 10 款（115网盘、天翼云盘、腾讯微云、坚果云、飞书、钉钉、腾讯会议、印象笔记、滴答清单、石墨文档），共 14 个应用、73 个方案。价格以中国区 App Store 官方内购列表/应用内自动续费说明为主（通过 Apple 官方目录接口与官方 App Store 页面读取），辅以官网定价页/公告（豆瓣阅读、飞书、印象笔记、滴答清单、坚果云、石墨文档、腾讯会议商业版等）。App Store 与官网渠道价不同的应用已分列方案并标注渠道。钉钉仅专业版 1 个公开标价（¥9,800/年，按组织年费），专属版需联系销售；掌阅内购 SKU 繁杂，主 SKU 映射与年卡标注 medium；印象笔记、天翼云盘的应用内说明文字与内购列表存在个别价差，均以内购列表为准并在 note/priceNote 说明。未核实项与跳过项见 notes 文件。"
+  },
+  "services": [
+    {
+      "id": "qimao",
+      "name": "七猫免费小说",
+      "englishName": "Qimao Novel",
+      "developer": "上海七猫文化传媒有限公司",
+      "category": "reading",
+      "subcategory": "免费小说 / 网文",
+      "tagline": "免费小说与七猫VIP畅读",
+      "description": "七猫免费小说以“广告+免费”模式提供海量网文，并推出七猫VIP会员，提供免广告、会员畅读等权益，另有听书与社区功能。",
+      "officialUrl": "https://www.qimao.com/",
+      "officialPriceUrl": null,
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1387717110",
+      "tags": [
+        "免费小说",
+        "听书",
+        "VIP"
+      ],
+      "highlights": [
+        "海量小说免费看",
+        "听书畅读",
+        "会员不定期活动，限时5折起"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格为中国区 App Store 内购列表（2026-12-16）。VIP 在售 SKU 较多（含 7 天体验 ¥3.8/¥6、15 个月 ¥173、36 个月 ¥269、42 个月 ¥299 等），本表只列常见周期；月卡/季卡/年卡另有 ¥18/¥22/¥25、¥39.9/¥40、¥99/¥128/¥139/¥158 等等价或活动 SKU，以购买页实际展示为准。首开优惠常见 ¥9.9、¥12.8、¥13.8、¥15.8、¥16 等。“单本书会员权益”（¥12–¥60）为按书购买，未计入。",
+      "plans": [
+        {
+          "id": "qimao-auto-month",
+          "name": "七猫VIP会员 连续包月",
+          "tier": "七猫VIP",
+          "cycle": "month",
+          "price": 18,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费；首开优惠常见 ¥9.9–¥16，以购买页为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1387717110",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 18,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1387717110"
+            }
+          ]
+        },
+        {
+          "id": "qimao-auto-quarter",
+          "name": "七猫VIP会员 连续包季",
+          "tier": "七猫VIP",
+          "cycle": "quarter",
+          "price": 50,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费，折合约 ¥16.7/月。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1387717110",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 50,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1387717110"
+            }
+          ]
+        },
+        {
+          "id": "qimao-month",
+          "name": "七猫VIP会员 月卡",
+          "tier": "七猫VIP",
+          "cycle": "month",
+          "price": 16.8,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购项“1个月七猫VIP会员”¥16.80；另有 ¥18/¥22/¥25 等价 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1387717110",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 16.8,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1387717110"
+            }
+          ]
+        },
+        {
+          "id": "qimao-quarter",
+          "name": "七猫VIP会员 季卡",
+          "tier": "七猫VIP",
+          "cycle": "quarter",
+          "price": 60,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购项“3个月七猫VIP会员”¥60；另有 ¥39.9/¥40 等优惠 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1387717110",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 60,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1387717110"
+            }
+          ]
+        },
+        {
+          "id": "qimao-year",
+          "name": "七猫VIP会员 年卡",
+          "tier": "七猫VIP",
+          "cycle": "year",
+          "price": 188,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "折合约 ¥15.7/月；另有 ¥99/¥128/¥139/¥158 等活动 SKU。",
+          "badge": "年付最省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1387717110",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 188,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1387717110"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1387717110",
+          "title": "七猫小说 App Store 页面（官方内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.qimao.com/",
+          "title": "七猫官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "qq-read",
+      "name": "QQ阅读",
+      "englishName": "QQ Read",
+      "developer": "深圳市腾讯计算机系统有限公司",
+      "category": "reading",
+      "subcategory": "网络文学 / 电子书",
+      "tagline": "海量原著与听书",
+      "description": "QQ阅读提供网络文学、出版电子书、有声书与漫画；QQ阅读会员可享会员书库畅读、听书与漫画等权益。",
+      "officialUrl": "https://book.qq.com/",
+      "officialPriceUrl": null,
+      "appStoreUrl": "https://apps.apple.com/cn/app/id487608658",
+      "tags": [
+        "网络文学",
+        "听书",
+        "会员"
+      ],
+      "highlights": [
+        "海量精品书",
+        "来听有声书",
+        "漫画随意看"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格为中国区 App Store 内购列表与自动续费说明（2026-12-16）。连续包月续费价 ¥18，首开优惠常见 ¥9.9、¥8、¥12、¥16 等；内购列表另有 6 个月连续包月 ¥78、连续包年 ¥128，以及 3 个月 ¥30–¥40、6 个月 ¥60–¥108、12 个月 ¥99–¥158 等促销/渠道 SKU，未全部计入。阅币充值（¥1–¥618）为非会员项，未计入。",
+      "plans": [
+        {
+          "id": "qq-read-auto-month",
+          "name": "QQ阅读会员 连续包月",
+          "tier": "QQ阅读会员",
+          "cycle": "month",
+          "price": 18,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费；首开优惠常见 ¥9.9 等，以购买页为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id487608658",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 18,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id487608658"
+            }
+          ]
+        },
+        {
+          "id": "qq-read-auto-quarter",
+          "name": "QQ阅读会员 连续包季",
+          "tier": "QQ阅读会员",
+          "cycle": "quarter",
+          "price": 48,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费，折合约 ¥16/月；首开优惠常见 ¥29.9/¥39/¥45。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id487608658",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 48,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id487608658"
+            }
+          ]
+        },
+        {
+          "id": "qq-read-auto-year",
+          "name": "QQ阅读会员 连续包年",
+          "tier": "QQ阅读会员",
+          "cycle": "year",
+          "price": 158,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费，折合约 ¥13.2/月；首开优惠常见 ¥99。内购列表另有 ¥128 连续包年 SKU。",
+          "badge": "年付最省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id487608658",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 158,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id487608658"
+            }
+          ]
+        },
+        {
+          "id": "qq-read-month",
+          "name": "QQ阅读会员 月卡",
+          "tier": "QQ阅读会员",
+          "cycle": "month",
+          "price": 25,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购项“1个月包月会员”¥25（应用内自动续费说明同价）；另有 ¥12/¥17/¥20 等价 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id487608658",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 25,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id487608658"
+            }
+          ]
+        },
+        {
+          "id": "qq-read-quarter",
+          "name": "QQ阅读会员 季卡",
+          "tier": "QQ阅读会员",
+          "cycle": "quarter",
+          "price": 60,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购项“3个月包月会员”¥60（应用内说明同价）；另有 ¥30–¥49 等促销 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id487608658",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 60,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id487608658"
+            }
+          ]
+        },
+        {
+          "id": "qq-read-year",
+          "name": "QQ阅读会员 年卡",
+          "tier": "QQ阅读会员",
+          "cycle": "year",
+          "price": 198,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购项“QQ阅读年费VIP”¥198（应用内说明同价）；另有 ¥99–¥158 等促销 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id487608658",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 198,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id487608658"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id487608658",
+          "title": "QQ阅读 App Store 页面（官方内购列表与自动续费说明）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://book.qq.com/",
+          "title": "QQ阅读官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "zhangyue",
+      "name": "掌阅",
+      "englishName": "iReader",
+      "developer": "掌阅科技股份有限公司",
+      "category": "reading",
+      "subcategory": "电子书 / 网文 / 听书",
+      "tagline": "品质阅读与听书",
+      "description": "掌阅提供出版书、网络小说、有声书与漫画，支持本地书导入与多设备同步；付费会员分读书会员与听书会员。",
+      "officialUrl": "https://www.zhangyue.com/",
+      "officialPriceUrl": null,
+      "appStoreUrl": "https://apps.apple.com/cn/app/id463150061",
+      "tags": [
+        "电子书",
+        "听书",
+        "VIP"
+      ],
+      "highlights": [
+        "纯净阅读器，支持多格式导入",
+        "20种音色随心听",
+        "海量出版书与网文"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格为中国区 App Store 内购列表（2026-12-16）。掌阅 App Store 内购 SKU 数量多且含大量历史/活动套餐（如包月套餐2–7、VIP套餐8/9、积木读书会、促销去广告特权、1周/2月/6个月自动续订等），本表仅收录名称与周期较清晰的读书会员与听书会员主 SKU，并保留内购项原名于 note；同一权益在不同账号下可能展示不同 SKU，实际以购买页为准。",
+      "plans": [
+        {
+          "id": "zhangyue-auto-month",
+          "name": "读书会员 连续包月（内购项：1个月自动续订会员）",
+          "tier": "读书会员",
+          "cycle": "month",
+          "price": 25,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费；首开优惠 ¥9。内购列表另有“1周自动续订会员”¥19、“1周自动续订读书会员”¥10 等周费 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id463150061",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 25,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id463150061"
+            }
+          ]
+        },
+        {
+          "id": "zhangyue-month",
+          "name": "读书会员 月卡（内购项：包月套餐1）",
+          "tier": "读书会员",
+          "cycle": "month",
+          "price": 18,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购项“包月套餐1”¥18；一次性购买，不自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id463150061",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 18,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id463150061"
+            }
+          ]
+        },
+        {
+          "id": "zhangyue-auto-quarter",
+          "name": "读书会员 连续包季（内购项：3个月自动续费读书会员）",
+          "tier": "读书会员",
+          "cycle": "quarter",
+          "price": 50,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费；另有“3个月自动续会会员”¥59（首开优惠 ¥39）等 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id463150061",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 50,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id463150061"
+            }
+          ]
+        },
+        {
+          "id": "zhangyue-auto-year",
+          "name": "读书会员 连续包年（内购项：1年自动续订读书会员）",
+          "tier": "读书会员",
+          "cycle": "year",
+          "price": 158,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费，折合约 ¥13.2/月；内购列表显示首期优惠 ¥0.00（可能为免费试用），以购买页为准。",
+          "badge": "年付最省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id463150061",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 158,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id463150061"
+            }
+          ]
+        },
+        {
+          "id": "zhangyue-year",
+          "name": "读书会员 年卡（内购项：包月套餐4）",
+          "tier": "读书会员",
+          "cycle": "year",
+          "price": 198,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "内购项名为“包月套餐4”，¥198 与掌阅年卡常见官方价一致；一次性购买，以购买页为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id463150061",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 198,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id463150061"
+            }
+          ]
+        },
+        {
+          "id": "zhangyue-audio-auto-month",
+          "name": "听书会员 连续包月（内购项：听书连续包月）",
+          "tier": "听书会员",
+          "cycle": "month",
+          "price": 15,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费；首开优惠 ¥6。听书会员为独立权益档位，与读书会员不同。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id463150061",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 15,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id463150061"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id463150061",
+          "title": "掌阅 App Store 页面（官方内购列表与连续包月说明）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.zhangyue.com/",
+          "title": "掌阅官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "douban-read",
+      "name": "豆瓣阅读",
+      "englishName": "Douban Read",
+      "developer": "Beijing Ark Reading Technology Co., Ltd.",
+      "category": "reading",
+      "subcategory": "原创文学 / 电子书",
+      "tagline": "类型小说与出版电子书",
+      "description": "豆瓣阅读主打悬疑、女性、幻想、文艺、历史等类型小说与出版电子书，会员可畅读会员书库并享购书折扣、AI 朗读与 AI 大纲等权益。",
+      "officialUrl": "https://read.douban.com/",
+      "officialPriceUrl": "https://read.douban.com/reader/bulletin/661951880/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id560068813",
+      "tags": [
+        "原创小说",
+        "电子书",
+        "会员"
+      ],
+      "highlights": [
+        "会员专享书库（约 5 万本）",
+        "购书折扣（部分付费书 8 折）",
+        "AI 朗读与 AI 大纲"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "2025-12-08 起会员订阅价调整为：连续包月 ¥15、月卡 ¥25、季卡 ¥55、年卡 ¥178（官方公告）；中国区 App Store 内购列表（2026-12-16）与之一致。App Store 另有 3 个月 ¥25–¥50、6 个月 ¥50–¥108、12 个月 ¥40–¥158 等促销 SKU，未计入。连续包月首月优惠常见 ¥7。",
+      "plans": [
+        {
+          "id": "douban-read-auto-month",
+          "name": "豆瓣阅读会员 连续包月",
+          "tier": "豆瓣阅读会员",
+          "cycle": "month",
+          "price": 15,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费；首月优惠 ¥7，以购买页为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id560068813",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 15,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id560068813"
+            }
+          ]
+        },
+        {
+          "id": "douban-read-month",
+          "name": "豆瓣阅读会员 月卡",
+          "tier": "豆瓣阅读会员",
+          "cycle": "month",
+          "price": 25,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "一次性购买 1 个月；App Store 内购项“1 个月”¥25。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id560068813",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 25,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id560068813"
+            }
+          ]
+        },
+        {
+          "id": "douban-read-quarter",
+          "name": "豆瓣阅读会员 季卡",
+          "tier": "豆瓣阅读会员",
+          "cycle": "quarter",
+          "price": 55,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "一次性购买 3 个月；App Store 内购项“3 个月”¥55。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id560068813",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 55,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id560068813"
+            }
+          ]
+        },
+        {
+          "id": "douban-read-year",
+          "name": "豆瓣阅读会员 年卡",
+          "tier": "豆瓣阅读会员",
+          "cycle": "year",
+          "price": 178,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "一次性购买 12 个月，折合约 ¥14.8/月；App Store 内购项“12 个月”¥178。",
+          "badge": "年付最省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id560068813",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 178,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id560068813"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id560068813",
+          "title": "豆瓣阅读 App Store 页面（官方内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://read.douban.com/reader/bulletin/661951880/",
+          "title": "豆瓣阅读公告：会员权益升级与价格调整（2025-12-08 起）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://read.douban.com/helpcenter/membership/",
+          "title": "豆瓣阅读帮助中心：会员与自动续费说明",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "115",
+      "name": "115网盘",
+      "englishName": "115",
+      "developer": "广东115科技股份有限公司",
+      "category": "tools",
+      "subcategory": "网盘 / 云存储",
+      "tagline": "大空间云存储与传输",
+      "description": "115 提供云存储、文件传输、在线预览与解压等能力；VIP 会员可享大文件上传、极速传输与在线预览等权益。",
+      "officialUrl": "https://115.com/",
+      "officialPriceUrl": "https://vip.115.com/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1469012999",
+      "tags": [
+        "网盘",
+        "云存储",
+        "VIP"
+      ],
+      "highlights": [
+        "大文件上传",
+        "极速传输",
+        "在线预览"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格为“115”App 中国区 App Store 内购列表（2026-12-16）；“115生活”App 内购价相同。内购列表另有 3 个月 ¥55、6 个月 ¥158、1.5 年 ¥378、7 天体验 ¥40，以及长期空间扩容/长期 VIP 等一次性 SKU，未计入。应用内描述文字举例“连续包年 ¥518、连续包月 ¥98”，与内购列表连续包年 ¥500 不一致，以购买页为准。",
+      "plans": [
+        {
+          "id": "115-auto-month",
+          "name": "115 VIP 连续包月",
+          "tier": "VIP",
+          "cycle": "month",
+          "price": 98,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费；应用描述举例连续包月 ¥98。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1469012999",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 98,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1469012999"
+            }
+          ]
+        },
+        {
+          "id": "115-auto-year",
+          "name": "115 VIP 连续包年",
+          "tier": "VIP",
+          "cycle": "year",
+          "price": 500,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费，折合约 ¥41.7/月；首充赠送 5TB 空间。应用描述文字写 ¥518/年，内购列表为 ¥500，以购买页为准。",
+          "badge": "年付最省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1469012999",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 500,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1469012999"
+            }
+          ]
+        },
+        {
+          "id": "115-month",
+          "name": "115 VIP 月卡",
+          "tier": "VIP",
+          "cycle": "month",
+          "price": 98,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购项“月费VIP”¥98，一次性购买。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1469012999",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 98,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1469012999"
+            }
+          ]
+        },
+        {
+          "id": "115-year",
+          "name": "115 VIP 年卡",
+          "tier": "VIP",
+          "cycle": "year",
+          "price": 555,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购项“年费VIP”¥555；首充赠送 5TB 空间。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1469012999",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 555,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1469012999"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1469012999",
+          "title": "115 App Store 页面（官方内购列表与自动续费说明）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://vip.115.com/",
+          "title": "115 VIP 会员官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://115.com/",
+          "title": "115 官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "tianyi-cloud",
+      "name": "天翼云盘",
+      "englishName": "Cloud 189",
+      "developer": "天翼数字生活科技有限公司",
+      "category": "tools",
+      "subcategory": "网盘 / 家庭云",
+      "tagline": "电信云存储与家庭共享",
+      "description": "天翼云盘提供个人云与家庭共享空间、手机相册备份、云回看与多端同步；会员分黄金与铂金两档，并推出 WPS、视频音乐等多类联合会员。",
+      "officialUrl": "https://cloud.189.cn/",
+      "officialPriceUrl": null,
+      "appStoreUrl": "https://apps.apple.com/cn/app/id507944293",
+      "tags": [
+        "网盘",
+        "家庭云",
+        "黄金/铂金"
+      ],
+      "highlights": [
+        "家庭共享空间",
+        "相册自动备份",
+        "不限速传输"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格为 App Store 内购列表（2026-12-16）。铂金会员内购列表为连续包月 ¥19、连续包季 ¥58、连续包年 ¥193，而应用内“自动订阅服务说明”文字为 ¥18/月、¥50/季、¥193/年，存在不一致，本表采用内购列表价。黄金/铂金单次月卡（¥12/¥25）、首充优惠（黄金年卡 ¥168、铂金年卡 ¥188）、季/半年/年单次卡未计入；联合会员（WPS、腾讯视频、爱奇艺、喜马拉雅、网易云音乐、QQ音乐、优酷、芒果TV、哔哩哔哩、迅雷等）另有单卖 SKU，本表择要列 2 个。",
+      "plans": [
+        {
+          "id": "tianyi-gold-auto-month",
+          "name": "黄金会员 连续包月",
+          "tier": "黄金会员",
+          "cycle": "month",
+          "price": 10,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑 / 电视 / 网页",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费；入门档。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id507944293",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 10,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id507944293"
+            }
+          ]
+        },
+        {
+          "id": "tianyi-gold-auto-quarter",
+          "name": "黄金会员 连续包季",
+          "tier": "黄金会员",
+          "cycle": "quarter",
+          "price": 30,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑 / 电视 / 网页",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id507944293",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 30,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id507944293"
+            }
+          ]
+        },
+        {
+          "id": "tianyi-gold-auto-year",
+          "name": "黄金会员 连续包年",
+          "tier": "黄金会员",
+          "cycle": "year",
+          "price": 108,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑 / 电视 / 网页",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费，折合约 ¥9/月。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id507944293",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 108,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id507944293"
+            }
+          ]
+        },
+        {
+          "id": "tianyi-platinum-auto-month",
+          "name": "铂金会员 连续包月",
+          "tier": "铂金会员",
+          "cycle": "month",
+          "price": 19,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑 / 电视 / 网页",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费；内购列表 ¥19/月（应用内说明文字为 ¥18/月）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id507944293",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 19,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id507944293"
+            }
+          ]
+        },
+        {
+          "id": "tianyi-platinum-auto-quarter",
+          "name": "铂金会员 连续包季",
+          "tier": "铂金会员",
+          "cycle": "quarter",
+          "price": 58,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑 / 电视 / 网页",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费；内购列表 ¥58/季（应用内说明文字为 ¥50/季）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id507944293",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 58,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id507944293"
+            }
+          ]
+        },
+        {
+          "id": "tianyi-platinum-auto-year",
+          "name": "铂金会员 连续包年",
+          "tier": "铂金会员",
+          "cycle": "year",
+          "price": 193,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑 / 电视 / 网页",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费，折合约 ¥16.1/月；铂金档含更大空间与更多权益。",
+          "badge": "年付最省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id507944293",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 193,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id507944293"
+            }
+          ]
+        },
+        {
+          "id": "tianyi-bundle-wps-year",
+          "name": "天翼云盘+WPS 联合会员 12个月",
+          "tier": "联合会员",
+          "cycle": "year",
+          "price": 218,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑 / 电视 / 网页",
+          "kind": "bundle",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "含天翼云盘黄金会员 12 个月 + WPS 会员 12 个月，一次性购买。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id507944293",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 218,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id507944293"
+            }
+          ]
+        },
+        {
+          "id": "tianyi-bundle-txvideo-month",
+          "name": "天翼云盘 X 腾讯视频 联合会员月卡",
+          "tier": "联合会员",
+          "cycle": "month",
+          "price": 25,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑 / 电视 / 网页",
+          "kind": "bundle",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "含天翼云盘 AI 黄金会员月卡 + 腾讯视频 VIP 月卡，一次性购买。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id507944293",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 25,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id507944293"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id507944293",
+          "title": "天翼云盘 App Store 页面（官方内购列表与自动订阅服务说明）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://cloud.189.cn/",
+          "title": "天翼云盘官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "weiyun",
+      "name": "腾讯微云",
+      "englishName": "Weiyun",
+      "developer": "腾讯科技（上海）有限公司",
+      "category": "tools",
+      "subcategory": "网盘 / 云存储",
+      "tagline": "腾讯系云存储与备份",
+      "description": "腾讯微云提供相册与文件备份、在线预览、Office 文档编辑、共享组与保险箱；会员分微云会员与微云超级会员两档。",
+      "officialUrl": "https://www.weiyun.com/",
+      "officialPriceUrl": null,
+      "appStoreUrl": "https://apps.apple.com/cn/app/id522700349",
+      "tags": [
+        "网盘",
+        "云备份",
+        "超级会员"
+      ],
+      "highlights": [
+        "相册与文件安全备份",
+        "Office 文档在线预览/编辑",
+        "共享组与保险箱"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格为 App Store 内购列表与应用内自动续费规则说明（2026-12-16）。微云会员：连续包月 ¥9、连续包季 ¥27、年卡 ¥118；超级会员：连续包月 ¥18、连续包季 ¥53、连续包年 ¥208、年卡 ¥348。另有多月/多年套餐（如 6 个月 ¥60/¥198、13 个月 ¥238、28 个月 ¥488、48 个月 ¥698 等）、容量包、云钻、黄钻等非会员项，未计入。",
+      "plans": [
+        {
+          "id": "weiyun-vip-auto-month",
+          "name": "微云会员 连续包月",
+          "tier": "微云会员",
+          "cycle": "month",
+          "price": 9,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费；入门档。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id522700349",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 9,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id522700349"
+            }
+          ]
+        },
+        {
+          "id": "weiyun-vip-auto-quarter",
+          "name": "微云会员 连续包季",
+          "tier": "微云会员",
+          "cycle": "quarter",
+          "price": 27,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id522700349",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 27,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id522700349"
+            }
+          ]
+        },
+        {
+          "id": "weiyun-vip-year",
+          "name": "微云会员 年卡",
+          "tier": "微云会员",
+          "cycle": "year",
+          "price": 118,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购项“12个月微云会员”¥118，一次性购买。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id522700349",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 118,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id522700349"
+            }
+          ]
+        },
+        {
+          "id": "weiyun-svip-auto-month",
+          "name": "微云超级会员 连续包月",
+          "tier": "微云超级会员",
+          "cycle": "month",
+          "price": 18,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费。内购列表另有“1个月微云SVIP”¥18（首开优惠 ¥9）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id522700349",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 18,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id522700349"
+            }
+          ]
+        },
+        {
+          "id": "weiyun-svip-auto-quarter",
+          "name": "微云超级会员 连续包季",
+          "tier": "微云超级会员",
+          "cycle": "quarter",
+          "price": 53,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id522700349",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 53,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id522700349"
+            }
+          ]
+        },
+        {
+          "id": "weiyun-svip-auto-year",
+          "name": "微云超级会员 连续包年",
+          "tier": "微云超级会员",
+          "cycle": "year",
+          "price": 208,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费，折合约 ¥17.3/月；应用内自动续费说明同价。",
+          "badge": "年付最省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id522700349",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 208,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id522700349"
+            }
+          ]
+        },
+        {
+          "id": "weiyun-svip-year",
+          "name": "微云超级会员 年卡",
+          "tier": "微云超级会员",
+          "cycle": "year",
+          "price": 348,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购项“12个月微云超级会员”¥348，一次性购买；另有“12个月微云超级会员（有赠送）”¥233 等 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id522700349",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 348,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id522700349"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id522700349",
+          "title": "腾讯微云 App Store 页面（官方内购列表与自动续费规则说明）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.weiyun.com/",
+          "title": "腾讯微云官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "nutstore",
+      "name": "坚果云",
+      "englishName": "Nutstore",
+      "developer": "上海亦净网络科技有限公司",
+      "category": "tools",
+      "subcategory": "同步网盘 / 团队办公",
+      "tagline": "自动同步与团队办公网盘",
+      "description": "坚果云提供多文件夹同步、增量同步、文件历史版本恢复与 WebDAV 支持；个人版分专业版与高级专业版，另有团队版与企业版。",
+      "officialUrl": "https://www.jianguoyun.com/",
+      "officialPriceUrl": "https://www.jianguoyun.com/pricing",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id444442371",
+      "tags": [
+        "同步网盘",
+        "WebDAV",
+        "团队办公"
+      ],
+      "highlights": [
+        "多文件夹同步与增量同步",
+        "文件历史版本恢复",
+        "支持 WebDAV"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "官网个人版按年/半年/月付：专业版（30GB）月付 ¥30、年付折合 ¥16.66/月（页面显示年付额外立减 ¥160，约 ¥199/年）、半年付折合 ¥19.98/月；高级专业版（72GB）官网具体年费未在静态页直接展示。中国区 App Store 内购为按年自动续订：专业版 ¥233/年、高级专业版 ¥468/年（应用描述同价），高于官网年付，已按渠道分列。团队版（官网落地页 ¥360/人/年）等多人方案以官方咨询页为准。",
+      "plans": [
+        {
+          "id": "nutstore-pro-year-web",
+          "name": "坚果云专业版 年付（官网）",
+          "tier": "专业版",
+          "cycle": "year",
+          "price": 199,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（多端同步）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官网年付：页面显示折合 ¥16.66/月、额外立减 ¥160，约 ¥199/年（以结算页为准）；含 30GB 付费空间，购半年及以上加享 1GB/月。",
+          "badge": "官网更省",
+          "recommended": true,
+          "sourceUrl": "https://www.jianguoyun.com/pricing",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 199,
+              "note": "当前售价",
+              "sourceUrl": "https://www.jianguoyun.com/pricing"
+            }
+          ]
+        },
+        {
+          "id": "nutstore-pro-month-web",
+          "name": "坚果云专业版 月付（官网）",
+          "tier": "专业版",
+          "cycle": "month",
+          "price": 30,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（多端同步）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官网“一月付”每月 ¥30，含 30GB 付费空间；以结算页为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://www.jianguoyun.com/pricing",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 30,
+              "note": "当前售价",
+              "sourceUrl": "https://www.jianguoyun.com/pricing"
+            }
+          ]
+        },
+        {
+          "id": "nutstore-pro-year-ios",
+          "name": "坚果云专业版 年付（App Store）",
+          "tier": "专业版",
+          "cycle": "year",
+          "price": 233,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（多端同步）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "iOS 内购“Nutstore Pro for One Year”¥233/年，自动续订；高于官网年付价。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id444442371",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 233,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id444442371"
+            }
+          ]
+        },
+        {
+          "id": "nutstore-advanced-year-ios",
+          "name": "坚果云高级专业版 年付（App Store）",
+          "tier": "高级专业版",
+          "cycle": "year",
+          "price": 468,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（多端同步）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "iOS 内购“Nutstore Advanced Pro for One Year”¥468/年，自动续订；含 72GB 付费空间，购半年及以上加享 2GB/月。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id444442371",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 468,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id444442371"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.jianguoyun.com/pricing",
+          "title": "坚果云官方价格页（专业版/高级专业版权益与价格）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id444442371",
+          "title": "坚果云 App Store 页面（官方内购列表与应用描述）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://cpclanding.jianguoyun.com/dropbox",
+          "title": "坚果云各版本对比（官方落地页：个人专业版 ¥199/年、团队版 ¥360/人/年）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "feishu",
+      "name": "飞书",
+      "englishName": "Feishu",
+      "developer": "北京飞书科技有限公司",
+      "category": "tools",
+      "subcategory": "协同办公 / AI 工作平台",
+      "tagline": "一体化协同办公与 AI 工作平台",
+      "description": "飞书集即时通讯、音视频会议、云文档、多维表格、知识库、日历、审批、邮箱等于一体，并接入豆包工作 AI；商业版按席位按月计费、需按年付费，另有面向个人的飞书 AI 高级会员内购。",
+      "officialUrl": "https://www.feishu.cn/",
+      "officialPriceUrl": "https://www.feishu.cn/pricing",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1401729613",
+      "tags": [
+        "协同办公",
+        "视频会议",
+        "AI"
+      ],
+      "highlights": [
+        "即时消息与云文档",
+        "视频会议与妙记",
+        "接入豆包工作 AI"
+      ],
+      "isFree": false,
+      "freeNote": "提供免费版（100 用户、基础 IM/云文档/视频会议等）；以下为付费版本。",
+      "priceNote": "商业版官网标价按人/月且“所有版本需按年付费”，本表按年折算为 ¥600/¥960/¥1440 人/年（¥50/¥80/¥120 人/月），按席位计费；企业旗舰版需咨询。App Store 内购另有“飞书 AI 高级会员”（个人 ¥69/月、¥699/年；2/4/6/8 人团队月付与年付）与“专业版·标准/加强/高级套餐”（计费族为“豆包专业版”，¥68–¥5,088/月等，疑似豆包相关订阅），后者未计入飞书会员方案。",
+      "plans": [
+        {
+          "id": "feishu-business-standard-year",
+          "name": "飞书商业标准版（按年付费）",
+          "tier": "商业标准版",
+          "cycle": "year",
+          "price": 600,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "other",
+          "audience": "团队 / 企业（按席位）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官网标价 ¥50/人/月，所有版本需按年付费，合 ¥600/人/年；含 24 小时视频会议、50 方会议、1500GB 总存储，支持 500 用户。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://www.feishu.cn/pricing",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 600,
+              "note": "当前售价",
+              "sourceUrl": "https://www.feishu.cn/pricing"
+            }
+          ]
+        },
+        {
+          "id": "feishu-business-professional-year",
+          "name": "飞书商业专业版（按年付费）",
+          "tier": "商业专业版",
+          "cycle": "year",
+          "price": 960,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "other",
+          "audience": "团队 / 企业（按席位）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官网标价 ¥80/人/月，按年付费，合 ¥960/人/年；官网标注“最热门”，含 100 方会议、5TB 总存储、多维表格高级能力等。",
+          "badge": "官方主推",
+          "recommended": true,
+          "sourceUrl": "https://www.feishu.cn/pricing",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 960,
+              "note": "当前售价",
+              "sourceUrl": "https://www.feishu.cn/pricing"
+            }
+          ]
+        },
+        {
+          "id": "feishu-business-flagship-year",
+          "name": "飞书商业旗舰版（按年付费）",
+          "tier": "商业旗舰版",
+          "cycle": "year",
+          "price": 1440,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "other",
+          "audience": "团队 / 企业（按席位）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官网标价 ¥120/人/月，按年付费，合 ¥1440/人/年；含 500 方会议、15TB 总存储、SSO、高级水印等。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://www.feishu.cn/pricing",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 1440,
+              "note": "当前售价",
+              "sourceUrl": "https://www.feishu.cn/pricing"
+            }
+          ]
+        },
+        {
+          "id": "feishu-ai-personal-month",
+          "name": "飞书 AI 高级会员 个人 连续包月",
+          "tier": "飞书 AI 高级会员",
+          "cycle": "month",
+          "price": 69,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购；用于会议要点总结、待办提炼等 AI 能力，具体权益以购买页为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1401729613",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 69,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1401729613"
+            }
+          ]
+        },
+        {
+          "id": "feishu-ai-personal-year",
+          "name": "飞书 AI 高级会员 个人 连续包年",
+          "tier": "飞书 AI 高级会员",
+          "cycle": "year",
+          "price": 699,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 内购，折合约 ¥58.3/月。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1401729613",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 699,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1401729613"
+            }
+          ]
+        },
+        {
+          "id": "feishu-ai-team2-month",
+          "name": "飞书 AI 高级会员 2人 连续包月",
+          "tier": "飞书 AI 高级会员",
+          "cycle": "month",
+          "price": 138,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "other",
+          "audience": "2 人小团队",
+          "requires": null,
+          "familyMembers": 2,
+          "note": "App Store 内购，按 2 人团队计；另有 2 人年费 ¥1,398。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1401729613",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 138,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1401729613"
+            }
+          ]
+        },
+        {
+          "id": "feishu-ai-team8-month",
+          "name": "飞书 AI 高级会员 8人 连续包月",
+          "tier": "飞书 AI 高级会员",
+          "cycle": "month",
+          "price": 499,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "other",
+          "audience": "8 人团队",
+          "requires": null,
+          "familyMembers": 8,
+          "note": "App Store 内购，按 8 人团队计；另有 4 人 ¥259/月、6 人 ¥379/月。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1401729613",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 499,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1401729613"
+            }
+          ]
+        },
+        {
+          "id": "feishu-ai-team8-year",
+          "name": "飞书 AI 高级会员 8人 年费",
+          "tier": "飞书 AI 高级会员",
+          "cycle": "year",
+          "price": 5399,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "other",
+          "audience": "8 人团队",
+          "requires": null,
+          "familyMembers": 8,
+          "note": "App Store 一次性购买 1 年（8 人）；另有 2 人 ¥1,398/年、4 人 ¥2,748/年、6 人 ¥4,099/年。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1401729613",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 5399,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1401729613"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.feishu.cn/pricing",
+          "title": "飞书官方版本对比与定价页（商业标准版/专业版/旗舰版）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id1401729613",
+          "title": "飞书 App Store 页面（官方内购列表：飞书 AI 高级会员、豆包专业版等）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.feishu.cn/",
+          "title": "飞书官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "dingtalk",
+      "name": "钉钉",
+      "englishName": "DingTalk",
+      "developer": "DingTalk Technology Co., Ltd.",
+      "category": "tools",
+      "subcategory": "协同办公 / AI 工作平台",
+      "tagline": "AI 时代的工作方式",
+      "description": "钉钉提供即时通讯、AI 表格、AI 会议、AI 听记、钉钉文档、审批与业务搭建等协同办公能力；个人可购 365 会员，企业可选专业版或专属版。",
+      "officialUrl": "https://www.dingtalk.com/",
+      "officialPriceUrl": "https://m.dingtalk.com/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id930368978",
+      "tags": [
+        "协同办公",
+        "AI 会议",
+        "企业服务"
+      ],
+      "highlights": [
+        "AI 表格与 AI 会议",
+        "即时通讯与钉钉文档",
+        "等保三级数据全链路加密"
+      ],
+      "isFree": false,
+      "freeNote": "钉钉基础版/标准版免费，满足个人与企业基础办公；以下为付费版本。",
+      "priceNote": "钉钉官网首页价格数据（2026-12-16 读取 m.dingtalk.com 页面数据）：个人/小团队 365 会员 ¥19/月（尝鲜价连续包月 ¥15/月）；企业专业版 ¥9,800/年、专属版 ¥98,000/年（与帮助中心“专业版 9,800 元/年”、开放平台计费文档口径一致）。专业版按组织年费计，不按人头累加；专属版为私有化/专属 AI 方案，具体权益与起购条件以官方购买页为准。另有数据资产服务增购包（¥29,800/年）等增值项，非会员订阅，未计入。",
+      "plans": [
+        {
+          "id": "dingtalk-365-auto-month",
+          "name": "钉钉365会员（仅个人）连续包月",
+          "tier": "365 会员",
+          "cycle": "month",
+          "price": 19,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人（仅个人）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官网标价 ¥19/月；尝鲜价为连续包月 ¥15/月，续费按 ¥19/月，以购买页为准。含个人 AI 助理、AI 搜索、个人认证/紫 V 标识等权益。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://m.dingtalk.com/",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 19,
+              "note": "当前售价",
+              "sourceUrl": "https://m.dingtalk.com/"
+            }
+          ]
+        },
+        {
+          "id": "dingtalk-pro-year",
+          "name": "钉钉专业版 年费",
+          "tier": "钉钉专业版",
+          "cycle": "year",
+          "price": 9800,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "other",
+          "audience": "企业 / 组织（覆盖组织成员）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "按组织年费计，不按人数；官网首页价格数据与帮助中心口径均为 9,800 元/年。",
+          "badge": "企业版",
+          "recommended": true,
+          "sourceUrl": "https://m.dingtalk.com/",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 9800,
+              "note": "当前售价",
+              "sourceUrl": "https://m.dingtalk.com/"
+            }
+          ]
+        },
+        {
+          "id": "dingtalk-exclusive-year",
+          "name": "钉钉专属版 年费",
+          "tier": "钉钉专属版",
+          "cycle": "year",
+          "price": 98000,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "other",
+          "audience": "中大型企业 / 组织",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官网首页价格数据显示 ¥98,000/年；专属版含混合云部署、安全合规、专属 AI 等，起购条件与最终报价以官方方案为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://m.dingtalk.com/",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 98000,
+              "note": "当前售价",
+              "sourceUrl": "https://m.dingtalk.com/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://m.dingtalk.com/",
+          "title": "钉钉官网移动端首页价格数据（365 会员 ¥19/月、专业版 ¥9,800、专属版 ¥98,000）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://m.dingtalk.com/qidian/help-keyword-112725-8",
+          "title": "钉钉帮助中心：钉钉专业版费用（9,800 元/年）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://open.dingtalk.com/document/dataopen/billing-model-1",
+          "title": "钉钉开放平台：计费模型（标准版免费 / 专业版 9,800 元/年 / 专属版联系销售）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id930368978",
+          "title": "钉钉 App Store 页面",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.dingtalk.com/",
+          "title": "钉钉官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "tencent-meeting",
+      "name": "腾讯会议",
+      "englishName": "Tencent Meeting",
+      "developer": "腾讯科技（上海）有限公司",
+      "category": "tools",
+      "subcategory": "视频会议",
+      "tagline": "多人实时视频会议",
+      "description": "腾讯会议提供音视频会议、屏幕共享、在线文档协作、云录制与会议 AI 等能力；专业版面向个人与小团队，商业版面向企业，另有企业版。",
+      "officialUrl": "https://meeting.tencent.com/",
+      "officialPriceUrl": "https://meeting.tencent.com/activities/business/index.html",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1484048379",
+      "tags": [
+        "视频会议",
+        "云录制",
+        "企业协作"
+      ],
+      "highlights": [
+        "一键预约/发起会议",
+        "屏幕共享与在线文档协作",
+        "会管会控与会议 AI"
+      ],
+      "isFree": false,
+      "freeNote": "免费版提供 100 人会议、40 分钟时长、1G 云录制等基础能力；以下为付费版本。",
+      "priceNote": "专业版价格来自中国区 App Store 自动续费说明与内购（2026-12-16）：连续包月 ¥88、连续包年 ¥988，适用 1–5 个账号的个人/小团队（账号数口径据 2026 年第三方报道交叉核对）。商业版官网活动页公开价 ¥4,788/年起（6–255 个账号，按账号数阶梯，具体以购买页为准）。企业版/大型会议等需联系销售，未计入。",
+      "plans": [
+        {
+          "id": "tencent-meeting-pro-auto-month",
+          "name": "腾讯会议专业版 连续包月",
+          "tier": "专业版",
+          "cycle": "month",
+          "price": 88,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人 / 小团队（1–5 个账号）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费；应用内自动续费说明：专业版连续包月 ¥88/月。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1484048379",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 88,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1484048379"
+            }
+          ]
+        },
+        {
+          "id": "tencent-meeting-pro-auto-year",
+          "name": "腾讯会议专业版 连续包年",
+          "tier": "专业版",
+          "cycle": "year",
+          "price": 988,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑",
+          "kind": "personal",
+          "audience": "个人 / 小团队（1–5 个账号）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费，折合约 ¥82.3/月；应用内自动续费说明：专业版连续包年 ¥988/年。",
+          "badge": "年付最省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1484048379",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 988,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1484048379"
+            }
+          ]
+        },
+        {
+          "id": "tencent-meeting-business-year",
+          "name": "腾讯会议商业版（按账号/年）",
+          "tier": "商业版",
+          "cycle": "year",
+          "price": 4788,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑 / 会议室",
+          "kind": "other",
+          "audience": "企业 / 团队（6–255 个账号）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官网活动页公开价 ¥4,788/年起，按账号数/年计费；含 300 人会议、200G 云录制、50 个分组会议等（具体权益以官方购买页为准）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://meeting.tencent.com/activities/business/index.html",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 4788,
+              "note": "当前售价",
+              "sourceUrl": "https://meeting.tencent.com/activities/business/index.html"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1484048379",
+          "title": "腾讯会议 App Store 页面（官方内购与自动续费产品说明）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://meeting.tencent.com/activities/business/index.html",
+          "title": "腾讯会议商业版官方活动页（￥4788/年起）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://meeting.tencent.com/",
+          "title": "腾讯会议官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "yinxiang",
+      "name": "印象笔记",
+      "englishName": "Evernote China",
+      "developer": "北京印象笔记科技有限公司",
+      "category": "tools",
+      "subcategory": "笔记 / 知识管理",
+      "tagline": "第二大脑与多端知识管理",
+      "description": "印象笔记提供多端同步、网页剪藏、OCR、任务清单、思维导图与 AI 语音笔记等能力；付费帐户分标准、高级、专业三档。",
+      "officialUrl": "https://www.yinxiang.com/",
+      "officialPriceUrl": "https://www.yinxiang.com/pricing/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1356054761",
+      "tags": [
+        "笔记",
+        "云同步",
+        "AI 语音"
+      ],
+      "highlights": [
+        "多端同步与云端保存",
+        "剪藏与 OCR 文字识别",
+        "AI 语音笔记与会议录音"
+      ],
+      "isFree": false,
+      "freeNote": "免费帐户提供 60MB 月上传流量与两台设备同步；以下为付费帐户。",
+      "priceNote": "官网以月均展示按年支付价：标准帐户 ¥8.17/月、高级帐户 ¥14.00/月、专业帐户 ¥18.17/月；中国区 App Store 内购（2026-12-16）为：标准 ¥12/月、¥98/年；高级 ¥18/月（另有 ¥20 SKU）、¥168/年（另有 ¥148 优惠 SKU）；专业 ¥24/月（另有 ¥26 SKU）、¥198/年。官网与 App Store 年费口径不同（如专业帐户官网月均 ¥18.17 折合约 ¥218/年，App Store 年付 ¥198），本表采用 App Store 内购价并标注官网口径。官网另有印象 TEAMS 企业版，未计入。",
+      "plans": [
+        {
+          "id": "yinxiang-standard-auto-month",
+          "name": "标准帐户 连续包月",
+          "tier": "标准帐户",
+          "cycle": "month",
+          "price": 12,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费；官网按年支付折合 ¥8.17/月。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1356054761",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 12,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1356054761"
+            }
+          ]
+        },
+        {
+          "id": "yinxiang-standard-auto-year",
+          "name": "标准帐户 连续包年",
+          "tier": "标准帐户",
+          "cycle": "year",
+          "price": 98,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费；官网按年支付折合 ¥8.17/月（约 ¥98/年）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1356054761",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 98,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1356054761"
+            }
+          ]
+        },
+        {
+          "id": "yinxiang-premium-auto-month",
+          "name": "高级帐户 连续包月",
+          "tier": "高级帐户",
+          "cycle": "month",
+          "price": 18,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费；内购列表另有 ¥20/月 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1356054761",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 18,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1356054761"
+            }
+          ]
+        },
+        {
+          "id": "yinxiang-premium-auto-year",
+          "name": "高级帐户 连续包年",
+          "tier": "高级帐户",
+          "cycle": "year",
+          "price": 168,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费；官网按年支付折合 ¥14/月（约 ¥168/年）；内购列表另有 ¥148 优惠 SKU。",
+          "badge": "官方主推",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1356054761",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 168,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1356054761"
+            }
+          ]
+        },
+        {
+          "id": "yinxiang-professional-auto-month",
+          "name": "专业帐户 连续包月",
+          "tier": "专业帐户",
+          "cycle": "month",
+          "price": 24,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费；内购列表另有 ¥26/月 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1356054761",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 24,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1356054761"
+            }
+          ]
+        },
+        {
+          "id": "yinxiang-professional-auto-year",
+          "name": "专业帐户 连续包年",
+          "tier": "专业帐户",
+          "cycle": "year",
+          "price": 198,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费；官网按年支付折合 ¥18.17/月（约 ¥218/年），App Store 年付为 ¥198。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1356054761",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 198,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1356054761"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1356054761",
+          "title": "印象笔记 App Store 页面（官方内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.yinxiang.com/pricing/",
+          "title": "印象笔记官方定价页（标准/高级/专业帐户）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.yinxiang.com/",
+          "title": "印象笔记官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "ticktick",
+      "name": "滴答清单",
+      "englishName": "TickTick",
+      "developer": "杭州随笔记网络技术有限公司",
+      "category": "tools",
+      "subcategory": "待办清单 / 日程管理",
+      "tagline": "待办清单与日程管理",
+      "description": "滴答清单集待办、日历、番茄钟、习惯打卡、笔记与团队协作于一体；高级会员解锁更多清单/任务、日历视图、AI 功能、主题等。",
+      "officialUrl": "https://www.dida365.com/",
+      "officialPriceUrl": "https://www.dida365.com/upgrade",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id626144601",
+      "tags": [
+        "待办清单",
+        "番茄钟",
+        "效率"
+      ],
+      "highlights": [
+        "多平台云端同步",
+        "日历视图与番茄钟",
+        "AI 助手与团队协作"
+      ],
+      "isFree": false,
+      "freeNote": "免费版提供 9 个清单、每清单 99 个任务、基础视图与提醒等；以下为高级会员方案。",
+      "priceNote": "官网 Premium 年付 ¥139（页面称折合 <¥11.6/月）；中国区 App Store 订阅为高级会员连续包月 ¥16、连续包年 ¥168（应用描述同价），渠道价不同已分列。教育优惠：在校学生与教职工经教育邮箱（仅支持 edu.cn、csss.cn、ucas.ac.cn）认证后可享高级会员 75 折，页面未直接列示折后价，本表按官网年付 ¥139 × 0.75 推算约 ¥104.25/年并标 low，实际以购买页为准。",
+      "plans": [
+        {
+          "id": "ticktick-premium-auto-month",
+          "name": "高级会员 连续包月（App Store）",
+          "tier": "高级会员",
+          "cycle": "month",
+          "price": 16,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费；应用描述：每月 ¥16.00。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id626144601",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 16,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id626144601"
+            }
+          ]
+        },
+        {
+          "id": "ticktick-premium-auto-year",
+          "name": "高级会员 连续包年（App Store）",
+          "tier": "高级会员",
+          "cycle": "year",
+          "price": 168,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费；应用描述：每年 ¥168.00。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id626144601",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 168,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id626144601"
+            }
+          ]
+        },
+        {
+          "id": "ticktick-premium-year-web",
+          "name": "高级会员 年付（官网）",
+          "tier": "高级会员",
+          "cycle": "year",
+          "price": 139,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官网 Premium 年付 ¥139，折合 <¥11.6/月；官网/微信/支付宝渠道，续费规则以结算页为准。",
+          "badge": "官网更省",
+          "recommended": true,
+          "sourceUrl": "https://www.dida365.com/upgrade",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 139,
+              "note": "当前售价",
+              "sourceUrl": "https://www.dida365.com/upgrade"
+            }
+          ]
+        },
+        {
+          "id": "ticktick-student-year",
+          "name": "高级会员 教育优惠年付（75 折）",
+          "tier": "高级会员",
+          "cycle": "year",
+          "price": 104.25,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "student",
+          "audience": "在校学生与教职工",
+          "requires": "教育邮箱认证（edu.cn / csss.cn / ucas.ac.cn）",
+          "familyMembers": null,
+          "note": "官网教育优惠为高级会员 75 折，未直接列示折后价；按官网年付 ¥139 × 0.75 推算约 ¥104.25/年，实际以专属购买链接为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://ia.dida365.com/education",
+          "lastChecked": "2026-12-16",
+          "confidence": "low",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 104.25,
+              "note": "当前售价",
+              "sourceUrl": "https://ia.dida365.com/education"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.dida365.com/upgrade",
+          "title": "滴答清单官方定价页（Premium 年付 ¥139）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://ia.dida365.com/education",
+          "title": "滴答清单教育优惠页（学生与教职工 75 折）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id626144601",
+          "title": "滴答清单 App Store 页面（官方应用描述：¥16/月、¥168/年）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.dida365.com/",
+          "title": "滴答清单官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "shimo",
+      "name": "石墨文档",
+      "englishName": "Shimo Docs",
+      "developer": "武汉初心科技有限公司",
+      "category": "tools",
+      "subcategory": "在线文档 / 协作",
+      "tagline": "在线文档协作与表格",
+      "description": "石墨文档提供文档、表格、幻灯片、表单、白板与思维导图等在线协作能力；个人可购石墨会员，团队/企业可购企业版与企业高级版。",
+      "officialUrl": "https://shimo.im/",
+      "officialPriceUrl": "https://shimo.im/pricing",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1013727678",
+      "tags": [
+        "在线文档",
+        "协作",
+        "企业版"
+      ],
+      "highlights": [
+        "多人在线协作编辑",
+        "文档/表格/幻灯片/表单",
+        "一键导出图片、PDF、Word"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "个人会员价格来自中国区 App Store 自动续费说明与内购（2026-12-16）：连续包月 ¥9、连续包季 ¥24、连续包年 ¥83。企业版/企业高级版价格来自官网定价页（¥360/人/年、¥600/人/年，按席位计费）；私有部署需咨询，未计入。海外区 App Store 另有不同 SKU（如“石墨文档超级会员”），未计入。",
+      "plans": [
+        {
+          "id": "shimo-vip-auto-month",
+          "name": "石墨会员 连续包月",
+          "tier": "石墨会员",
+          "cycle": "month",
+          "price": 9,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费；应用内自动续费说明：连续包月 ¥9/月。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1013727678",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 9,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1013727678"
+            }
+          ]
+        },
+        {
+          "id": "shimo-vip-auto-quarter",
+          "name": "石墨会员 连续包季",
+          "tier": "石墨会员",
+          "cycle": "quarter",
+          "price": 24,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费；应用内自动续费说明：连续包季 ¥24/季。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1013727678",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 24,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1013727678"
+            }
+          ]
+        },
+        {
+          "id": "shimo-vip-auto-year",
+          "name": "石墨会员 连续包年",
+          "tier": "石墨会员",
+          "cycle": "year",
+          "price": 83,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "到期自动续费，折合约 ¥6.9/月；应用内自动续费说明：连续包年 ¥83/年。",
+          "badge": "年付最省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1013727678",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 83,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1013727678"
+            }
+          ]
+        },
+        {
+          "id": "shimo-business-year",
+          "name": "石墨文档企业版（按人/年）",
+          "tier": "企业版",
+          "cycle": "year",
+          "price": 360,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "other",
+          "audience": "团队 / 企业（按席位）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官网定价 ¥360/人/年；含 8 大协作应用、50GB/人企业存储、完整文管与协作分享能力等；支持免费试用。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://shimo.im/pricing",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 360,
+              "note": "当前售价",
+              "sourceUrl": "https://shimo.im/pricing"
+            }
+          ]
+        },
+        {
+          "id": "shimo-business-advanced-year",
+          "name": "石墨文档企业高级版（按人/年）",
+          "tier": "企业高级版",
+          "cycle": "year",
+          "price": 600,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑 / 网页",
+          "kind": "other",
+          "audience": "团队 / 企业（按席位）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官网定价 ¥600/人/年；含 100GB/人企业存储、访问者水印、操作日志、离职交接等；支持免费试用。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://shimo.im/pricing",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 600,
+              "note": "当前售价",
+              "sourceUrl": "https://shimo.im/pricing"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://shimo.im/pricing",
+          "title": "石墨文档官方定价页（企业版/企业高级版）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id1013727678",
+          "title": "石墨文档 App Store 页面（官方自动续费说明与内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://shimo.im/",
+          "title": "石墨文档官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    }
+  ]
+}

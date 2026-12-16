@@ -1,6 +1,6 @@
 # iOS 构建与上架操作说明（国区 App Store）
 
-> 现状：仓库已生成 Capacitor iOS 工程（`ios/`），已替换自有 App 图标与启动图，版本 0.1.0、Bundle ID `com.huiyuan.radar`、仅 iPhone、仅竖屏、最低 iOS 16.0；**已同步 App Store 安全包**（无第三方图标、无外链、无 Service Worker）。
+> 现状：仓库已生成 Capacitor iOS 工程（`ios/`），已替换自有天蓝色 App 图标与启动图，版本 0.2.0（Build 2）、Bundle ID `com.huiyuan.radar`、仅 iPhone、仅竖屏、最低 iOS 16.0；**已同步 App Store 安全包**（无第三方图标、无外链、无 Service Worker）。
 > **Windows 无法编译/上传 iOS 应用**；以下步骤需在 macOS + Xcode，或使用 Xcode Cloud / Codemagic / GitHub Actions macOS Runner 完成。
 > 本文只讲工程构建与上传；资质、APP 备案、待办与竞品见 [APP_STORE_CN_ACTION_PLAN.md](./APP_STORE_CN_ACTION_PLAN.md)、[appstore-cn-research.md](./appstore-cn-research.md) 与 [APP_STORE_LISTING_DRAFT.md](./APP_STORE_LISTING_DRAFT.md)。
 
@@ -20,7 +20,7 @@
 | 工程目录 | `ios/App/App.xcodeproj`（Swift Package Manager 管理 Capacitor） |
 | Bundle ID | `com.huiyuan.radar` |
 | 显示名称 | 会员雷达 |
-| 版本 | 0.1.0（Build 1） |
+| 版本 | 0.2.0（Build 2） |
 | 最低系统 | iOS 16.0 |
 | 设备 | iPhone（`TARGETED_DEVICE_FAMILY = 1`） |
 | 方向 | 仅竖屏 |
@@ -44,6 +44,8 @@ pnpm install
 pnpm legal:build
 
 # 1) 构建 App Store 安全包（无第三方图标/外链，注入备案号与政策链接）
+#    若手机端需要自动最新价格：先 $env:VITE_CATALOG_URL='https://你的域名/data/catalog.json'
+#    服务端部署见 docs/LIVE_UPDATE.md；未设置时使用包内基线（仍可离线/手动刷新）
 pnpm build:appstore
 
 # 2) 同步安全包到 iOS 并解析 Capacitor SPM 依赖
@@ -59,7 +61,7 @@ npx cap open ios
 在 Xcode 中：
 
 1. 选择 `App` target → **Signing & Capabilities**：选择 Team（你的开发者账号），确认 Bundle Identifier 为 `com.huiyuan.radar`；如提示修改，保持与 App Store Connect 一致。
-2. **General**：确认 Version `0.1.0`、Build `1`、Display Name「会员雷达」、Deployment Target `16.0`、Devices 仅 iPhone。
+2. **General**：确认 Version `0.2.0`、Build `2`、Display Name「会员雷达」、Deployment Target `16.0`、Devices 仅 iPhone。
 3. 选择模拟器或真机 Run 一次，检查：
    - 启动图/图标为会员雷达；
    - 首页、详情、关注、比价、组合、我的、数据说明与安装引导正常；

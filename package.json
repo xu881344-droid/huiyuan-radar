@@ -1,7 +1,7 @@
 {
   "name": "huiyuan-radar",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "description": "会员雷达 — 国产应用会员价格与关注清单（PWA）",
   "scripts": {
@@ -17,6 +17,9 @@
     "typecheck": "tsc -b --pretty false",
     "qa": "node scripts/qa.mjs",
     "qa:appstore": "node scripts/qa-appstore.mjs",
+    "qa:live": "node scripts/qa-live.mjs",
+    "live": "node scripts/live-server.mjs",
+    "refresh:prices": "node scripts/refresh-prices.mjs",
     "serve:appstore": "node scripts/serve.mjs --dir=dist-appstore --port=4180",
     "build:appstore": "node scripts/sync-data.mjs && tsc -b && vite build --mode appstore && node scripts/postbuild-appstore.mjs",
     "store:assets": "node scripts/build-store-assets.mjs",
@@ -32,6 +35,9 @@
     "android:verify": "node scripts/android-verify.mjs"
   },
   "dependencies": {
+    "@capacitor/android": "9.2.0",
+    "@capacitor/core": "9.2.0",
+    "@capacitor/ios": "9.2.0",
     "@fontsource-variable/manrope": "^5.3.2",
     "@fontsource-variable/noto-sans-sc": "^5.3.2",
     "lucide-react": "^1.92.0",
@@ -40,6 +46,7 @@
     "react-router-dom": "^7.18.7"
   },
   "devDependencies": {
+    "@capacitor/cli": "9.2.0",
     "@types/node": "^24.10.1",
     "@types/react": "^19.2.7",
     "@types/react-dom": "^19.2.3",

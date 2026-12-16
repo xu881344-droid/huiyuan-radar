@@ -20,7 +20,7 @@ import type { CategoryId, DealItem } from '../lib/types';
 import { useAppStore } from '../state/AppStore';
 
 export function HomePage() {
-  const { catalog, watchlist, refreshing } = useAppStore();
+  const { catalog, watchlist, refreshing, liveMode, liveServer } = useAppStore();
   const [category, setCategory] = useState<CategoryId | 'all'>('all');
 
   const services = useMemo(
@@ -131,7 +131,18 @@ export function HomePage() {
               <ArrowDown size={15} aria-hidden="true" />
             </button>
             <span className="hero__updated">
-              {refreshing ? '正在同步价格库…' : `价格库更新于 ${formatMonthDayTime(catalog?.meta.updatedAt)}`}
+              {refreshing ? (
+                '正在同步价格库…'
+              ) : (
+                <>
+                  价格库更新于 {formatMonthDayTime(catalog?.meta.updatedAt)}
+                  {liveServer
+                    ? ` · 自动更新中（${liveMode === 'sse' ? 'SSE' : '轮询'}）`
+                    : catalog?.meta.liveUpdatedAt
+                      ? ' · 已自动核验'
+                      : ''}
+                </>
+              )}
             </span>
           </div>
         </div>

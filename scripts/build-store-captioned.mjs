@@ -6,8 +6,14 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { chromium } from 'playwright-core';
+import { readFileSync } from 'node:fs';
 
 const ROOT = process.cwd();
+const CATALOG = JSON.parse(readFileSync(path.join(ROOT, 'src', 'data', 'catalog.json'), 'utf8'));
+const STATS = {
+  apps: CATALOG.services.length,
+  plans: CATALOG.services.reduce((n, s) => n + (s.plans?.length || 0), 0),
+};
 const RAW = path.join(ROOT, 'app-store-assets', 'screenshots-safe', 'iphone-6.9');
 const OUT = path.join(ROOT, 'app-store-assets', 'screenshots-captioned');
 await fs.mkdir(OUT, { recursive: true });
@@ -20,7 +26,7 @@ const SLIDES = [
   {
     file: '01-home.png',
     eyebrow: '01 / 今日价格雷达',
-    title: '63 个国产会员\n342 种方案，一页看清',
+    title: `${STATS.apps} 个国产会员\n${STATS.plans} 种方案，一页看清`,
     sub: 'AI、视频、音乐、阅读、网盘与生活会员，\n标出官方优惠与年付折算。',
     accent: 'lime',
   },
@@ -56,7 +62,7 @@ const SLIDES = [
     file: '06-coverage.png',
     eyebrow: '06 / 数据与来源',
     title: '数据全，也可追溯\n每个价格都有来源',
-    sub: '63 个应用 · 342 个方案；\n详情页附官方来源、核验日期与价格说明。',
+    sub: `${STATS.apps} 个应用 · ${STATS.plans} 个方案；\n详情页附官方来源、核验日期与价格说明。`,
     accent: 'lime',
   },
 ];
@@ -72,40 +78,40 @@ const html = (slide, rawUri) => `<!doctype html>
 <style>
   @font-face { font-family: 'Manrope'; src: url(data:font/woff2;base64,${fontData}) format('woff2'); font-weight: 200 800; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body { width: 1320px; height: 2868px; overflow: hidden; background: #f4f3ee; }
-  body { font-family: 'Manrope', 'PingFang SC', 'Microsoft YaHei', sans-serif; color: #161915; position: relative; }
+  html, body { width: 1320px; height: 2868px; overflow: hidden; background: #eef7ff; }
+  body { font-family: 'Manrope', 'PingFang SC', 'Microsoft YaHei', sans-serif; color: #0d2438; position: relative; }
   .bg { position: absolute; inset: 0; background:
-      radial-gradient(760px 760px at 100% 2%, rgba(217,243,107,.42), transparent 62%),
-      radial-gradient(900px 900px at -12% 48%, rgba(255,106,69,.10), transparent 55%),
-      linear-gradient(180deg, #f8f7f2 0%, #f1f0ea 100%); }
+      radial-gradient(760px 760px at 100% 2%, rgba(126,210,255,.62), transparent 62%),
+      radial-gradient(900px 900px at -12% 48%, rgba(255,122,82,.12), transparent 55%),
+      linear-gradient(180deg, #f9fdff 0%, #e8f5ff 100%); }
   .rings { position: absolute; top: -210px; right: -220px; width: 780px; height: 780px; opacity: .55; }
   .top { position: absolute; top: 86px; left: 88px; right: 88px; display: flex; align-items: center; justify-content: space-between; }
   .brand { display: flex; align-items: center; gap: 20px; font-size: 42px; font-weight: 800; letter-spacing: -.03em; }
-  .brand img { width: 76px; height: 76px; border-radius: 22px; box-shadow: 0 10px 26px rgba(18,23,19,.20); }
-  .edition { font-size: 24px; font-weight: 700; color: #6f736b; letter-spacing: .02em; display: flex; align-items: center; gap: 10px; }
-  .dot { width: 12px; height: 12px; border-radius: 50%; background: #0c8a57; box-shadow: 0 0 0 6px rgba(12,138,87,.12); }
+  .brand img { width: 76px; height: 76px; border-radius: 22px; box-shadow: 0 10px 26px rgba(8,41,68,.20); }
+  .edition { font-size: 24px; font-weight: 700; color: #5b7f99; letter-spacing: .02em; display: flex; align-items: center; gap: 10px; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; background: #0d8ce8; box-shadow: 0 0 0 6px rgba(13,140,232,.14); }
   .copy { position: absolute; top: 225px; left: 88px; right: 88px; }
-  .eyebrow { display: inline-flex; align-items: center; gap: 12px; height: 56px; padding: 0 24px; border-radius: 999px; background: #121713; color: #d9f36b; font-size: 26px; font-weight: 700; letter-spacing: .02em; }
-  h1 { margin-top: 36px; font-size: 94px; line-height: 1.13; font-weight: 800; letter-spacing: -.055em; color: #111511; white-space: pre-line; }
-  .sub { margin-top: 28px; font-size: 33px; line-height: 1.55; color: #4b4f48; font-weight: 500; letter-spacing: -.01em; white-space: pre-line; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 12px; height: 56px; padding: 0 24px; border-radius: 999px; background: #082a44; color: #9fe1ff; font-size: 26px; font-weight: 700; letter-spacing: .02em; }
+  h1 { margin-top: 36px; font-size: 94px; line-height: 1.13; font-weight: 800; letter-spacing: -.055em; color: #0d2438; white-space: pre-line; }
+  .sub { margin-top: 28px; font-size: 33px; line-height: 1.55; color: #405f78; font-weight: 500; letter-spacing: -.01em; white-space: pre-line; }
   .phone-wrap { position: absolute; top: 706px; left: 0; right: 0; display: flex; justify-content: center; }
-  .phone { position: relative; width: 884px; height: 1918px; border-radius: 76px; background: #121713; padding: 14px; box-shadow: 0 50px 120px rgba(18,23,19,.32), 0 0 0 2px rgba(255,255,255,.22) inset, 0 0 0 1px rgba(18,23,19,.2); }
+  .phone { position: relative; width: 884px; height: 1918px; border-radius: 76px; background: #082a44; padding: 14px; box-shadow: 0 50px 120px rgba(8,41,68,.32), 0 0 0 2px rgba(255,255,255,.22) inset, 0 0 0 1px rgba(8,41,68,.2); }
   .phone img { width: 100%; height: 100%; object-fit: cover; border-radius: 64px; display: block; }
-  .notch { position: absolute; top: 30px; left: 50%; transform: translateX(-50%); width: 210px; height: 46px; border-radius: 999px; background: #0d110e; z-index: 2; box-shadow: 0 0 0 1px rgba(255,255,255,.05); }
-  .bottom { position: absolute; left: 88px; right: 88px; bottom: 58px; display: flex; align-items: center; justify-content: space-between; gap: 30px; color: #787b73; font-size: 23px; letter-spacing: -.01em; }
-  .bottom strong { color: #2f332d; font-weight: 700; }
-  .chip { display: inline-flex; align-items: center; gap: 10px; padding: 10px 20px; border-radius: 999px; border: 1px solid #dcdad2; background: rgba(255,255,255,.62); font-size: 22px; font-weight: 600; color: #3d413b; }
+  .notch { position: absolute; top: 30px; left: 50%; transform: translateX(-50%); width: 210px; height: 46px; border-radius: 999px; background: #061f34; z-index: 2; box-shadow: 0 0 0 1px rgba(255,255,255,.05); }
+  .bottom { position: absolute; left: 88px; right: 88px; bottom: 58px; display: flex; align-items: center; justify-content: space-between; gap: 30px; color: #6b869e; font-size: 23px; letter-spacing: -.01em; }
+  .bottom strong { color: #173b56; font-weight: 700; }
+  .chip { display: inline-flex; align-items: center; gap: 10px; padding: 10px 20px; border-radius: 999px; border: 1px solid #c9e5f8; background: rgba(255,255,255,.72); font-size: 22px; font-weight: 600; color: #25465f; }
   .chips { display: flex; gap: 12px; }
-  .glow { position: absolute; bottom: -200px; left: 50%; transform: translateX(-50%); width: 1100px; height: 300px; background: radial-gradient(ellipse at center, rgba(18,23,19,.16), transparent 70%); }
+  .glow { position: absolute; bottom: -200px; left: 50%; transform: translateX(-50%); width: 1100px; height: 300px; background: radial-gradient(ellipse at center, rgba(8,41,68,.16), transparent 70%); }
 </style>
 </head>
 <body>
   <div class="bg"></div>
   <svg class="rings" viewBox="0 0 780 780" fill="none" aria-hidden="true">
-    <circle cx="390" cy="390" r="360" stroke="#121713" stroke-opacity=".07" stroke-width="3"/>
-    <circle cx="390" cy="390" r="280" stroke="#121713" stroke-opacity=".09" stroke-width="3"/>
-    <circle cx="390" cy="390" r="200" stroke="#121713" stroke-opacity=".12" stroke-width="3"/>
-    <path d="M390 390 L390 30 A360 360 0 0 1 700 210 Z" fill="#121713" fill-opacity=".045"/>
+    <circle cx="390" cy="390" r="360" stroke="#0d2438" stroke-opacity=".07" stroke-width="3"/>
+    <circle cx="390" cy="390" r="280" stroke="#0d2438" stroke-opacity=".09" stroke-width="3"/>
+    <circle cx="390" cy="390" r="200" stroke="#0d2438" stroke-opacity=".12" stroke-width="3"/>
+    <path d="M390 390 L390 30 A360 360 0 0 1 700 210 Z" fill="#0d2438" fill-opacity=".045"/>
     <circle cx="670" cy="230" r="18" fill="#f25b32"/>
   </svg>
   <div class="top">
@@ -123,7 +129,7 @@ const html = (slide, rawUri) => `<!doctype html>
   </div>
   <div class="bottom">
     <div class="chips"><span class="chip">官方来源</span><span class="chip">到价提醒</span><span class="chip">离线可用</span></div>
-    <div>价格为 2026-12-15 核验快照 · 以官方结算页为准 · 不提供购买或代充</div>
+    <div>App Store 渠道自动核验 · 官网活动价人工复核 · 以官方结算页为准</div>
   </div>
 </body>
 </html>`;

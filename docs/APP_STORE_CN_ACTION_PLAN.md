@@ -18,16 +18,18 @@
 
 ---
 
-## 1. 已完成（今天更新）
+## 1. 已完成（2026-12-16 晚间更新）
 
-- [x] 价格库：63 个国产应用 / 342 个方案 / 7 类订阅；详情页官方来源与核验日期。
-- [x] 普通构建：PWA + Android APK（debug/release 测试包，debug 签名）+ 桌面快捷方式。
+- [x] 价格库：**109 个国产应用 / 584 个方案 / 7 类订阅**（新增 46 个应用、242 个方案）；详情页官方来源与核验日期。
+- [x] **天蓝色视觉改版**：全站设计令牌、Hero/关注/比价/我的深色卡片、桌面侧栏、法律页面、App 图标、Splash、Android/iOS 图标、App Store 三套截图（普通/安全/带标题）。
+- [x] **实时更新链路（本地版）**：`scripts/live-server.mjs` + `scripts/refresh-prices.mjs`；App Store 渠道价格定时自动核验（默认 30 分钟）、SSE/ETag/304、客户端 90 秒轮询+SSE、覆盖率与变更记录；官网活动价保持人工复核。全量实测：**81 个 App Store 应用全部成功；314/363 可自动核验方案命中（86.5%），49 个未匹配保留旧价，13 个调价；全库覆盖 53.8%（314/584）；218 个官网/活动价方案人工复核**；7 处错配经时长守卫/override 修正。
+- [x] 普通构建：PWA + Android APK（0.2.0，debug/release 测试包，debug 签名）+ 桌面快捷方式（启动实时服务）。
 - [x] **安全品牌模式**：`pnpm build:appstore` → `dist-appstore`；无第三方 App 图标、无 WebP、无外链按钮、无 Service Worker、无购买/开通文案。
-- [x] **iOS 工程**：`ios/`（Bundle ID `com.huiyuan.radar`、仅 iPhone、iOS 16+、版本 0.1.0、自有 AppIcon 与 Splash）；已同步安全包 Web 资源（`pnpm ios:appstore`）。
-- [x] **App Store 素材**：`app-store-assets/AppIcon-1024.png`；6 张 6.9" 带营销标题截图（`screenshots-captioned/`）；6.9"/6.7"/6.5" 安全版原始截图（`screenshots-safe/`）。
+- [x] **iOS 工程**：`ios/`（Bundle ID `com.huiyuan.radar`、仅 iPhone、iOS 16+、版本 0.2.0 Build 2、自有天蓝色 AppIcon 与 Splash）；已同步安全包 Web 资源（`pnpm ios:appstore`）。
+- [x] **App Store 素材（天蓝版，基于 109/584 与实时服务连接状态）**：`app-store-assets/AppIcon-1024.png`；6 张 6.9" 带营销标题截图（`screenshots-captioned/`，首页显示“自动更新中（SSE）”、数据页显示实时服务/覆盖率/下次检查）；6.9"/6.7"/6.5" 安全版原始截图（`screenshots-safe/`，各 6 张）；普通预览版截图（`screenshots/`）。
 - [x] **法务页面**：`docs/legal/*.md` → `pnpm legal:build` → `public/legal/privacy.html`、`terms.html`、`support.html`、`index.html`，带统一模板与“待填写”警告。
 - [x] **备案/隐私占位**：`legal.config.json` 统一配置；填写后自动注入「我的」页脚（备案号链接工信部备案系统、隐私政策、支持页）。
-- [x] 自动化自检：`pnpm qa`（71 项通过）+ `pnpm qa:appstore`（45 项技术检查通过，11 项人工待办）。
+- [x] 自动化自检：`pnpm qa`（**71/71**）+ `pnpm qa:live`（**83/83**：mock/ETag/SSE/浏览器自动更新/轮询回退/token/定时刷新/真实抓取）+ `pnpm qa:appstore`（**46/46**，11 项人工待办）。
 - [x] 上架调研、竞品扫描、商店文案、审核备注、iOS 构建说明。
 
 ## 2. 还缺什么（按阻塞程度排序）
@@ -42,7 +44,7 @@
 | P1 | 法务信息：运营主体、邮箱、ICP、隐私/支持 URL | 你提供 → 我生成 | 填 `legal.config.json` → `pnpm legal:build`；页面上线后回填 URL |
 | P1 | 名称/商标：会员雷达 | 你决策/检索 | App Store 未见同名；CNIPA 检索 + App Store Connect 占名；建议第 9/35/42 类 |
 | P1 | 提交版策略确认 | 你确认 | 默认推荐安全模式；如坚持官方图标/外链需改回普通包并重做截图 |
-| P1 | 价格更新机制 | 下一阶段 | 当前为 2026-12-15 人工核验快照；上架前至少人工复核；建议尽快接定时校验与推送 |
+| P1 | 价格更新服务部署 | 用户/我们 | 本地实时服务已完成；上线需部署到公网 HTTPS（域名 + 境内服务器）并让 App 使用远程价格库；系统推送后续接入 |
 | P2 | 定价/商业化 | 你 | 建议 V1 免费无内购；Pro 走 IAP（中国区标准佣金 25%；SBP/首年后续订 12%） |
 | P2 | 真机测试 | 你/我 | Android 测试包尚未真机验证；iOS 需在 Mac/真机验证 |
 
@@ -91,7 +93,7 @@ Mac 上（或 CI）：
 ```bash
 pnpm install
 pnpm build:appstore
-npx cap sync ios
+pnpm ios:appstore:sync   # 等价于 CAP_WEB_DIR=dist-appstore npx cap sync ios，避免被普通 dist 覆盖
 npx cap open ios
 # Xcode: Signing Team / Bundle ID 校验 → Product > Archive → Distribute App → App Store Connect
 ```
@@ -104,10 +106,11 @@ App Store Connect 填写与审核备注：直接复制 [APP_STORE_LISTING_DRAFT.
 - [ ] `privacyUrl` / `supportUrl` 为公网 HTTPS，可打开、无登录、无 404
 - [ ] APP 备案号与 App Store Connect 填写完全一致；App 内页脚可见且链接到 beian.miit.gov.cn
 - [ ] 提交包为安全模式（无第三方图标、无外链、无购买 CTA）；截图使用安全版/带标题安全版
-- [ ] 商店文案、截图、审核备注不含“实时/最低价/全网最低/系统推送”等不实表述
+- [ ] 商店文案、截图、审核备注不含“秒级实时/最低价/全网最低/系统推送”等绝对化或不实表述；自动核验需标明仅覆盖 App Store 渠道、官网活动价人工复核
 - [ ] 无账号/无内购/无广告/不提供代充，审核备注已说明；数据本地存储；无数据收集
 - [ ] 商标/名称已检索或已占名；图标/截图无第三方 IP
 - [ ] 隐私政策与服务器日志、法务配置一致；App 备案主体与 Apple 账号主体一致
+- [ ] 实时服务已部署公网 HTTPS（如需手机端自动更新）：`scripts/live-server.mjs` 常驻 + 定时刷新；App 构建设置 `VITE_CATALOG_URL`；隐私政策已披露访问日志
 - [ ] TestFlight 已验证：启动图、图标、首页、详情、关注/提醒、比价、组合、离线/无网表现
 - [ ] 价格数据快照日期与商店文案一致；上架前完成一次人工复核
 

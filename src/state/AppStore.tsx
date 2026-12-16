@@ -10,6 +10,15 @@ import {
 } from 'react';
 import { fetchCatalog, readCatalogCache, writeCatalogCache } from '../lib/catalog';
 import { nowISO } from '../lib/format';
+import {
+  catalogRevision,
+  connectLiveEvents,
+  fetchLiveCatalog,
+  getLivePollIntervalMs,
+  probeLiveServer,
+  type LiveMode,
+  type LiveServerInfo,
+} from '../lib/live';
 import { getLocalDateForLog, getPlan, getServiceById } from '../lib/selectors';
 import type { Catalog, Plan, PriceLog, WatchEntry } from '../lib/types';
 
@@ -42,6 +51,13 @@ interface AppStoreValue {
   refreshing: boolean;
   isOffline: boolean;
   lastFetchedAt: string | null;
+  /** 最近一次实时同步（轮询 / SSE / 手动刷新）成功的时间（ISO） */
+  lastLiveSyncAt: string | null;
+  /** 'sse'：已接入 live-server 的 /api/events；'poll'：仅轮询 ./data/catalog.json（静态托管或 SSE 失败回退） */
+  liveMode: LiveMode;
+  /** 探测到的 live-server 信息；静态托管时为 null */
+  liveServer: LiveServerInfo | null;
+  liveSyncError: string | null;
   refreshCatalog: (opts?: { silent?: boolean }) => Promise<RefreshResult>;
   watchlist: WatchEntry[];
   isWatched: (serviceId: string) => boolean;
@@ -121,6 +137,10 @@ export function AppStoreProvider({ children }: { children: ReactNode }) {
   const [isOffline, setIsOffline] = useState(false);
   const [online, setOnline] = useState<boolean>(() => (typeof navigator === 'undefined' ? true : navigator.onLine));
   const [lastFetchedAt, setLastFetchedAt] = useState<string | null>(initialCache?.cachedAt ?? null);
+  const [lastLiveSyncAt, setLastLiveSyncAt] = useState<string | null>(initialCache?.cachedAt ?? null);
+  const [liveMode, setLiveMode] = useState<LiveMode>('poll');
+  const [liveServer, setLiveServer] = useState<LiveServerInfo | null>(null);
+  const [liveSyncError, setLiveSyncError] = useState<string | null>(null);
   const [watchlist, setWatchlist] = useState<WatchEntry[]>(readWatchlist);
   const [priceLog, setPriceLog] = useState<PriceLog>(readPriceLog);
   const [toast, setToast] = useState<ToastState | null>(null);
@@ -135,6 +155,12 @@ export function AppStoreProvider({ children }: { children: ReactNode }) {
   priceLogRef.current = priceLog;
   const lastFetchRef = useRef(lastFetchedAt);
   lastFetchRef.current = lastFetchedAt;
+  /** 当前价格库响应的 ETag（用于轮询时 If-None-Match） */
+  const catalogEtagRef = useRef<string | null>(null);
+  /** 最近一次实时同步尝试时间（用于前台恢复时节流） */
+  const lastLiveAttemptRef = useRef(0);
+  /** 自动同步进行中标记（防止轮询 / SSE / 前台恢复并发触发） */
+  const liveSyncInFlightRef = useRef(false);
   const toastTimer = useRef<number | null>(null);
 
   useEffect(() => {
@@ -169,6 +195,70 @@ export function AppStoreProvider({ children }: { children: ReactNode }) {
     [],
   );
 
+  /**
+   * 应用新的价格库快照：只替换 catalog / 本机价格记录，关注清单、目标价、弹层等状态完全保留；
+   * 全部在内存中完成，不会覆盖 localStorage 里的关注与目标价。
+   */
+  const applyCatalogSnapshot = useCallback(
+    (next: Catalog, opts: { silent?: boolean } = {}): RefreshResult => {
+      const silent = Boolean(opts.silent);
+      const prev = catalogRef.current;
+      const entries = watchlistRef.current;
+      const nextLog: PriceLog = { ...priceLogRef.current };
+      let priceChanged = 0;
+      let newlyTriggered = 0;
+      let triggeredTotal = 0;
+
+      const prevServices = new Map((prev?.services ?? []).map((s) => [s.id, s]));
+      const nextServices = new Map(next.services.map((s) => [s.id, s]));
+
+      for (const entry of entries) {
+        const nextPlan = getPlan(nextServices.get(entry.serviceId), entry.planId);
+        if (!nextPlan) continue;
+        const prevPlan = getPlan(prevServices.get(entry.serviceId), entry.planId);
+        if (entry.targetPrice != null && nextPlan.price <= entry.targetPrice + 0.001) triggeredTotal += 1;
+        if (prevPlan && Math.abs(prevPlan.price - nextPlan.price) > 0.001) {
+          priceChanged += 1;
+          if (
+            entry.targetPrice != null &&
+            nextPlan.price <= entry.targetPrice + 0.001 &&
+            prevPlan.price > entry.targetPrice + 0.001
+          ) {
+            newlyTriggered += 1;
+          }
+        }
+        const existingLog = nextLog[entry.planId] ?? [];
+        const last = existingLog[existingLog.length - 1];
+        if (!last) {
+          nextLog[entry.planId] = [{ date: getLocalDateForLog(), price: nextPlan.price }];
+        } else if (Math.abs(last.price - nextPlan.price) > 0.001) {
+          nextLog[entry.planId] = [...existingLog, { date: getLocalDateForLog(), price: nextPlan.price }].slice(-24);
+        }
+      }
+
+      setCatalog(next);
+      setPriceLog(nextLog);
+      writeCatalogCache(next);
+      const fetchedAt = nowISO();
+      setLastFetchedAt(fetchedAt);
+      setLastLiveSyncAt(fetchedAt);
+      setIsOffline(false);
+      setLiveSyncError(null);
+
+      if (!silent) {
+        if (newlyTriggered > 0) {
+          showToast(`价格已更新 · ${newlyTriggered} 个关注新达到目标价`, 'success');
+        } else if (priceChanged > 0) {
+          showToast(`价格已更新 · ${priceChanged} 个关注方案价格有变化`);
+        } else {
+          showToast('已是最新价格');
+        }
+      }
+      return { ok: true, priceChanged, newlyTriggered, triggeredTotal };
+    },
+    [showToast],
+  );
+
   const refreshCatalog = useCallback(
     async (opts: { silent?: boolean } = {}): Promise<RefreshResult> => {
       const silent = Boolean(opts.silent);
@@ -176,57 +266,7 @@ export function AppStoreProvider({ children }: { children: ReactNode }) {
       setError(null);
       try {
         const next = await fetchCatalog();
-        const prev = catalogRef.current;
-        const entries = watchlistRef.current;
-        const nextLog: PriceLog = { ...priceLogRef.current };
-        let priceChanged = 0;
-        let newlyTriggered = 0;
-        let triggeredTotal = 0;
-
-        const prevServices = new Map((prev?.services ?? []).map((s) => [s.id, s]));
-        const nextServices = new Map(next.services.map((s) => [s.id, s]));
-
-        for (const entry of entries) {
-          const nextPlan = getPlan(nextServices.get(entry.serviceId), entry.planId);
-          if (!nextPlan) continue;
-          const prevPlan = getPlan(prevServices.get(entry.serviceId), entry.planId);
-          if (entry.targetPrice != null && nextPlan.price <= entry.targetPrice + 0.001) triggeredTotal += 1;
-          if (prevPlan && Math.abs(prevPlan.price - nextPlan.price) > 0.001) {
-            priceChanged += 1;
-            if (
-              entry.targetPrice != null &&
-              nextPlan.price <= entry.targetPrice + 0.001 &&
-              prevPlan.price > entry.targetPrice + 0.001
-            ) {
-              newlyTriggered += 1;
-            }
-          }
-          const existingLog = nextLog[entry.planId] ?? [];
-          const last = existingLog[existingLog.length - 1];
-          if (!last) {
-            nextLog[entry.planId] = [{ date: getLocalDateForLog(), price: nextPlan.price }];
-          } else if (Math.abs(last.price - nextPlan.price) > 0.001) {
-            nextLog[entry.planId] = [...existingLog, { date: getLocalDateForLog(), price: nextPlan.price }].slice(-24);
-          }
-        }
-
-        setCatalog(next);
-        setPriceLog(nextLog);
-        writeCatalogCache(next);
-        const fetchedAt = nowISO();
-        setLastFetchedAt(fetchedAt);
-        setIsOffline(false);
-
-        if (!silent) {
-          if (newlyTriggered > 0) {
-            showToast(`价格已更新 · ${newlyTriggered} 个关注新达到目标价`, 'success');
-          } else if (priceChanged > 0) {
-            showToast(`价格已更新 · ${priceChanged} 个关注方案价格有变化`);
-          } else {
-            showToast('已是最新价格');
-          }
-        }
-        return { ok: true, priceChanged, newlyTriggered, triggeredTotal };
+        return applyCatalogSnapshot(next, { silent });
       } catch (err) {
         const message = err instanceof Error ? err.message : '价格库加载失败';
         if (catalogRef.current) {
@@ -241,16 +281,192 @@ export function AppStoreProvider({ children }: { children: ReactNode }) {
         setRefreshing(false);
       }
     },
-    [showToast],
+    [applyCatalogSnapshot, showToast],
+  );
+
+  /**
+   * 实时同步：轮询 / SSE / 前台恢复 / 联网恢复时的静默增量拉取。
+   * - 带 ETag 条件请求：304 时只刷新 lastLiveSyncAt，不重新解析/渲染；
+   * - 200 时对比 updatedAt + liveVersion（以及 ETag），只有版本变化才应用、写缓存并合并关注记录；
+   * - 失败时保留现有价格库，仅标记离线/错误，不打断用户操作。
+   */
+  const syncLiveCatalog = useCallback(
+    async (source: 'poll' | 'sse' | 'visible' | 'online' | 'probe'): Promise<{ ok: boolean; updated: boolean }> => {
+      if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+        return { ok: false, updated: false };
+      }
+      if (liveSyncInFlightRef.current) return { ok: true, updated: false };
+      liveSyncInFlightRef.current = true;
+      lastLiveAttemptRef.current = Date.now();
+      try {
+        const previousEtag = catalogEtagRef.current;
+        let res;
+        try {
+          res = await fetchLiveCatalog({ etag: previousEtag });
+        } catch (err) {
+          // 某些浏览器/代理会把 304 当作网络错误：退化为不带 If-None-Match 的 no-store 请求
+          if (previousEtag) res = await fetchLiveCatalog({ etag: null });
+          else throw err;
+        }
+        if (res.etag) catalogEtagRef.current = res.etag;
+        if (res.notModified) {
+          setLastLiveSyncAt(nowISO());
+          setIsOffline(false);
+          setLiveSyncError(null);
+          return { ok: true, updated: false };
+        }
+        const next = res.catalog;
+        if (!next) return { ok: true, updated: false };
+        const previousRevision = catalogRevision(catalogRef.current);
+        const nextRevision = catalogRevision(next);
+        const etagChanged = Boolean(previousEtag && res.etag && previousEtag !== res.etag);
+        const changed = !catalogRef.current || previousRevision !== nextRevision || etagChanged;
+        if (!changed) {
+          setLastLiveSyncAt(nowISO());
+          setIsOffline(false);
+          setLiveSyncError(null);
+          return { ok: true, updated: false };
+        }
+        applyCatalogSnapshot(next, { silent: true });
+        return { ok: true, updated: true };
+      } catch (err) {
+        if (catalogRef.current) setIsOffline(true);
+        setLiveSyncError(err instanceof Error ? err.message : '实时同步失败');
+        return { ok: false, updated: false };
+      } finally {
+        liveSyncInFlightRef.current = false;
+      }
+    },
+    [applyCatalogSnapshot],
   );
 
   useEffect(() => {
     void refreshCatalog({ silent: true });
   }, [refreshCatalog]);
 
+  // 实时链路：探测 live-server → 接入 /api/events（SSE）；静态托管或 SSE 断开时保持轮询
+  useEffect(() => {
+    if (!online) {
+      setLiveMode('poll');
+      setLiveServer(null);
+      return;
+    }
+    let cancelled = false;
+    let closeEvents: (() => void) | null = null;
+    const start = async () => {
+      const info = await probeLiveServer();
+      if (cancelled) return;
+      if (!info) {
+        setLiveMode('poll');
+        setLiveServer(null);
+        return;
+      }
+      setLiveServer(info);
+      setLiveMode('sse');
+      if (info.catalog?.etag) catalogEtagRef.current = info.catalog.etag;
+      const current = catalogRef.current;
+      const remoteUpdatedAt = info.catalog?.updatedAt ?? null;
+      const remoteVersion = info.catalog?.liveVersion ?? null;
+      const localUpdatedAt = current?.meta.updatedAt ?? null;
+      const localVersion = current?.meta.liveVersion ?? null;
+      if (
+        remoteUpdatedAt &&
+        (remoteUpdatedAt !== localUpdatedAt || (remoteVersion != null && remoteVersion !== localVersion))
+      ) {
+        void syncLiveCatalog('probe');
+      }
+      closeEvents = connectLiveEvents({
+        onOpen: () => {
+          if (cancelled) return;
+          setLiveMode('sse');
+          setLiveSyncError(null);
+        },
+        onHello: (payload) => {
+          if (cancelled) return;
+          const refresh = payload.refresh;
+          setLiveServer((prev) =>
+            prev
+              ? {
+                  ...prev,
+                  autoRefresh: refresh?.autoRefresh ?? prev.autoRefresh,
+                  intervalMinutes: refresh?.intervalMinutes ?? prev.intervalMinutes,
+                  lastRefreshAt: refresh?.lastRefreshAt ?? prev.lastRefreshAt,
+                }
+              : prev,
+          );
+          setLiveMode('sse');
+        },
+        onCatalogUpdated: (payload) => {
+          if (cancelled) return;
+          const current = catalogRef.current;
+          const eventEtag = payload.catalog?.etag ?? null;
+          const currentEtag = catalogEtagRef.current;
+          const sameEtag = Boolean(eventEtag && currentEtag && eventEtag === currentEtag);
+          const eventUpdatedAt = payload.catalog?.updatedAt ?? null;
+          const eventVersion = payload.catalog?.liveVersion ?? null;
+          const sameRevision =
+            eventUpdatedAt != null &&
+            eventUpdatedAt === (current?.meta.updatedAt ?? null) &&
+            (eventVersion == null || eventVersion === (current?.meta.liveVersion ?? null));
+          if (sameEtag || sameRevision) {
+            setLastLiveSyncAt(nowISO());
+            setLiveMode('sse');
+            setLiveSyncError(null);
+            return;
+          }
+          void syncLiveCatalog('sse');
+        },
+        onRefreshFailed: () => {
+          if (!cancelled) setLiveMode('sse');
+        },
+        onShutdown: () => {
+          if (!cancelled) setLiveMode('poll');
+        },
+        onError: () => {
+          // EventSource 会自行重连；期间退回轮询，恢复后 onOpen 再切回 sse
+          if (!cancelled) setLiveMode('poll');
+        },
+      });
+    };
+    void start();
+    return () => {
+      cancelled = true;
+      if (closeEvents) closeEvents();
+    };
+  }, [syncLiveCatalog, online]);
+
+  // 轮询 ./data/catalog.json：默认 90 秒（60–120 秒区间）；页面不可见时跳过
+  useEffect(() => {
+    const timer = window.setInterval(() => {
+      if (document.visibilityState !== 'visible') return;
+      if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
+      void syncLiveCatalog('poll');
+    }, getLivePollIntervalMs());
+    return () => window.clearInterval(timer);
+  }, [syncLiveCatalog]);
+
+  // 验收/调试用：把实时模式写到 <html data-live-*>（不改页面组件与样式）
+  useEffect(() => {
+    try {
+      document.documentElement.dataset.liveMode = liveMode;
+      if (lastLiveSyncAt) document.documentElement.dataset.liveSyncAt = lastLiveSyncAt;
+      if (liveServer?.intervalMinutes != null) {
+        document.documentElement.dataset.liveInterval = String(liveServer.intervalMinutes);
+      }
+    } catch {
+      // ignore
+    }
+  }, [liveMode, lastLiveSyncAt, liveServer]);
+
   useEffect(() => {
     const onVisibility = () => {
       if (document.visibilityState !== 'visible') return;
+      if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
+      // 回到前台：优先走实时同步（节流 10 秒）；长期未同步时仍走完整刷新兜底
+      if (Date.now() - lastLiveAttemptRef.current > 10_000) {
+        void syncLiveCatalog('visible');
+        return;
+      }
       const last = lastFetchRef.current;
       if (!last || Date.now() - new Date(last).getTime() > 15 * 60 * 1000) {
         void refreshCatalog({ silent: true });
@@ -258,7 +474,7 @@ export function AppStoreProvider({ children }: { children: ReactNode }) {
     };
     document.addEventListener('visibilitychange', onVisibility);
     return () => document.removeEventListener('visibilitychange', onVisibility);
-  }, [refreshCatalog]);
+  }, [refreshCatalog, syncLiveCatalog]);
 
   useEffect(() => {
     const onOnline = () => {
@@ -406,6 +622,10 @@ export function AppStoreProvider({ children }: { children: ReactNode }) {
       refreshing,
       isOffline: isOffline || !online,
       lastFetchedAt,
+      lastLiveSyncAt,
+      liveMode,
+      liveServer,
+      liveSyncError,
       refreshCatalog,
       watchlist,
       isWatched: (serviceId: string) => watchlist.some((entry) => entry.serviceId === serviceId),
@@ -429,6 +649,10 @@ export function AppStoreProvider({ children }: { children: ReactNode }) {
       isOffline,
       online,
       lastFetchedAt,
+      lastLiveSyncAt,
+      liveMode,
+      liveServer,
+      liveSyncError,
       refreshCatalog,
       watchlist,
       followPlan,

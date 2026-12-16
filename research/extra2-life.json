@@ -1,0 +1,2011 @@
+{
+  "meta": {
+    "researchedAt": "2026-12-16",
+    "categories": ["life"],
+    "notes": "生活/电商/出行扩充组：覆盖 11 个应用（山姆会员商店、苏宁易购、肯德基、麦当劳、瑞幸咖啡、滴滴出行、高德地图、哈啰、网易严选、朴朴超市、小象超市），共 40 个方案；得物因无稳定公开会员价（App 内“随心省”按账号/券包浮动、App Store 内购仅得币）在 notes 说明并跳过。价格优先取官方使用页/官方权益页/官方 App Store 内购（高德数字资产连续包月 9.9 元/月为唯一订阅型内购），其余为 2026 年 5-12 月官方活动海报、用户 App 页面截图与权威媒体报道。所有价格以 2026-12-16 可核验为限；限时活动/渠道价均在 note 标注，最终以下单结算页为准。详见 extra2-life-notes.md。"
+  },
+  "services": [
+    {
+      "id": "sam",
+      "name": "山姆会员商店",
+      "englishName": "Sam's Club",
+      "developer": "沃尔玛(中国)投资有限公司",
+      "category": "life",
+      "subcategory": "会员制商超",
+      "tagline": "会员制仓储超市",
+      "description": "山姆会员商店是沃尔玛旗下仓储式会员制商超，仅对会员开放；个人会员分普通会员（260 元/年）与卓越会员（680 元/年）两档，均含主卡与一张免费亲友卡。",
+      "officialUrl": "https://www.samsclub.cn/",
+      "officialPriceUrl": "https://www.samsclub.cn/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id818237113",
+      "tags": ["会员制商超", "卓越会员", "亲友卡"],
+      "highlights": [
+        "仅对会员开放，普通会员年费 260 元",
+        "卓越会员年费 680 元，含 2% 购物返现（每月上限 500 元）",
+        "两档会员均附赠一张免费亲友卡"
+      ],
+      "isFree": false,
+      "freeNote": "会员制商超，须持有效会员卡方可购物；无免费会员档。",
+      "priceNote": "两档均为年费制，未发现月卡/季卡/连续包月。2026-12 官方口径为普通会员 260 元/年、卓越会员 680 元/年；第三方平台 150 元等低价代开不受官方保障（2026-12-11 山姆回应“进不去不负责”）。2025-08 起已全面下线体验卡活动。",
+      "plans": [
+        {
+          "id": "sam-membership-year",
+          "name": "普通会员年卡",
+          "tier": "普通会员",
+          "cycle": "year",
+          "price": 260,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "山姆 App / 官网 / 门店",
+          "kind": "family",
+          "audience": "个人/家庭（主卡 + 1 张亲友卡）",
+          "requires": null,
+          "familyMembers": 2,
+          "note": "年费 260 元，含 1 张主卡 + 1 张免费亲友卡；主卡仅限本人使用，姓名、身份证、头像不可变更，仅手机号可改；官方建议通过山姆 App 或门店办理。",
+          "badge": "年费制",
+          "recommended": true,
+          "sourceUrl": "https://www.163.com/dy/article/LDV11BA00514R9KQ.html",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-01-21",
+              "price": 260,
+              "note": "齐鲁晚报报道普通会员 260 元/年",
+              "sourceUrl": "https://www.sohu.com/a/978413732_121218495"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 260,
+              "note": "当前年费（2026-12-12 报道复核）",
+              "sourceUrl": "https://www.163.com/dy/article/LDV11BA00514R9KQ.html"
+            }
+          ]
+        },
+        {
+          "id": "sam-plus-year",
+          "name": "卓越会员年卡",
+          "tier": "卓越会员",
+          "cycle": "year",
+          "price": 680,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "山姆 App / 官网 / 门店",
+          "kind": "family",
+          "audience": "个人/家庭（主卡 + 1 张亲友卡）",
+          "requires": null,
+          "familyMembers": 2,
+          "note": "年费 680 元，含主卡 + 亲友卡；在普通会员权益外增加 2% 购物返现（每月返现上限 500 元）、每月 4 张 15 元运费券等；2026 年取消洗车与齿科服务，首次升级另赠 50 元全球购券（2026-12 报道）。",
+          "badge": "2%返现",
+          "recommended": false,
+          "sourceUrl": "https://www.my399.com/ywtsx/2026/12-11/o1XZjyKD.html",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-01-21",
+              "price": 680,
+              "note": "齐鲁晚报报道卓越会员 680 元/年",
+              "sourceUrl": "https://www.sohu.com/a/978413732_121218495"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 680,
+              "note": "当前年费（2026-12-11 报道复核）",
+              "sourceUrl": "https://www.my399.com/ywtsx/2026/12-11/o1XZjyKD.html"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.163.com/dy/article/LDV11BA00514R9KQ.html",
+          "title": "北青网：山姆正规个人会员两档 260/680 元，均附赠一张免费亲友卡（2026-12-12）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.my399.com/ywtsx/2026/12-11/o1XZjyKD.html",
+          "title": "哈尔滨新闻网：“闲鱼150元开山姆会员”上热搜，山姆回应（2026-12-11）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.sohu.com/a/978413732_121218495",
+          "title": "齐鲁晚报：济南山姆店开业在即，普通会员 260 元/年、卓越会员 680 元/年（2026-01-21）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://post.smzdm.com/p/amo5805v/",
+          "title": "什么值得买：2026 山姆会员权益调整，普通 vs 卓越（卓越 2% 返现、每月 4 张 15 元运费券）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id818237113",
+          "title": "App Store 中国区：山姆会员商店（内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "suning",
+      "name": "苏宁易购",
+      "englishName": "Suning",
+      "developer": "苏宁易购集团股份有限公司（App Store 显示 Suning Commerce Group Co.,Ltd.）",
+      "category": "life",
+      "subcategory": "综合电商",
+      "tagline": "综合电商与 Super 会员",
+      "description": "苏宁易购 Super 会员是面向购物用户的付费会员，提供每月 100 元会员礼包、自营小件无限免邮、10 倍返云钻、会员价商品等权益；Super 尊享卡另含免费家电清洗、空调移机、只换不修等家电服务。",
+      "officialUrl": "https://www.suning.com/",
+      "officialPriceUrl": "https://www.suning.com/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id424598114",
+      "tags": ["Super会员", "每月礼包", "家电清洗"],
+      "highlights": [
+        "每月 100 元 Super 会员礼包",
+        "自营小件无限免邮、购物 10 倍返云钻",
+        "Super 尊享卡含免费家电清洗/空调移机、365 天只换不修"
+      ],
+      "isFree": false,
+      "freeNote": "注册购物免费；Super 会员为付费会员，另有免费/低门槛的 Friend 会员体系（部分权益需加价升级 Super）。",
+      "priceNote": "2026 年公开渠道：Super 年卡常规价约 149 元，Super 尊享年卡 198 元/年，Super 尊享卡×途虎联合会员 198 元/年（页面标注易购价 397 元）。2023 年曾推出 Super 月卡版，但 2026 年未查到月卡/连续包月公开报价；季卡常见限时活动（2024-05 19.9 元/季、2026-07 68.8 元/季送空调清洗），因属限时活动且 2026-12 是否在售未核实，未单列。2026-11 有“Friend 会员加价 99 元升级 Super 会员”活动，属定向升级、非独立 SKU，未单列。",
+      "plans": [
+        {
+          "id": "suning-super-year",
+          "name": "Super会员年卡",
+          "tier": "Super会员",
+          "cycle": "year",
+          "price": 149,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "苏宁易购 App / 网页 / 小程序",
+          "kind": "personal",
+          "audience": "个人（常购用户）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "年卡常规价 149 元左右；含每月 100 元会员礼包、自营小件无限免邮、10 倍返云钻、会员价商品、生日礼等；历史活动/粉丝价可低至 99 元（以 App 为准）。",
+          "badge": "年卡",
+          "recommended": true,
+          "sourceUrl": "https://post.smzdm.com/p/avdex6d7/",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-09-20",
+              "price": 149,
+              "note": "什么值得买：年卡常规价 149 元左右",
+              "sourceUrl": "https://post.smzdm.com/p/avdex6d7/"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 149,
+              "note": "当前常规价（以 App 结算页为准）",
+              "sourceUrl": "https://post.smzdm.com/p/avdex6d7/"
+            }
+          ]
+        },
+        {
+          "id": "suning-super-premium-year",
+          "name": "Super尊享年卡",
+          "tier": "Super尊享卡",
+          "cycle": "year",
+          "price": 198,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "苏宁易购 App / 网页 / 小程序",
+          "kind": "personal",
+          "audience": "个人（有家电清洗/换新需求用户）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "198 元/年；在 Super 会员权益外增加免费家电清洗（空调挂机/洗衣机/热水器任选 1 件）、免费空调移机、365 天只换不修、5 折洗车（途虎）等；部分为开卡福利，以活动页为准。",
+          "badge": "含家电服务",
+          "recommended": false,
+          "sourceUrl": "https://post.smzdm.com/p/aqrmqk5k/",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-09-21",
+              "price": 198,
+              "note": "什么值得买：Super 尊享卡本身 198 元/年",
+              "sourceUrl": "https://post.smzdm.com/p/aqrmqk5k/"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 198,
+              "note": "当前年费（以 App 为准）",
+              "sourceUrl": "https://post.smzdm.com/p/aqrmqk5k/"
+            }
+          ]
+        },
+        {
+          "id": "suning-super-tuhu-bundle",
+          "name": "Super尊享卡×途虎养车联合会员",
+          "tier": "Super尊享卡",
+          "cycle": "year",
+          "price": 198,
+          "listPrice": 397,
+          "autoRenew": false,
+          "devices": "苏宁易购 App / 小程序",
+          "kind": "bundle",
+          "audience": "有车且常在苏宁下单的用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "198 元/年 = Super 尊享卡（198 元/年）+ 途虎超级会员（199 元/年，限时赠送）；页面标注易购价 397 元；2026-09-21 活动，开卡后需到权益领取入口领券，部分券有时效，以活动页为准。",
+          "badge": "联合会员",
+          "recommended": false,
+          "sourceUrl": "https://post.smzdm.com/p/aqrmqk5k/",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-09-21",
+              "price": 198,
+              "note": "联合会员活动价 198 元（易购价 397 元）",
+              "sourceUrl": "https://post.smzdm.com/p/aqrmqk5k/"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 198,
+              "note": "当前活动价（以活动页为准）",
+              "sourceUrl": "https://post.smzdm.com/p/aqrmqk5k/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://post.smzdm.com/p/avdex6d7/",
+          "title": "什么值得买：苏宁 Super 会员权益全解析（2026-09-20，年卡常规价 149 元左右）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://post.smzdm.com/p/aqrmqk5k/",
+          "title": "什么值得买：苏宁 Super 尊享卡×途虎联合会员 198 元（2026-09-21）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://post.smzdm.com/p/aqrq8opv/",
+          "title": "什么值得买：Super 会员 100 元月度礼包（2026-10-03）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://hot.dzwww.com/w_15yF8?ipage=2",
+          "title": "海报新闻：苏宁 Friend 会员可加价 99 元升级 Super 会员（2026-11-25）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id424598114",
+          "title": "App Store 中国区：苏宁易购（内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "kfc",
+      "name": "肯德基",
+      "englishName": "KFC",
+      "developer": "肯鼎行信息科技(上海)有限公司",
+      "category": "life",
+      "subcategory": "快餐",
+      "tagline": "大神卡与 KCOFFEE 咖啡卡",
+      "description": "肯德基 WOW 会员可付费开通大神卡（月/季/年）与 KCOFFEE 咖啡卡，享早餐 6 折起、正餐三件套 5 折起、满额免外送费、咖啡会员价等权益；2026 年另有校园版及城市限定版票档。",
+      "officialUrl": "https://www.kfc.com.cn/",
+      "officialPriceUrl": "https://www.kfc.com.cn/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id587238847",
+      "tags": ["大神卡", "早餐6折", "咖啡卡"],
+      "highlights": [
+        "大神卡：早餐 6 折起、正餐三件套 5 折起、满额免外送费",
+        "咖啡卡 9.9 元/30 天，每日到店享 6.9 元起咖啡",
+        "大神卡 2026 版另有 30 天/90 天/365 天及校园版票档"
+      ],
+      "isFree": false,
+      "freeNote": "WOW 会员免费注册；大神卡、咖啡卡、校园版等为付费会员/权益卡。",
+      "priceNote": "2026 年：大神卡月卡 19 元、季卡 38 元/90 天、年卡 108 元（3 月用户实充）；15 天体验卡 9.9 元（未单列，因非月/季/年周期）；KCOFFEE 咖啡卡 9.9 元/30 天。2026 校园版：120 天档 19.9 元为 2025 年参考价（2026 年 9 月窗口已收官），现行 30 天校园版发售至 2026-12-31 但价格未公开，故均未列入 plans。2026 北京限定联名大神卡同为 38 元/90 天。特殊门店（交通枢纽、景区等）可能不参与权益，以下单页为准。",
+      "plans": [
+        {
+          "id": "kfc-dashen-month",
+          "name": "大神卡月卡（30天）",
+          "tier": "大神卡",
+          "cycle": "month",
+          "price": 19,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "肯德基 App / 肯德基+ 小程序",
+          "kind": "personal",
+          "audience": "个人（早餐/咖啡高频用户）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "19 元开月卡（2026-05 用户晒单）；权益含早餐 6 折起、正餐三件套 5 折起、满额免外送费、咖啡会员价等。9.9 元 15 天体验卡为短期体验 SKU，未单列。",
+          "badge": "入门",
+          "recommended": false,
+          "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69fe84e1000000021f008f32",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-05-06",
+              "price": 19,
+              "note": "用户晒单：19 元开大神卡月卡",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69fe84e1000000021f008f32"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 19,
+              "note": "当前月卡参考价（以购买页为准）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69fe84e1000000021f008f32"
+            }
+          ]
+        },
+        {
+          "id": "kfc-dashen-quarter",
+          "name": "大神卡季卡（90天）",
+          "tier": "大神卡",
+          "cycle": "quarter",
+          "price": 38,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "肯德基 App / 肯德基+ 小程序",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "38 元/90 天；2026-10 报道引知乎“38 元大神卡”季度卡口径，2026-04 北京限定联名大神卡同为 38 元/90 天；具体票档以购买页为准。",
+          "badge": "90天季卡",
+          "recommended": false,
+          "sourceUrl": "https://post.smzdm.com/p/a03xrdw8/",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-10-04",
+              "price": 38,
+              "note": "什么值得买：季度卡口径 38 元",
+              "sourceUrl": "https://post.smzdm.com/p/a03xrdw8/"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 38,
+              "note": "当前季卡参考价（以购买页为准）",
+              "sourceUrl": "https://post.smzdm.com/p/a03xrdw8/"
+            }
+          ]
+        },
+        {
+          "id": "kfc-dashen-year",
+          "name": "大神卡年卡（365天）",
+          "tier": "大神卡",
+          "cycle": "year",
+          "price": 108,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "肯德基 App / 肯德基+ 小程序",
+          "kind": "personal",
+          "audience": "个人（长期高频用户）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "2026 年 3 月用户实充 108 元/年；2026-05 另有“充值 108 元大神卡送礼品”活动；官方 2026 版 365 天票档发售至 2026-12-31（部分为城市限定），年卡权益与赠品以购买页为准。",
+          "badge": "年卡最省",
+          "recommended": true,
+          "sourceUrl": "https://post.smzdm.com/p/a03xrdw8/",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-03-15",
+              "price": 108,
+              "note": "用户实充 108 元购买大神卡年卡",
+              "sourceUrl": "https://post.smzdm.com/p/a03xrdw8/"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 108,
+              "note": "当前年卡参考价（以购买页为准）",
+              "sourceUrl": "https://post.smzdm.com/p/a03xrdw8/"
+            }
+          ]
+        },
+        {
+          "id": "kfc-coffee-card",
+          "name": "KCOFFEE 咖啡卡（30天）",
+          "tier": "咖啡卡",
+          "cycle": "month",
+          "price": 9.9,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "肯德基 App / 肯德基+ 小程序（到店）",
+          "kind": "personal",
+          "audience": "咖啡高频用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "9.9 元/30 天，每日 1-2 次到店享 6.9 元起咖啡（2026-03 官方海报）；仅限咖啡卡指定饮品与门店，以购买页为准。",
+          "badge": "咖啡月卡",
+          "recommended": false,
+          "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69c1d280000000001a02c6d4",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-03-18",
+              "price": 9.9,
+              "note": "官方海报：KCOFFEE 咖啡卡 9.9 元/30 天",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69c1d280000000001a02c6d4"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 9.9,
+              "note": "当前参考价（以购买页为准）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69c1d280000000001a02c6d4"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://post.smzdm.com/p/a03xrdw8/",
+          "title": "什么值得买：大神卡价签梳理（2026-10-04，15天体验 9.9 元、季卡 38 元、年卡实充 108 元）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/69fe84e1000000021f008f32",
+          "title": "小红书：19 元开大神卡月卡、充值 108 元大神卡送礼品（2026-05）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/69c1d280000000001a02c6d4",
+          "title": "小红书：KCOFFEE 咖啡卡 9.9 元 30 天官方海报（2026-03）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/69b95372000000001a024837",
+          "title": "小红书：肯德基大神卡 2026 新启航（校园版 19.9 一学期，2026-03 官方活动）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://campus.zhaolu.vip/guides/kfc/",
+          "title": "校园惠：肯德基大神卡校园版攻略（2026-12-06 复核官方购买须知：30 天校园版发售至 12-31，价格未公开）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id587238847",
+          "title": "App Store 中国区：肯德基KFC（官方版）（内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "mcd",
+      "name": "麦当劳",
+      "englishName": "McDonald's",
+      "developer": "McDonald's (China) Co., Ltd.",
+      "category": "life",
+      "subcategory": "快餐",
+      "tagline": "麦金卡与早餐卡",
+      "description": "麦当劳中国付费权益卡以麦金卡为主，分 30 天/90 天/365 天三档，提供超值四件套、三件任选 6 折券、早餐 6 折、满额免外送费、9.9 元麦咖啡等；另有早餐卡与校园麦金学生卡。",
+      "officialUrl": "https://www.mcdonalds.com.cn/",
+      "officialPriceUrl": "https://www.mcdonalds.com.cn/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1054598922",
+      "tags": ["麦金卡", "早餐6折", "学生卡"],
+      "highlights": [
+        "麦金卡 19 元/30 天、39 元/90 天、118 元/365 天",
+        "超值四件套、三件任选 6 折券（每天至多 2 张）、早餐 6 折、满额免外送费",
+        "早餐卡 11.9 元/30 天；校园麦金学生卡 49 元/150 天"
+      ],
+      "isFree": false,
+      "freeNote": "麦当劳会员（积分/优惠券）免费注册；麦金卡、早餐卡、校园麦金学生卡为付费权益卡。",
+      "priceNote": "2026 年 App/门店口径：麦金卡 30 天 19 元、90 天 39 元、365 天 118 元（App 页面同时展示三档）；学生认证 16 元/月；校园麦金学生卡 49 元/150 天；早餐卡 11.9 元/30 天、19.8 元/60 天。60 天档与 150 天学期卡因周期非标准月/季/年，仅在 note 说明，未单列；价格可能随城市与活动变化，以 App 为准。",
+      "plans": [
+        {
+          "id": "mcd-gold-month",
+          "name": "麦金卡月卡（30天）",
+          "tier": "麦金卡",
+          "cycle": "month",
+          "price": 19,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "麦当劳 App / 小程序",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "19 元/30 天（折合 0.64 元/天）；含超值四件套（到店+外送）、三件任选 6 折券（每天至多 2 张）、早餐 6 折、满额免外送费、5 元福利金、9.9 元麦咖啡等；以购买页为准。",
+          "badge": "入门",
+          "recommended": false,
+          "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69bbfdfb000000002003be13",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-04-18",
+              "price": 19,
+              "note": "App 页面：麦金卡 30 天 19 元",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69bbfdfb000000002003be13"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 19,
+              "note": "当前月卡参考价（以 App 为准）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69bbfdfb000000002003be13"
+            }
+          ]
+        },
+        {
+          "id": "mcd-gold-quarter",
+          "name": "麦金卡季卡（90天）",
+          "tier": "麦金卡",
+          "cycle": "quarter",
+          "price": 39,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "麦当劳 App / 小程序",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "39 元/90 天（折合 0.44 元/天）；2026-07 门店海报“麦金季卡 39 元 90 天”，与 App 三档价格一致；开卡赠品以活动为准。",
+          "badge": "90天季卡",
+          "recommended": false,
+          "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6a6acbdb000000001302550a",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-07-30",
+              "price": 39,
+              "note": "门店海报：麦金季卡 39 元/90 天",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6a6acbdb000000001302550a"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 39,
+              "note": "当前季卡参考价（以 App 为准）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6a6acbdb000000001302550a"
+            }
+          ]
+        },
+        {
+          "id": "mcd-gold-year",
+          "name": "麦金卡年卡（365天）",
+          "tier": "麦金卡",
+          "cycle": "year",
+          "price": 118,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "麦当劳 App / 小程序",
+          "kind": "personal",
+          "audience": "个人（长期高频用户）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "118 元/365 天（折合 0.33 元/天）；2026 年多张门店海报与用户订单实付 118 元，开年卡送限定周边/好礼（以活动为准）。",
+          "badge": "年卡最省",
+          "recommended": true,
+          "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6a621117000000001102de13",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-04-18",
+              "price": 118,
+              "note": "App 页面：麦金卡 365 天 118 元",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69bbfdfb000000002003be13"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 118,
+              "note": "当前年卡参考价（以 App 为准）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6a621117000000001102de13"
+            }
+          ]
+        },
+        {
+          "id": "mcd-breakfast-month",
+          "name": "早餐卡月卡（30天）",
+          "tier": "早餐卡",
+          "cycle": "month",
+          "price": 11.9,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "麦当劳 App / 小程序",
+          "kind": "personal",
+          "audience": "早餐刚需用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "11.9 元/30 天，覆盖麦满分、炒蛋堡、粥王、早安卷四大系列；另有 60 天 19.8 元档（非标准月/季/年周期，未单列）；与麦金卡早餐 6 折（限 5 种麦满分三件套）分工不同。",
+          "badge": "早餐专属",
+          "recommended": false,
+          "sourceUrl": "https://www.toutiao.com/article/7702073162359489075/",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-10-04",
+              "price": 11.9,
+              "note": "今日头条：早餐卡 11.9 元/30 天、19.8 元/60 天",
+              "sourceUrl": "https://www.toutiao.com/article/7702073162359489075/"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 11.9,
+              "note": "当前月卡参考价（以 App 为准）",
+              "sourceUrl": "https://www.toutiao.com/article/7702073162359489075/"
+            }
+          ]
+        },
+        {
+          "id": "mcd-student-month",
+          "name": "麦金学生卡月卡（30天）",
+          "tier": "麦金卡",
+          "cycle": "month",
+          "price": 16,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "麦当劳 App / 小程序",
+          "kind": "student",
+          "audience": "学生（需认证）",
+          "requires": "学生认证",
+          "familyMembers": null,
+          "note": "学生认证 16 元/月（常规 19 元/月）；另有校园麦金学生卡学期卡 49 元/150 天（约 0.33 元/天，需学生认证，非标准周期未单列）；以购买页与认证结果为准。",
+          "badge": "学生专享",
+          "recommended": false,
+          "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6a6ab6b4000000000402adcb",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-08-15",
+              "price": 16,
+              "note": "用户口径：M 卡 19 元/月，学生认证 16 元/月",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6a6ab6b4000000000402adcb"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 16,
+              "note": "当前学生月卡参考价（以 App 为准）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6a6ab6b4000000000402adcb"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/69bbfdfb000000002003be13",
+          "title": "小红书：App 页面麦金卡 30 天 19 元 / 90 天 39 元 / 365 天 118 元（2026-04）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/6a6acbdb000000001302550a",
+          "title": "小红书：麦当劳门店海报 麦金季卡 39 元 90 天（2026-07-30）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/6a621117000000001102de13",
+          "title": "小红书：麦当劳门店海报 麦金年卡 118 元 365 天（2026）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/6a6ab6b4000000000402adcb",
+          "title": "小红书：麦金卡 19 元/月、学生认证 16 元/月、早餐卡 11.9 元/月（2026-08）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.toutiao.com/article/7702073162359489075/",
+          "title": "今日头条：这张 19 元的卡，麦当劳到底在赌什么（2026，早餐卡 11.9/30 天、19.8/60 天）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/69ee2a140000000038023bff",
+          "title": "小红书：麦当劳校园麦金学生卡 学期卡 49 元 / 150 天（2026-04）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id1054598922",
+          "title": "App Store 中国区：麦当劳McDonald's（内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "luckin",
+      "name": "瑞幸咖啡",
+      "englishName": "Luckin Coffee",
+      "developer": "Beijing Luckin Coffee Co., Ltd",
+      "category": "life",
+      "subcategory": "咖啡茶饮",
+      "tagline": "自由卡月卡/连续包月",
+      "description": "瑞幸咖啡付费会员为“自由卡”，提供每期 8 杯特价、封顶可省 160 元等权益；当前公开在售为连续包月（9.9 元/月）与单次月卡（15.9 元/30 天）两种形态。",
+      "officialUrl": "https://www.luckincoffee.com/",
+      "officialPriceUrl": "https://www.luckincoffee.com/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1296749505",
+      "tags": ["自由卡", "咖啡月卡", "连续包月"],
+      "highlights": [
+        "自由卡每期 8 杯特价，封顶可省 160 元",
+        "连续包月 9.9 元/月（原价 19.9 元）",
+        "单次月卡 15.9 元/30 天；首次开通首杯 10.9 元"
+      ],
+      "isFree": false,
+      "freeNote": "瑞幸会员（积分/优惠券）免费注册；自由卡为付费会员。",
+      "priceNote": "自由卡只查到月卡/连续包月两档：连续包月 9.9 元/月（划线 19.9 元，自动续费）、单次月卡 15.9 元/30 天（划线 19.9 元）；未查到季卡/年卡公开价。新客首杯 9.9/10.9 元、券包等非周期性会员，未列入 plans。",
+      "plans": [
+        {
+          "id": "luckin-freecard-auto-month",
+          "name": "自由卡 连续包月",
+          "tier": "自由卡",
+          "cycle": "month",
+          "price": 9.9,
+          "listPrice": 19.9,
+          "autoRenew": true,
+          "devices": "瑞幸咖啡 App / 小程序",
+          "kind": "personal",
+          "audience": "个人（咖啡高频用户）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "连续包月 9.9 元/月（划线/原价 19.9 元），到期按 9.9 元自动续费，可随时取消；2026-10 有用户投诉自 2024-04 起每月自动扣款 9.9 元，开通后建议留意续费管理。首次开通首杯 10.9 元以页面为准。",
+          "badge": "最常买",
+          "recommended": true,
+          "sourceUrl": "https://tousu.sina.com.cn/complaint/view/17402086575",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-07-15",
+              "price": 9.9,
+              "note": "官方海报：连续包月 9.9 元（原价 19.9 元）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/685e38c7000000000d024612"
+            },
+            {
+              "date": "2026-10-07",
+              "price": 9.9,
+              "note": "黑猫投诉：自由卡自 2024-04 起每月自动扣款 9.9 元",
+              "sourceUrl": "https://tousu.sina.com.cn/complaint/view/17402086575"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 9.9,
+              "note": "当前连续包月价（以 App 为准）",
+              "sourceUrl": "https://tousu.sina.com.cn/complaint/view/17402086575"
+            }
+          ]
+        },
+        {
+          "id": "luckin-freecard-month",
+          "name": "自由卡 月卡（30天）",
+          "tier": "自由卡",
+          "cycle": "month",
+          "price": 15.9,
+          "listPrice": 19.9,
+          "autoRenew": false,
+          "devices": "瑞幸咖啡 App / 小程序",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "单次月卡 15.9 元（划线/原价 19.9 元），开通起 30 天内有效，不自动续费；首次开通首杯 10.9 元；权益需在有效期内使用。",
+          "badge": "不自动续费",
+          "recommended": false,
+          "sourceUrl": "https://www.xiaohongshu.com/discovery/item/685e38c7000000000d024612",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-07-15",
+              "price": 15.9,
+              "note": "官方海报：月卡 15.9 元（原价 19.9 元）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/685e38c7000000000d024612"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 15.9,
+              "note": "当前单次月卡价（以 App 为准）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/685e38c7000000000d024612"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/685e38c7000000000d024612",
+          "title": "小红书：瑞幸自由卡权益与价格（9.9 连续包月 / 15.9 月卡，首杯 10.9 元）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://tousu.sina.com.cn/complaint/view/17402086575",
+          "title": "黑猫投诉：瑞幸自由卡长期自动续费，每月扣款 9.9 元（2026-10-07）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id1296749505",
+          "title": "App Store 中国区：瑞幸咖啡（官方描述：自由卡每期 8 杯特价，封顶可省 160 元；内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "didi",
+      "name": "滴滴出行",
+      "englishName": "DiDi",
+      "developer": "滴滴出行(北京)网络平台技术有限公司",
+      "category": "life",
+      "subcategory": "出行打车",
+      "tagline": "出行卡、专车PLUS与青桔骑行卡",
+      "description": "滴滴会员为免费成长体系；付费产品包括面向公交地铁通勤的“出行卡”、专车PLUS会员月卡，以及青桔单车的骑行卡（连续包月/月卡/季卡）。",
+      "officialUrl": "https://www.didiglobal.com/",
+      "officialPriceUrl": "https://www.didiglobal.com/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id554499054",
+      "tags": ["出行卡", "专车PLUS", "青桔骑行"],
+      "highlights": [
+        "滴滴出行卡·月卡：20 元档限时 13.99 元，含 50 张 0.4 元公交地铁立减券",
+        "专车PLUS会员 16.8 元/月，含 5 张 8 元专车券、免溢价、极速应答",
+        "青桔单车 30 天连续包月畅骑卡 18.61 元（2026-05 报道，原价 35 元）"
+      ],
+      "isFree": false,
+      "freeNote": "滴滴会员为免费成长体系（成长值升级，不售卖会员费）；付费产品为出行卡、专车PLUS会员、青桔骑行卡等。",
+      "priceNote": "出行卡另有 4 元周卡（3.59 元）、8 元双周卡（5.99 元），因周期非月/季/年未单列。专车PLUS会员 16.8 元/月为 2025-12/2026-01 用户页面口径，城市与权益不同。青桔：2026-05-12 报道 30 天连续包月 18.61 元、月卡原价 35 元；2026-10 另有 30 天单次月卡原价 25 元、券后 11.34 元；青桔旗舰店 90 天季卡 75 元。价格随城市/活动浮动，以 App 为准。",
+      "plans": [
+        {
+          "id": "didi-transit-month",
+          "name": "滴滴出行卡·月卡（20元档）",
+          "tier": "出行卡",
+          "cycle": "month",
+          "price": 13.99,
+          "listPrice": 20,
+          "autoRenew": false,
+          "devices": "滴滴出行 App / 微信小程序",
+          "kind": "other",
+          "audience": "公交地铁通勤用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "20 元月卡限时 13.99 元，含 0.4 元×50 张公交地铁立减券，每日最多用 2 张，购买后 30 天有效，仅限本人；套餐限量 1 万份，深圳本地宝 2026-07-06 口径，各地区/时段以小程序“省钱套餐”为准。",
+          "badge": "通勤省钱",
+          "recommended": false,
+          "sourceUrl": "https://m.bendibao.com/show1007329.html",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-07-06",
+              "price": 13.99,
+              "note": "深圳本地宝：20 元月卡仅需 13.99 元（30 天）",
+              "sourceUrl": "https://m.bendibao.com/show1007329.html"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 13.99,
+              "note": "当前参考价（以小程序为准）",
+              "sourceUrl": "https://m.bendibao.com/show1007329.html"
+            }
+          ]
+        },
+        {
+          "id": "didi-premium-plus-month",
+          "name": "专车PLUS会员 月卡",
+          "tier": "专车PLUS",
+          "cycle": "month",
+          "price": 16.8,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "滴滴出行 App / 小程序",
+          "kind": "personal",
+          "audience": "专车用户",
+          "requires": "部分城市可用（以 App 内为准）",
+          "familyMembers": null,
+          "note": "16.8 元/月（页面标注价值最高 139 元）；含 5 张 8 元专车专属红包、免溢价、极速应答、举牌接机、专属客服等；24 小时自动充值，非自动续费；可用城市与权益以 App 为准。",
+          "badge": "专车专享",
+          "recommended": false,
+          "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69533f77000000002202f79c",
+          "lastChecked": "2026-12-16",
+          "confidence": "low",
+          "history": [
+            {
+              "date": "2026-01-02",
+              "price": 16.8,
+              "note": "用户页面：专车PLUS会员月卡 16.8 元（价值最高 139 元）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69533f77000000002202f79c"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 16.8,
+              "note": "当前参考价（2026-12 未复核，以 App 为准）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69533f77000000002202f79c"
+            }
+          ]
+        },
+        {
+          "id": "didi-qingju-auto-month",
+          "name": "青桔单车 30天连续包月畅骑卡",
+          "tier": "青桔骑行卡",
+          "cycle": "month",
+          "price": 18.61,
+          "listPrice": 35,
+          "autoRenew": true,
+          "devices": "滴滴出行 App / 青桔小程序",
+          "kind": "personal",
+          "audience": "单车骑行用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "2026-05-12 大河财立方报道：青桔单车 30 天连续包月畅骑卡 18.61 元，月卡原价 35 元；各城市/活动有差异。2026-10 另有 30 天单次月卡原价 25 元、券后约 11.34 元（券妈妈）。以 App 内实际报价为准。",
+          "badge": "通勤骑行",
+          "recommended": true,
+          "sourceUrl": "https://app.dahecube.com/nweb/wap/article.html?artid=273462",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-05-12",
+              "price": 18.61,
+              "note": "大河财立方：青桔 30 天连续包月畅骑卡 18.61 元（原价 35 元）",
+              "sourceUrl": "https://app.dahecube.com/nweb/wap/article.html?artid=273462"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 18.61,
+              "note": "当前参考价（以 App 为准）",
+              "sourceUrl": "https://app.dahecube.com/nweb/wap/article.html?artid=273462"
+            }
+          ]
+        },
+        {
+          "id": "didi-qingju-quarter",
+          "name": "青桔单车 90天季卡",
+          "tier": "青桔骑行卡",
+          "cycle": "quarter",
+          "price": 75,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "滴滴出行 App / 青桔小程序",
+          "kind": "personal",
+          "audience": "单车骑行用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "青桔旗舰店显示 90 天季卡 75 元（不限次，全国通用，烟台不可用）；2026-10 页面价，以购买页为准。",
+          "badge": "90天季卡",
+          "recommended": false,
+          "sourceUrl": "https://world.taobao.com/dianpu/459596930.htm",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-10-15",
+              "price": 75,
+              "note": "青桔旗舰店：90 天骑行卡 75 元",
+              "sourceUrl": "https://world.taobao.com/dianpu/459596930.htm"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 75,
+              "note": "当前参考价（以购买页为准）",
+              "sourceUrl": "https://world.taobao.com/dianpu/459596930.htm"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://m.bendibao.com/show1007329.html",
+          "title": "深圳本地宝：2026 深圳滴滴出行周卡+月卡购买攻略（2026-07-06）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/69533f77000000002202f79c",
+          "title": "小红书：滴滴专车PLUS会员 16.8 元/月（2026-01）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/695e0286000000002103eb90",
+          "title": "小红书：滴滴专车Plus会员权益（5 张 8 元券、免溢价、极速应答）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://app.dahecube.com/nweb/wap/article.html?artid=273462",
+          "title": "大河财立方：共享单车再度集体涨价（2026-05-12，青桔 30 天连续包月 18.61 元、原价 35 元）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "http://www.quanmama.com/mtaoquan/794.html",
+          "title": "券妈妈：滴滴青桔单车月卡原价 25 元、券后 11.34 元（2026-10-01）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://world.taobao.com/dianpu/459596930.htm",
+          "title": "淘宝：青桔旗舰店（90 天季卡 75 元）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id554499054",
+          "title": "App Store 中国区：滴滴（内购列表为空；官方描述：滴滴会员为成长体系）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "amap",
+      "name": "高德地图",
+      "englishName": "AMap",
+      "developer": "AutoNavi Information Technology Co. Ltd.",
+      "category": "life",
+      "subcategory": "地图导航",
+      "tagline": "领航会员（数字资产）",
+      "description": "高德地图基础导航免费；付费产品为“领航会员”（高德数字资产会员），可解锁 VIP 语音包、车标、主题皮肤等数字资产，提供连续包月、月卡、季卡、年卡等形态。",
+      "officialUrl": "https://www.amap.com/",
+      "officialPriceUrl": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20260228025317229/20260228025317229.html",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id461703208",
+      "tags": ["领航会员", "数字资产", "语音包"],
+      "highlights": [
+        "领航会员可解锁 VIP 语音包、车标、主题皮肤等数字资产",
+        "连续包月 9.9 元/月（App Store 内购）；年卡 99 元",
+        "协议列有月度 31 天、季度 93 天、年度 366 天、连续包月"
+      ],
+      "isFree": false,
+      "freeNote": "基础地图与导航免费（高德 2024-03 明确无导航收费计划）；付费产品为“领航会员/数字资产”增值订阅。",
+      "priceNote": "高德地图领航会员服务协议（2026-02-28）列有月度（31 天）、季度（93 天）、年度（366 天）与连续包月，但当前仅查到连续包月 9.9 元/月（App Store 内购 + 官方描述）、单次月卡 9.9 元（2026-06 联名语音包口径）、年卡 99 元；季度会员价格未公开，未收录。App Store 内购非订阅项（3/5/8.8/9.9/12.8/15 元数字资产单品）不计入。司机端免佣卡（日卡 9.9/周卡 49/月卡 199 元）非消费者会员，未收录。",
+      "plans": [
+        {
+          "id": "amap-nav-auto-month",
+          "name": "领航会员 连续包月",
+          "tier": "领航会员",
+          "cycle": "month",
+          "price": 9.9,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机端（高德地图 App）",
+          "kind": "personal",
+          "audience": "个人（地图装扮/语音包用户）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "App Store 自动订阅：高德数字资产连续包月 9.9 元/月（1 个月），到期前 24 小时内自动扣费，可随时取消；同一账号最多同时登录 3 台终端、同时 2 台使用 VIP 权益；VIP 会员仅可在手机端使用；一经开通不可退款（协议另有约定除外）。",
+          "badge": "自动续费",
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id461703208",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 9.9,
+              "note": "App Store 内购当前价：高德数字资产（P1M 订阅）¥9.90",
+              "sourceUrl": "https://apps.apple.com/cn/app/id461703208"
+            }
+          ]
+        },
+        {
+          "id": "amap-nav-month",
+          "name": "领航会员 月卡（31天）",
+          "tier": "领航会员",
+          "cycle": "month",
+          "price": 9.9,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机端（高德地图 App）",
+          "kind": "personal",
+          "audience": "个人（地图装扮/语音包用户）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "单次月度会员 31 天，9.9 元（2026-06 周同学联名语音包上线口径“月卡 9.9 元/月”）；与连续包月为不同计费方式，具体以 App 内购买页为准；包月累计满 6 个月可永久保留联名套装（活动规则）。",
+          "badge": "单次月卡",
+          "recommended": false,
+          "sourceUrl": "https://finance.sina.cn/tech/2026-06-26/detail-inietspu1927878.d.html",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-06-26",
+              "price": 9.9,
+              "note": "IT之家/新浪：语音包月卡 VIP 9.9 元/月",
+              "sourceUrl": "https://finance.sina.cn/tech/2026-06-26/detail-inietspu1927878.d.html"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 9.9,
+              "note": "当前月卡参考价（以 App 为准）",
+              "sourceUrl": "https://finance.sina.cn/tech/2026-06-26/detail-inietspu1927878.d.html"
+            }
+          ]
+        },
+        {
+          "id": "amap-nav-year",
+          "name": "领航会员 年卡（366天）",
+          "tier": "领航会员",
+          "cycle": "year",
+          "price": 99,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机端（高德地图 App）",
+          "kind": "personal",
+          "audience": "个人（长期导航装扮用户）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "年卡 99 元，可解锁全部 100+ IP 导航装扮；官方口径“年卡永久解锁全部”（含周同学联名语音、车标、皮肤与彩蛋），协议约定年度会员 366 天；是年卡/永久口径以购买页为准。",
+          "badge": "年卡最省",
+          "recommended": true,
+          "sourceUrl": "https://finance.sina.cn/tech/2026-06-26/detail-inietspu1927878.d.html",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-06-26",
+              "price": 99,
+              "note": "IT之家：年卡 VIP 99 元（永久解锁全部）",
+              "sourceUrl": "https://finance.sina.cn/tech/2026-06-26/detail-inietspu1927878.d.html"
+            },
+            {
+              "date": "2026-07-10",
+              "price": 99,
+              "note": "用户页面：9.9 月卡 / 99 年卡；连续包月 9.9 元/月",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6a5233c0000000001503d169"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 99,
+              "note": "当前年卡参考价（以 App 为准）",
+              "sourceUrl": "https://finance.sina.cn/tech/2026-06-26/detail-inietspu1927878.d.html"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id461703208",
+          "title": "App Store 中国区：高德地图（内购含“高德数字资产”连续包月 ¥9.90/月；官方自动订阅说明 9.9 元/月）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://terms.alicdn.com/legal-agreement/terms/c_end_product_protocol/20260228025317229/20260228025317229.html",
+          "title": "高德地图领航会员服务协议（2026-02-28：数字资产=语音包/车标等；月度31天/季度93天/年度366天/连续包月）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://finance.sina.cn/tech/2026-06-26/detail-inietspu1927878.d.html",
+          "title": "新浪科技/IT之家：高德推出音乐导航语音包并引入按月订阅（月卡 9.9 元/月、年卡 99 元）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://news.pconline.com.cn/2177/21777714.html",
+          "title": "PConline：高德地图联合周杰伦 IP 推出音乐导航语音包并引入按月订阅（2026-06-26）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/6a5233c0000000001503d169",
+          "title": "小红书：高德领航会员连续包月 9.9 元/月、年卡 99 元（包月满 6 个月永久留存套装）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/6a524f26000000001702bc7a",
+          "title": "小红书：高德×周同学联名 9.9 元月卡 / 99 元年卡（100+ IP 装扮）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [
+        {
+          "date": "2026-06-26",
+          "type": "new",
+          "summary": "高德地图上线“领航会员”按月订阅（周同学联名语音包），月卡 9.9 元、年卡 99 元",
+          "fromPrice": null,
+          "toPrice": 9.9,
+          "planName": "领航会员 月卡",
+          "sourceUrl": "https://finance.sina.cn/tech/2026-06-26/detail-inietspu1927878.d.html",
+          "confidence": "medium"
+        }
+      ],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "hello",
+      "name": "哈啰",
+      "englishName": "Hello",
+      "developer": "上海哈啰普惠科技有限公司",
+      "category": "life",
+      "subcategory": "共享出行",
+      "tagline": "单车/助力车骑行卡",
+      "description": "哈啰出行的付费产品为单车与助力车骑行套餐（骑行卡），提供次卡、30 天卡、连续包月、90 天/180 天/360 天不限次卡等；官方“使用哈啰”页公示各档价格。",
+      "officialUrl": "https://www.hellobike.com/",
+      "officialPriceUrl": "https://hellobike.com/use.html",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1165227346",
+      "tags": ["单车骑行卡", "助力车", "连续包月"],
+      "highlights": [
+        "单车 30 天不限次 20 元、连续包月 16.9 元、360 天 240 元",
+        "助力车 30 天卡 55.2 元（每天 2 次，前 30 分钟免费）",
+        "连续包月通过支付宝免密自动续费，可提前 24 小时关闭"
+      ],
+      "isFree": false,
+      "freeNote": "骑行按次计费，无免费会员；付费为单车/助力车骑行套餐（骑行卡）。",
+      "priceNote": "官方“使用哈啰”页（2026-12-16）显示：单车 30天10次 8元、30天16次 11.9元、30天不限次 20元、连续包月 16.9元、90天 21元、180天 120元、360天 240元；助力车 3天 9.9元、5次 7.9元、10次 15.9元、20次 29.9元、30天 55.2元、60天 105元。90天 21 元低于 30 天 20 元，疑为活动/渠道价；180天/60天/3天/次卡因周期或非周期未单列；具体资费以 App 实时显示为准。",
+      "plans": [
+        {
+          "id": "hello-bike-auto-month",
+          "name": "单车 连续包月（不限次）",
+          "tier": "单车骑行套餐",
+          "cycle": "month",
+          "price": 16.9,
+          "listPrice": 20,
+          "autoRenew": true,
+          "devices": "哈啰 App / 支付宝",
+          "kind": "personal",
+          "audience": "单车通勤用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "连续包月不限次 16.9 元/月，通过支付宝免密支付以 30 天为周期自动续费；单次骑行前 2 小时免费；仅限单车，不适用于助力车；扣款成功后不支持退款；需在下一次扣费前至少 24 小时关闭自动续费。",
+          "badge": "自动续费",
+          "recommended": true,
+          "sourceUrl": "https://hellobike.com/use.html",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 16.9,
+              "note": "官方使用哈啰页当前公示价",
+              "sourceUrl": "https://hellobike.com/use.html"
+            }
+          ]
+        },
+        {
+          "id": "hello-bike-month",
+          "name": "单车 30天不限次卡",
+          "tier": "单车骑行套餐",
+          "cycle": "month",
+          "price": 20,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "哈啰 App / 支付宝",
+          "kind": "personal",
+          "audience": "单车通勤用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "30 天不限次 20 元；单次骑行前 2 小时免费；仅限单车；购买成功后不支持退款。",
+          "badge": "30天卡",
+          "recommended": false,
+          "sourceUrl": "https://hellobike.com/use.html",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 20,
+              "note": "官方使用哈啰页当前公示价",
+              "sourceUrl": "https://hellobike.com/use.html"
+            }
+          ]
+        },
+        {
+          "id": "hello-bike-quarter",
+          "name": "单车 90天不限次卡",
+          "tier": "单车骑行套餐",
+          "cycle": "quarter",
+          "price": 21,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "哈啰 App / 支付宝",
+          "kind": "personal",
+          "audience": "单车通勤用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "90 天不限次 21 元（官方页面显示，低于 30 天卡 20 元，疑为活动/渠道价）；仅限单车；以 App 结算页为准。",
+          "badge": "90天季卡",
+          "recommended": false,
+          "sourceUrl": "https://hellobike.com/use.html",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 21,
+              "note": "官方使用哈啰页当前公示价",
+              "sourceUrl": "https://hellobike.com/use.html"
+            }
+          ]
+        },
+        {
+          "id": "hello-bike-year",
+          "name": "单车 360天不限次卡",
+          "tier": "单车骑行套餐",
+          "cycle": "year",
+          "price": 240,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "哈啰 App / 支付宝",
+          "kind": "personal",
+          "audience": "单车长期用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "360 天不限次 240 元；另有 180 天 120 元档（非标准周期未单列）；仅限单车；不退款。",
+          "badge": "年卡",
+          "recommended": false,
+          "sourceUrl": "https://hellobike.com/use.html",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 240,
+              "note": "官方使用哈啰页当前公示价",
+              "sourceUrl": "https://hellobike.com/use.html"
+            }
+          ]
+        },
+        {
+          "id": "hello-bike-10rides",
+          "name": "单车 30天10次卡",
+          "tier": "单车骑行套餐",
+          "cycle": "month",
+          "price": 8,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "哈啰 App / 支付宝",
+          "kind": "personal",
+          "audience": "低频单车用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "30 天 10 次 8 元；每次骑行消耗 1 次，单次前 1 小时免费；另有 30 天 16 次 11.9 元档（未单列）；次数用完或超期失效。",
+          "badge": "低频优选",
+          "recommended": false,
+          "sourceUrl": "https://hellobike.com/use.html",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 8,
+              "note": "官方使用哈啰页当前公示价",
+              "sourceUrl": "https://hellobike.com/use.html"
+            }
+          ]
+        },
+        {
+          "id": "hello-ebike-month",
+          "name": "助力车 30天卡（每天2次）",
+          "tier": "助力车骑行套餐",
+          "cycle": "month",
+          "price": 55.2,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "哈啰 App / 支付宝",
+          "kind": "personal",
+          "audience": "助力车通勤用户",
+          "requires": "未满 16 周岁不能购卡",
+          "familyMembers": null,
+          "note": "30 天 55.2 元（1.84 元/天）；每天最多抵扣 2 单，单次前 30 分钟免费；仅限助力车；另有 60 天 105 元、3 天 9.9 元、5 次 7.9 元、10 次 15.9 元、20 次 29.9 元等（未单列）；购买后不可退款。",
+          "badge": "助力车",
+          "recommended": false,
+          "sourceUrl": "https://hellobike.com/use.html",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 55.2,
+              "note": "官方使用哈啰页当前公示价",
+              "sourceUrl": "https://hellobike.com/use.html"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://hellobike.com/use.html",
+          "title": "哈啰官方：使用哈啰（单车/助力车骑行套餐价格表与购卡须知，2026-12-16 访问）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id1165227346",
+          "title": "App Store 中国区：哈啰-骑车顺风车打车租车（内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "yanxuan",
+      "name": "网易严选",
+      "englishName": "NetEase Yanxuan",
+      "developer": "杭州网易妙得科技有限公司（App Store 显示：网易自营电商）",
+      "category": "life",
+      "subcategory": "品质电商",
+      "tagline": "Pro 会员与 Pro 纯享会员",
+      "description": "网易严选付费会员分 Pro 会员（149 元/年，含每月 0 元领、周二 88 折、不回本退差价等 15 项权益）与 Pro 纯享会员（79 元/年，含天天免邮、折上 95 折等 6 项权益）；Pro 会员还可邀请亲友以 39 元/年开通亲友卡。",
+      "officialUrl": "https://you.163.com/",
+      "officialPriceUrl": "https://m.you.163.com/supermc/privilege",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1065178761",
+      "tags": ["Pro会员", "纯享会员", "亲友卡"],
+      "highlights": [
+        "Pro 会员 149 元/年，含每月 0 元领、周二 88 折、不回本退差价等 15 项权益",
+        "Pro 纯享会员 79 元/年，含天天免邮、折上 95 折等 6 项权益",
+        "Pro 会员可邀请亲友 39 元/年开通亲友卡"
+      ],
+      "isFree": false,
+      "freeNote": "注册会员免费；Pro 会员、Pro 纯享会员、Pro 亲友卡为付费会员。",
+      "priceNote": "Pro 会员 149 元/年、Pro 纯享会员 79 元/年（2026-07 会员案例与官方商品页）；Pro 会员可邀请亲友 39 元/年开通亲友卡。Pro 月卡/季卡存在（官方权益页适用人群含季卡；积分兑换/银行/航司等渠道常见月卡/季卡），但未查到 2026-12 官方公开售价，未单列。联合会员 129 元为 2026-07-13 活动价（日常 229 元），含 12 平台权益、部分为半年卡；以活动页为准。",
+      "plans": [
+        {
+          "id": "yanxuan-pro-year",
+          "name": "Pro会员年卡",
+          "tier": "Pro会员",
+          "cycle": "year",
+          "price": 149,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "网易严选 App / 网页 / 小程序",
+          "kind": "personal",
+          "audience": "个人（严选高频用户）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "149 元/年；含每月 0 元领、每月专享券、每日闪购、周二 88 折、双倍积分、不回本退差价等 15 项权益；官方商品页另有 Pro 会员年卡（实体卡）149 元；续费活动（50 元起补贴金/红包）以页面为准。",
+          "badge": "年卡",
+          "recommended": true,
+          "sourceUrl": "https://you.163.com/item/detail?id=3992767",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-07-13",
+              "price": 149,
+              "note": "付费会员案例：Pro 会员 149 元/年",
+              "sourceUrl": "http://mp.weixin.qq.com/s?__biz=MzkwNDI4NjQxMA==&mid=2247499795&idx=1&sn=4f7c83e8fd37504ae7140d13f280c3a4"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 149,
+              "note": "官方商品页当前价 ¥149",
+              "sourceUrl": "https://you.163.com/item/detail?id=3992767"
+            }
+          ]
+        },
+        {
+          "id": "yanxuan-pure-year",
+          "name": "Pro纯享会员年卡",
+          "tier": "Pro纯享会员",
+          "cycle": "year",
+          "price": 79,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "网易严选 App / 网页 / 小程序",
+          "kind": "personal",
+          "audience": "个人（轻度用户）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "79 元/年；含天天免邮、折上 95 折、专属客服、生活特权、退换免运费、极速售后等 6 项权益；不含 Pro 会员的每月 0 元领、周二 88 折等 9 项权益；如已是 Pro 会员，纯享会员将在 Pro 到期后生效。",
+          "badge": "轻量之选",
+          "recommended": false,
+          "sourceUrl": "http://mp.weixin.qq.com/s?__biz=MzkwNDI4NjQxMA==&mid=2247499795&idx=1&sn=4f7c83e8fd37504ae7140d13f280c3a4",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-07-13",
+              "price": 79,
+              "note": "付费会员案例：Pro 纯享会员 79 元/年",
+              "sourceUrl": "http://mp.weixin.qq.com/s?__biz=MzkwNDI4NjQxMA==&mid=2247499795&idx=1&sn=4f7c83e8fd37504ae7140d13f280c3a4"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 79,
+              "note": "当前参考价（以官方页面为准）",
+              "sourceUrl": "http://mp.weixin.qq.com/s?__biz=MzkwNDI4NjQxMA==&mid=2247499795&idx=1&sn=4f7c83e8fd37504ae7140d13f280c3a4"
+            }
+          ]
+        },
+        {
+          "id": "yanxuan-friend-year",
+          "name": "Pro亲友卡（年卡）",
+          "tier": "亲友卡",
+          "cycle": "year",
+          "price": 39,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "网易严选 App / 网页 / 小程序",
+          "kind": "family",
+          "audience": "Pro 会员的亲友",
+          "requires": "需正式 Pro 会员邀请开通",
+          "familyMembers": 1,
+          "note": "Pro 会员可邀请亲友以 39 元/年开通 Pro 亲友卡，享每日闪购/折上 95 折/每月免邮 3 大权益；官方权益页（2026-12-16 访问）口径，以 App 内邀请页为准。",
+          "badge": "亲友专享",
+          "recommended": false,
+          "sourceUrl": "https://m.you.163.com/supermc/privilege",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 39,
+              "note": "官方权益页：Pro 亲友卡 39 元/年",
+              "sourceUrl": "https://m.you.163.com/supermc/privilege"
+            }
+          ]
+        },
+        {
+          "id": "yanxuan-union-129",
+          "name": "网易严选联合会员（12平台）",
+          "tier": "联合会员",
+          "cycle": "year",
+          "price": 129,
+          "listPrice": 229,
+          "autoRenew": false,
+          "devices": "网易严选 App / 活动页领取",
+          "kind": "bundle",
+          "audience": "多平台会员需求用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "2026-07-13 活动：日常售价 229 元的联合会员直降 129 元，含网易严选 Pro 年卡（官方单独售价 149 元）及同程黑鲸、叮咚买菜等 12 个平台会员/权益，部分为半年卡；权益清单与领取规则以活动页为准。",
+          "badge": "联合会员",
+          "recommended": false,
+          "sourceUrl": "http://mp.weixin.qq.com/s?__biz=MzkwNjM3MDkwNg==&mid=2247485578&idx=2&sn=0eea56b2aa6114aca74cc61688b2612b",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-07-13",
+              "price": 129,
+              "note": "联合会员活动价 129 元（日常 229 元）",
+              "sourceUrl": "http://mp.weixin.qq.com/s?__biz=MzkwNjM3MDkwNg==&mid=2247485578&idx=2&sn=0eea56b2aa6114aca74cc61688b2612b"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 129,
+              "note": "当前活动参考价（以活动页为准）",
+              "sourceUrl": "http://mp.weixin.qq.com/s?__biz=MzkwNjM3MDkwNg==&mid=2247485578&idx=2&sn=0eea56b2aa6114aca74cc61688b2612b"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://you.163.com/item/detail?id=3992767",
+          "title": "网易严选官方商品页：Pro 会员年卡（实体卡）¥149",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://m.you.163.com/supermc/privilege",
+          "title": "网易严选官方：Pro 会员尊享特权（Pro 年卡/季卡、亲友卡 39 元/年、不回本退差价、周二 88 折）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "http://mp.weixin.qq.com/s?__biz=MzkwNDI4NjQxMA==&mid=2247499795&idx=1&sn=4f7c83e8fd37504ae7140d13f280c3a4",
+          "title": "微信公众号：付费会员案例·网易严选会员（Pro 149 元/年、Pro 纯享 79 元/年）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "http://mp.weixin.qq.com/s?__biz=MzkwNjM3MDkwNg==&mid=2247485578&idx=2&sn=0eea56b2aa6114aca74cc61688b2612b",
+          "title": "微信公众号：网易严选联合会员 129 元（2026-07-13，12 大平台权益、日常价 229 元）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id1065178761",
+          "title": "App Store 中国区：网易严选（内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "pupu",
+      "name": "朴朴超市",
+      "englishName": "Pupu",
+      "developer": "福州朴朴电子商务有限公司",
+      "category": "life",
+      "subcategory": "生鲜即时零售",
+      "tagline": "黄金会员与卓越会员",
+      "description": "朴朴超市会员分黄金会员与卓越会员：黄金会员享单单返利、免费菜、会员券、天天 0 元领、购物返 1% 等 6 项权益；卓越会员在黄金权益上增加赠亲友卡与省钱无忧（不回本退差价）。",
+      "officialUrl": "https://www.pupumall.com/",
+      "officialPriceUrl": "https://www.pupumall.com/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1144025167",
+      "tags": ["黄金会员", "卓越会员", "免费菜"],
+      "highlights": [
+        "黄金会员：单单返利、免费菜、会员券等 6 项权益",
+        "卓越会员：黄金权益 + 赠亲友卡 + 省钱无忧（不回本退差价）",
+        "黄金会员年卡 69 元、连续包年 59 元；连续包季 19.9 元（2026 页面）"
+      ],
+      "isFree": false,
+      "freeNote": "注册购物免费；黄金会员/卓越会员为付费会员。",
+      "priceNote": "2025-07 读特报道：黄金会员季卡 25 元、年卡 69 元；卓越会员仅年卡 158 元（赠亲友卡 + 省钱无忧）。2026-03/04 App 页面：连续包年 59 元（折合 4.91 元/月，赠 30 元红包）、年卡 69 元（折合 5.75 元/月，赠 40 元红包）、连续包季 19.9 元（折合 6.63 元/月）。2026-12 未直接读取官方购买页，价格可能随账号/城市/活动变化；卓越会员 158 元为 2025-07 口径，2026 是否调整未核实（confidence: low）。",
+      "plans": [
+        {
+          "id": "pupu-gold-auto-year",
+          "name": "黄金会员 连续包年",
+          "tier": "黄金会员",
+          "cycle": "year",
+          "price": 59,
+          "listPrice": 69,
+          "autoRenew": true,
+          "devices": "朴朴超市 App / 小程序",
+          "kind": "personal",
+          "audience": "个人（高频买菜用户）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "2026 年页面：连续包年 59 元（折合 4.91 元/月，赠 30 元红包），到期自动续费；2025-07 报道黄金年卡 69 元，2026 年活动/连续包年价 59 元；以 App 结算页为准。",
+          "badge": "年付最省",
+          "recommended": true,
+          "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69d70f0c0000000021011365",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-04-10",
+              "price": 59,
+              "note": "App 页面：连续包年 59 元（折合 4.91 元/月）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69d70f0c0000000021011365"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 59,
+              "note": "当前参考价（以 App 为准）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69d70f0c0000000021011365"
+            }
+          ]
+        },
+        {
+          "id": "pupu-gold-year",
+          "name": "黄金会员 年卡",
+          "tier": "黄金会员",
+          "cycle": "year",
+          "price": 69,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "朴朴超市 App / 小程序",
+          "kind": "personal",
+          "audience": "个人（高频买菜用户）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "年卡 69 元（折合 5.75 元/月，赠 40 元红包）；含单单返利、免费菜、会员券等 6 项权益；2025-07 报道年卡即 69 元。",
+          "badge": "年卡",
+          "recommended": false,
+          "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69d70f0c0000000021011365",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2025-07-23",
+              "price": 69,
+              "note": "读特报道：黄金会员年卡 69 元",
+              "sourceUrl": "https://m.dutenews.com/n/article/8959595"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 69,
+              "note": "当前参考价（2026-04 页面复核）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69d70f0c0000000021011365"
+            }
+          ]
+        },
+        {
+          "id": "pupu-gold-quarter",
+          "name": "黄金会员 连续包季",
+          "tier": "黄金会员",
+          "cycle": "quarter",
+          "price": 19.9,
+          "listPrice": 25,
+          "autoRenew": true,
+          "devices": "朴朴超市 App / 小程序",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "连续包季 19.9 元（折合 6.63 元/月），到期自动续费；2025-07 报道季卡为 25 元；以 App 结算页为准。",
+          "badge": "季卡",
+          "recommended": false,
+          "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69d70f0c0000000021011365",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2025-07-23",
+              "price": 25,
+              "note": "读特报道：黄金会员季卡 25 元",
+              "sourceUrl": "https://m.dutenews.com/n/article/8959595"
+            },
+            {
+              "date": "2026-04-10",
+              "price": 19.9,
+              "note": "App 页面：连续包季 19.9 元（折合 6.63 元/月）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69d70f0c0000000021011365"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 19.9,
+              "note": "当前参考价（以 App 为准）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69d70f0c0000000021011365"
+            }
+          ]
+        },
+        {
+          "id": "pupu-premium-year",
+          "name": "卓越会员 年卡",
+          "tier": "卓越会员",
+          "cycle": "year",
+          "price": 158,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "朴朴超市 App / 小程序",
+          "kind": "family",
+          "audience": "个人/家庭（含 1 张亲友卡）",
+          "requires": null,
+          "familyMembers": 2,
+          "note": "158 元/年（2025-07 读特报道）；在黄金会员 6 项权益外增加赠亲友卡（可赠送 1 张）、省钱无忧（全年省钱不足会员费则退差价）；2026-12 价格未获官方页复核，以 App 为准。",
+          "badge": "含亲友卡",
+          "recommended": false,
+          "sourceUrl": "https://m.dutenews.com/n/article/8959595",
+          "lastChecked": "2026-12-16",
+          "confidence": "low",
+          "history": [
+            {
+              "date": "2025-07-23",
+              "price": 158,
+              "note": "读特报道：卓越会员仅提供 158 元年卡",
+              "sourceUrl": "https://m.dutenews.com/n/article/8959595"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 158,
+              "note": "沿用 2025-07 口径，2026 未复核",
+              "sourceUrl": "https://m.dutenews.com/n/article/8959595"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://m.dutenews.com/n/article/8959595",
+          "title": "读特新闻：多名朴朴用户遭平台“拉黑”（2025-07-23，黄金季卡 25 元/年卡 69 元；卓越仅 158 元年卡）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/69d70f0c0000000021011365",
+          "title": "小红书：朴朴会员页面（连续包年 59 元 / 年卡 69 元 / 连续包季 19.9 元，2026-04）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/687625a10000000017035bdb",
+          "title": "小红书：朴朴卓越会员 158 元开通（亲友卡、省钱无忧不回本退差价）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/69c121d4000000001f006965",
+          "title": "小红书：朴朴年卡页面（黄金/卓越会员，2026-03）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id1144025167",
+          "title": "App Store 中国区：朴朴超市-30分钟快送（内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "xiaoxiang",
+      "name": "小象超市",
+      "englishName": "Xiaoxiang Supermarket",
+      "developer": "Beijing Baobao Eat Better Food and Dining Management Co., Ltd.",
+      "category": "life",
+      "subcategory": "生鲜即时零售",
+      "tagline": "小象超市会员（到家/到店）",
+      "description": "小象超市（原美团买菜）为美团旗下自营生鲜百货平台；付费会员提供免费菜、会员价、优惠券等权益，分连续包年、年卡、连续包月等形态，部分城市有线下大店时区分“到家会员/到店会员”。",
+      "officialUrl": "https://maicai.meituan.com",
+      "officialPriceUrl": "https://maicai.meituan.com",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1444411068",
+      "tags": ["买菜会员", "连续包年", "到家会员"],
+      "highlights": [
+        "连续包年 49 元（原价 98 元，折合 4 元/月）",
+        "年卡 59 元（原价 118 元，折合 4.8 元/月）；连续包月 12 元",
+        "会员享免费菜、会员价、优惠券；部分城市区分到家/到店会员"
+      ],
+      "isFree": false,
+      "freeNote": "基础购物免费；付费会员为“小象超市会员”（到家/到店）。",
+      "priceNote": "小象超市会员年费常见 49-98 元（不同渠道/活动）；2026 年 App 页面：连续包年 49 元（原 98 元）、年卡 59 元（原 118 元；另有截图显示原 148 元）、连续包月 12 元（到期按 12 元自动续费；新客首月常见 1 元体验，另有券减 6 元首月 6 元口径）。有线下大店的城市区分“到家会员/到店会员”，价格与权益不同；2026-01 有用户 49 元/年开通（线上/门店通用）；2025-12 另有 59 元/148 元口径。以 App 为准。",
+      "plans": [
+        {
+          "id": "xiaoxiang-auto-year",
+          "name": "小象超市会员 连续包年",
+          "tier": "小象会员",
+          "cycle": "year",
+          "price": 49,
+          "listPrice": 98,
+          "autoRenew": true,
+          "devices": "小象超市 App / 美团 App",
+          "kind": "personal",
+          "audience": "个人/家庭（高频买菜用户）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "连续包年 49 元（原价 98 元，折合 4 元/月），到期按年自动续费；2026 年多篇页面截图一致；新客另有首月 1 元体验等限时活动。",
+          "badge": "年付最省",
+          "recommended": true,
+          "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6a5b93b4000000000f033c36",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2025-12-20",
+              "price": 49,
+              "note": "App 页面：连续包年 49 元（原 98 元，折合 4 元/月）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6942c63a000000001f00827c"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 49,
+              "note": "当前参考价（2026-07 页面复核）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6a5b93b4000000000f033c36"
+            }
+          ]
+        },
+        {
+          "id": "xiaoxiang-year",
+          "name": "小象超市会员 年卡",
+          "tier": "小象会员",
+          "cycle": "year",
+          "price": 59,
+          "listPrice": 118,
+          "autoRenew": false,
+          "devices": "小象超市 App / 美团 App",
+          "kind": "personal",
+          "audience": "个人/家庭（高频买菜用户）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "年卡 59 元（原价 118 元，折合 4.8 元/月），不自动续费；另有页面显示原价 148 元，随城市/活动不同；2026-01 有用户 49 元/年开通（线上/门店通用）。",
+          "badge": "年卡",
+          "recommended": false,
+          "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6942c63a000000001f00827c",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-01-10",
+              "price": 49,
+              "note": "用户：49 元一年开通小象会员（线上和门店通用）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/69637e3e000000001a035a13"
+            },
+            {
+              "date": "2026-07-20",
+              "price": 59,
+              "note": "App 页面：年卡 59 元（原 148 元）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6a5b93b4000000000f033c36"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 59,
+              "note": "当前参考价（以 App 为准）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6942c63a000000001f00827c"
+            }
+          ]
+        },
+        {
+          "id": "xiaoxiang-auto-month",
+          "name": "小象超市会员 连续包月",
+          "tier": "小象会员",
+          "cycle": "month",
+          "price": 12,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "小象超市 App / 美团 App",
+          "kind": "personal",
+          "audience": "个人（尝鲜/低频用户）",
+          "requires": null,
+          "familyMembers": null,
+          "note": "连续包月 12 元/月，到期按 12 元/期自动续费，可随时取消；新客首月常见 1 元体验（部分页面券减 6 元后首月 6 元）；原价口径 12-18 元，以页面为准。",
+          "badge": "首月优惠",
+          "recommended": false,
+          "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6a5b93b4000000000f033c36",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-07-20",
+              "price": 12,
+              "note": "App 页面：连续包月 12 元，到期按 12 元自动续费",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6a5b93b4000000000f033c36"
+            },
+            {
+              "date": "2026-12-16",
+              "price": 12,
+              "note": "当前参考价（以 App 为准）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/6a5b93b4000000000f033c36"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/6942c63a000000001f00827c",
+          "title": "小红书：小象超市会员页面（连续包年 49 元 / 年卡 59 元 / 连续包月 12 元，原价 98/118，2025-12）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/6a5b93b4000000000f033c36",
+          "title": "小红书：小象超市会员自动续费页面（首月 1 元、连续包年 49 元、年卡 59 元、连续包月 12 元，2026-07）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/69637e3e000000001a035a13",
+          "title": "小红书：小象会员 49 元一年（线上和门店会员通用，2026-01）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "http://mp.weixin.qq.com/s?__biz=MzU1MzE2MDUzNA==&mid=2247499632&idx=1&sn=ae6169eedea4fa90764f854b700952d9",
+          "title": "微信公众号：小象超市会员开通指南（年费 49-98 元，含到家/到店会员区分）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id1444411068",
+          "title": "App Store 中国区：小象超市（内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    }
+  ]
+}

@@ -24,6 +24,10 @@ const FILES = [
   'core-media.json',
   'core-ai.json',
   'core-tools-life.json',
+  'extra2-creative-media.json',
+  'extra2-reading-tools.json',
+  'extra2-growth.json',
+  'extra2-life.json',
 ];
 
 const CATEGORY_ORDER = ['ai', 'video', 'music', 'reading', 'tools', 'growth', 'life'];
@@ -33,19 +37,27 @@ const CYCLES = ['month', 'quarter', 'year'];
 const SERVICE_ORDER = [
   // AI
   'doubao', 'kimi', 'tongyi', 'qingyan', 'jimeng', 'kling', 'hailuo', 'wenxin', 'yuanbao', 'deepseek', 'xunfei',
+  'metaso', 'xunfei-tingjian',
   // 视频
   'iqiyi', 'tencent-video', 'bilibili', 'youku', 'mango-tv', 'migu-video', 'iqiyi-sports', 'tencent-sports', 'sohu-video',
+  'yangshipin', 'le-video', 'pptv', 'douyu', 'huya',
   // 音乐
   'qqmusic', 'netease-music', 'kugou', 'ximalaya', 'kuwo', 'qingting',
+  'qishui', 'fanqie-changting', 'lazy-audio', 'migu-music',
   // 阅读
   'weread', 'zhihu', 'weibo', 'dedao', 'fanqie-novel', 'qidian', 'jinjiang', 'fanshu',
+  'qimao', 'qq-read', 'zhangyue', 'douban-read',
   // 工具
   'baidu-netdisk', 'wps', 'quark', 'aliyun-drive', 'jianying', 'xunlei', 'baidu-wenku', 'tencent-docs',
   'camscanner', 'canva-cn', 'xingtu', 'meitu',
+  '115', 'tianyi-cloud', 'weiyun', 'nutstore', 'feishu', 'dingtalk', 'tencent-meeting', 'yinxiang', 'ticktick', 'shimo',
+  'gaoding', 'kuaiying',
   // 学习健康
   'youdao', 'baicizhan', 'shanbay', 'liulishuo', 'keep', 'bohe',
+  'fenbi', 'huatu', 'offcn', 'study163', 'icourse163', 'daily-english', 'momo-word', 'bubei', 'eudic', 'zuoyebang',
   // 生活
   'jd-plus', 'taobao-88vip', 'meituan', 'eleme', 'ctrip', 'vipshop', 'pdd', 'hema', 'dingdong', 'tongcheng', 'fliggy',
+  'sam', 'suning', 'dewu', 'kfc', 'mcd', 'luckin', 'didi', 'amap', 'hello', 'yanxuan', 'pupu', 'xiaoxiang',
 ];
 
 const NAME_OVERRIDES = {
@@ -306,10 +318,10 @@ async function main() {
   const catalog = {
     meta: {
       updatedAt: new Date().toISOString(),
-      version: '0.1.0',
-      researchedAt: '2026-12-15',
+      version: '0.2.0',
+      researchedAt: '2026-12-15 ~ 2026-12-16',
       notes:
-        '当前为人工核验与公开渠道整理的国产应用会员价格快照；每个应用均附来源链接与核验日期。价格以官方结算页为准。',
+        '2026-12-15 ~ 2026-12-16 调研与人工复核；App Store 渠道价格可由 live 服务定时自动核验，官网活动价仍以人工复核与官方结算页为准。每个应用均附来源与最后核验日期。',
       sources: usedFiles,
       totalServices: services.length,
       totalPlans,

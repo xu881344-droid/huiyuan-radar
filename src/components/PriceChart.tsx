@@ -32,7 +32,7 @@ export function PriceChart({ points }: { points: HistoryPoint[] }) {
   const areaPath = `${linePath} L${x(n - 1).toFixed(1)},${H - bottom} L${x(0).toFixed(1)},${H - bottom} Z`;
   const first = sorted[0].price;
   const last = sorted[n - 1].price;
-  const color = last < first - 0.001 ? '#0D8A56' : last > first + 0.001 ? '#D24A2A' : '#2456F0';
+  const color = last < first - 0.001 ? '#0D8A56' : last > first + 0.001 ? '#D24A2A' : '#0D8CE8';
   const xLabels = n <= 3 ? sorted.map((p, i) => ({ i, text: formatMonthDay(p.date) })) : [
     { i: 0, text: formatMonthDay(sorted[0].date) },
     { i: n - 1, text: formatMonthDay(sorted[n - 1].date) },
@@ -57,8 +57,8 @@ export function PriceChart({ points }: { points: HistoryPoint[] }) {
           const value = hi - ratio * (hi - lo);
           return (
             <g key={ratio}>
-              <line x1={left} x2={W - right} y1={gy} y2={gy} stroke="#E8E6DF" strokeWidth="1" strokeDasharray={ratio === 0.5 ? '3 4' : undefined} />
-              <text x={left - 7} y={gy + 3} textAnchor="end" fontSize="9" fill="#8A8D84">
+              <line x1={left} x2={W - right} y1={gy} y2={gy} stroke="#D9EAF7" strokeWidth="1" strokeDasharray={ratio === 0.5 ? '3 4' : undefined} />
+              <text x={left - 7} y={gy + 3} textAnchor="end" fontSize="9" fill="#6B869E">
                 {money(value)}
               </text>
             </g>
@@ -70,7 +70,7 @@ export function PriceChart({ points }: { points: HistoryPoint[] }) {
           <g key={`${p.date}-${p.price}-${i}`}>
             <circle cx={x(i)} cy={y(p.price)} r="4.6" fill="#FFFFFF" stroke={color} strokeWidth="2.4" />
             {i === n - 1 && (
-              <text x={Math.min(x(i), W - right - 6)} y={Math.max(y(p.price) - 10, 11)} textAnchor="end" fontSize="10.5" fontWeight="700" fill="#171A16">
+              <text x={Math.min(x(i), W - right - 6)} y={Math.max(y(p.price) - 10, 11)} textAnchor="end" fontSize="10.5" fontWeight="700" fill="#0D2438">
                 {money(p.price)}
               </text>
             )}
@@ -83,7 +83,7 @@ export function PriceChart({ points }: { points: HistoryPoint[] }) {
             y={H - 7}
             textAnchor={label.i === 0 ? 'start' : label.i === n - 1 ? 'end' : 'middle'}
             fontSize="9"
-            fill="#8A8D84"
+            fill="#6B869E"
           >
             {label.text}
           </text>

@@ -1,6 +1,15 @@
 {
-  "fetchedAt": "2026-12-16T10:12:05.937Z",
+  "fetchedAt": "2026-12-16T10:25:30.038Z",
   "apps": [
+    {
+      "id": "115",
+      "appName": "115",
+      "artistName": "Guangdong 115 Technology Co., Ltd.",
+      "appStoreId": 1469012999,
+      "appStoreUrl": "https://apps.apple.com/cn/app/115/id1469012999",
+      "icon": "/icons/apps/115.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/7d/4d/c37d4d90-e57e-f194-23e9-3aeb6bd1590d/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/512x512bb.jpg"
+    },
     {
       "id": "aliyun-drive",
       "appName": "阿里云盘",
@@ -8,7 +17,16 @@
       "appStoreId": 1494661473,
       "appStoreUrl": "https://apps.apple.com/cn/app/%E9%98%BF%E9%87%8C%E4%BA%91%E7%9B%98/id1494661473",
       "icon": "/icons/apps/aliyun-drive.webp",
-      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/3a/e9/393ae92d-ab7a-5347-a52a-8a6a4336c08e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/b7/e5/60b7e50e-760b-b753-5e96-0beed5ed5cf2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "amap",
+      "appName": "高德地图-高德打车,导航公交地铁出行",
+      "artistName": "AutoNavi Information Technology Co. Ltd.",
+      "appStoreId": 461703208,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE-%E9%AB%98%E5%BE%B7%E6%89%93%E8%BD%A6-%E5%AF%BC%E8%88%AA%E5%85%AC%E4%BA%A4%E5%9C%B0%E9%93%81%E5%87%BA%E8%A1%8C/id461703208",
+      "icon": "/icons/apps/amap.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/39/31/3039318e-fee6-e267-7ebf-3d5e87beb129/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "id": "baicizhan",
@@ -56,6 +74,15 @@
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/81/ec/ba/81ecbabe-2a78-89f8-bceb-b90fb754a52c/AppIcon-0-0-1x_U007epad-0-11-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
+      "id": "bubei",
+      "appName": "不背单词-四六级考研等英语单词学习",
+      "artistName": "Beijing Is-Cool Technology Co., Ltd",
+      "appStoreId": 698570469,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E4%B8%8D%E8%83%8C%E5%8D%95%E8%AF%8D-%E5%9B%9B%E5%85%AD%E7%BA%A7%E8%80%83%E7%A0%94%E7%AD%89%E8%8B%B1%E8%AF%AD%E5%8D%95%E8%AF%8D%E5%AD%A6%E4%B9%A0/id698570469",
+      "icon": "/icons/apps/bubei.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/19/9d/31199d8d-0bb0-c8d2-6ae6-323825f5d8d4/AppIcon-0-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg"
+    },
+    {
       "id": "camscanner",
       "appName": "扫描全能王-手机扫描仪 & PDF图片转文字",
       "artistName": "INTSIG Information Co., Ltd",
@@ -83,13 +110,22 @@
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/dc/fd/7edcfde1-2caf-9a8a-dfcb-fd123e238a0a/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg"
     },
     {
+      "id": "daily-english",
+      "appName": "每日英语听力-每天更新的英语泛听资源库",
+      "artistName": "Shanghai Qianyan Network Co,ltd.",
+      "appStoreId": 570118289,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E6%AF%8F%E6%97%A5%E8%8B%B1%E8%AF%AD%E5%90%AC%E5%8A%9B-%E6%AF%8F%E5%A4%A9%E6%9B%B4%E6%96%B0%E7%9A%84%E8%8B%B1%E8%AF%AD%E6%B3%9B%E5%90%AC%E8%B5%84%E6%BA%90%E5%BA%93/id570118289",
+      "icon": "/icons/apps/daily-english.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/9c/88/719c8888-a456-a7d9-90c2-d11aa61c2375/app_icon_ting_en-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "id": "dedao",
       "appName": "得到-课程听书电子书",
       "artistName": "luojilab",
       "appStoreId": 1016323413,
       "appStoreUrl": "https://apps.apple.com/cn/app/%E5%BE%97%E5%88%B0-%E8%AF%BE%E7%A8%8B%E5%90%AC%E4%B9%A6%E7%94%B5%E5%AD%90%E4%B9%A6/id1016323413",
       "icon": "/icons/apps/dedao.webp",
-      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/8c/84/258c847c-8103-929a-6a2e-ce447285e87f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/48/18/e6481813-45ab-8fd9-213d-801459ebd895/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "id": "deepseek",
@@ -101,6 +137,24 @@
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/39/92/f3399236-916f-2800-d63d-f88ff6e749e3/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
+      "id": "dewu",
+      "appName": "得物 - 得到美好事物",
+      "artistName": "Shanghai Dewu Information Group Co., Ltd.",
+      "appStoreId": 1012871328,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%BE%97%E7%89%A9-%E5%BE%97%E5%88%B0%E7%BE%8E%E5%A5%BD%E4%BA%8B%E7%89%A9/id1012871328",
+      "icon": "/icons/apps/dewu.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/e6/cb/17e6cb35-a597-4c80-16e6-ff6d84190bd4/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "didi",
+      "appName": "滴滴-打车骑车顺风车火车票租车代驾送货加油充电",
+      "artistName": "滴滴出行(北京)网络平台技术有限公司",
+      "appStoreId": 554499054,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E6%BB%B4%E6%BB%B4-%E6%89%93%E8%BD%A6%E9%AA%91%E8%BD%A6%E9%A1%BA%E9%A3%8E%E8%BD%A6%E7%81%AB%E8%BD%A6%E7%A5%A8%E7%A7%9F%E8%BD%A6%E4%BB%A3%E9%A9%BE%E9%80%81%E8%B4%A7%E5%8A%A0%E6%B2%B9%E5%85%85%E7%94%B5/id554499054",
+      "icon": "/icons/apps/didi.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/48/11/bf481140-f21a-9e90-a7fb-ad91708c6626/AppIcon_default-0-0-1x_U007emarketing-0-6-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "id": "dingdong",
       "appName": "叮咚买菜——品质之爱",
       "artistName": "Shanghai 100 meters Network Technology Co., Ltd.",
@@ -108,6 +162,24 @@
       "appStoreUrl": "https://apps.apple.com/cn/app/%E5%8F%AE%E5%92%9A%E4%B9%B0%E8%8F%9C-%E5%93%81%E8%B4%A8%E4%B9%8B%E7%88%B1/id768082524",
       "icon": "/icons/apps/dingdong.webp",
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/5c/56/585c5629-b2a0-6dfe-6e28-6736262dd8e3/AppIcon-0-0-1x_U007emarketing-0-6-0-0-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "dingtalk",
+      "appName": "钉钉",
+      "artistName": "DingTalk Technology Co., Ltd.",
+      "appStoreId": 930368978,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E9%92%89%E9%92%89/id930368978",
+      "icon": "/icons/apps/dingtalk.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/96/94/a5/9694a579-a615-8f08-b294-25ce44051d63/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "douban-read",
+      "appName": "豆瓣阅读",
+      "artistName": "Beijing Ark Reading Technology Co., Ltd.",
+      "appStoreId": 560068813,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E8%B1%86%E7%93%A3%E9%98%85%E8%AF%BB/id560068813",
+      "icon": "/icons/apps/douban-read.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/83/7a/23837a54-6050-99f3-8e4c-dfd5f24acf94/AppIcon-0-0-1x_U007epad-0-1-0-0-GLES2_U002c0-85-220.png/512x512bb.jpg"
     },
     {
       "id": "doubao",
@@ -119,6 +191,15 @@
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/76/96/c87696c8-6d8c-c171-cdce-4b14a6ff4488/AppIcon-0-0-1x_U007epad-0-8-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
+      "id": "douyu",
+      "appName": "斗鱼-超高清游戏直播视频娱乐平台",
+      "artistName": "Wuhan Ouyue Online TV Co.,Ltd.",
+      "appStoreId": 863882795,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E6%96%97%E9%B1%BC-%E8%B6%85%E9%AB%98%E6%B8%85%E6%B8%B8%E6%88%8F%E7%9B%B4%E6%92%AD%E8%A7%86%E9%A2%91%E5%A8%B1%E4%B9%90%E5%B9%B3%E5%8F%B0/id863882795",
+      "icon": "/icons/apps/douyu.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/11/d5/2311d55d-9e56-79d2-9b17-7ad34a1b3862/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
       "id": "eleme",
       "appName": "淘宝闪购-点外卖更优惠",
       "artistName": "Shanghai Rajax Information Technology Co., Ltd.",
@@ -126,6 +207,24 @@
       "appStoreUrl": "https://apps.apple.com/cn/app/%E6%B7%98%E5%AE%9D%E9%97%AA%E8%B4%AD-%E7%82%B9%E5%A4%96%E5%8D%96%E6%9B%B4%E4%BC%98%E6%83%A0/id507161324",
       "icon": "/icons/apps/eleme.webp",
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/d1/5b/36d15b4d-6d81-dfa6-101f-c1c6154ef936/AppIcon_new-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "eudic",
+      "appName": "欧路词典",
+      "artistName": "Shanghai Qianyan Network Co,ltd.",
+      "appStoreId": 367278030,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E6%AC%A7%E8%B7%AF%E8%AF%8D%E5%85%B8/id367278030",
+      "icon": "/icons/apps/eudic.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/46/41/6746410e-eaff-b029-e116-549f3dc0af8e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "fanqie-changting",
+      "appName": "番茄畅听-海量小说音乐评书全场畅听",
+      "artistName": "Beijing Zhending Technology Co., Ltd.",
+      "appStoreId": 1508443800,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E7%95%AA%E8%8C%84%E7%95%85%E5%90%AC-%E6%B5%B7%E9%87%8F%E5%B0%8F%E8%AF%B4%E9%9F%B3%E4%B9%90%E8%AF%84%E4%B9%A6%E5%85%A8%E5%9C%BA%E7%95%85%E5%90%AC/id1508443800",
+      "icon": "/icons/apps/fanqie-changting.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/94/dc/c294dc97-eb37-dccc-0683-77b5c3943f76/AppIcon-0-0-1x_U007ephone-0-6-0-85-220.png/512x512bb.jpg"
     },
     {
       "id": "fanqie-novel",
@@ -146,6 +245,24 @@
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/be/8a/13be8a93-45fb-e492-b7b3-6160ff9291ad/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
+      "id": "feishu",
+      "appName": "飞书 - 字节跳动旗下 AI 工作平台",
+      "artistName": "Beijing Feishu Technology Co., Ltd.",
+      "appStoreId": 1401729613,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E9%A3%9E%E4%B9%A6-%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E6%97%97%E4%B8%8B-ai-%E5%B7%A5%E4%BD%9C%E5%B9%B3%E5%8F%B0/id1401729613",
+      "icon": "/icons/apps/feishu.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/70/cc/d170cc96-2337-9b07-5987-ce58e8d35f1e/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "fenbi",
+      "appName": "粉笔-大学生及在职考编考证神器",
+      "artistName": "北京粉笔蓝天科技有限公司",
+      "appStoreId": 584660358,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E7%B2%89%E7%AC%94-%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%8F%8A%E5%9C%A8%E8%81%8C%E8%80%83%E7%BC%96%E8%80%83%E8%AF%81%E7%A5%9E%E5%99%A8/id584660358",
+      "icon": "/icons/apps/fenbi.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/f9/50/c2f95025-292f-b562-a630-b7e463174f21/AppIcon-0-0-1x_U007emarketing-0-5-0-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
       "id": "fliggy",
       "appName": "飞猪旅行-机票酒店火车票门票轻松预订",
       "artistName": "Hangzhou Taomei Aviation Service Co., Ltd.",
@@ -153,6 +270,15 @@
       "appStoreUrl": "https://apps.apple.com/cn/app/%E9%A3%9E%E7%8C%AA%E6%97%85%E8%A1%8C-%E6%9C%BA%E7%A5%A8%E9%85%92%E5%BA%97%E7%81%AB%E8%BD%A6%E7%A5%A8%E9%97%A8%E7%A5%A8%E8%BD%BB%E6%9D%BE%E9%A2%84%E8%AE%A2/id453691481",
       "icon": "/icons/apps/fliggy.webp",
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/83/10/198310a1-e805-8e54-ba57-036a42a06081/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "gaoding",
+      "appName": "稿定设计 - 电商社媒封面海报创作神器",
+      "artistName": "Gaoding (Xiamen) Technology Co., Ltd.",
+      "appStoreId": 1113276760,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E7%A8%BF%E5%AE%9A%E8%AE%BE%E8%AE%A1-%E7%94%B5%E5%95%86%E7%A4%BE%E5%AA%92%E5%B0%81%E9%9D%A2%E6%B5%B7%E6%8A%A5%E5%88%9B%E4%BD%9C%E7%A5%9E%E5%99%A8/id1113276760",
+      "icon": "/icons/apps/gaoding.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/1a/bd/a51abddb-6d41-84fd-a8fd-fb34438fa78b/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg"
     },
     {
       "id": "hailuo",
@@ -164,6 +290,15 @@
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/07/e7/f307e7cc-bdae-0e7e-97f5-59454183461c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
+      "id": "hello",
+      "appName": "哈啰-骑车顺风车打车租车",
+      "artistName": "上海哈啰普惠科技有限公司",
+      "appStoreId": 1165227346,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%93%88%E5%95%B0-%E9%AA%91%E8%BD%A6%E9%A1%BA%E9%A3%8E%E8%BD%A6%E6%89%93%E8%BD%A6%E7%A7%9F%E8%BD%A6/id1165227346",
+      "icon": "/icons/apps/hello.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/3d/c0/e83dc0cf-9d42-460a-d579-af86e687c769/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "id": "hema",
       "appName": "盒马 - 鲜美生活",
       "artistName": "Shanghai Heli Network Technical Service Co., Ltd.",
@@ -171,6 +306,33 @@
       "appStoreUrl": "https://apps.apple.com/cn/app/%E7%9B%92%E9%A9%AC-%E9%B2%9C%E7%BE%8E%E7%94%9F%E6%B4%BB/id1063183999",
       "icon": "/icons/apps/hema.webp",
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/cb/a1/d5cba170-c24c-25f5-5eb6-298cc076e756/AppIcon-0-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg"
+    },
+    {
+      "id": "huatu",
+      "appName": "华图在线-公务员事业单位考试备考宝典",
+      "artistName": "华图教育科技有限公司",
+      "appStoreId": 940376535,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%8D%8E%E5%9B%BE%E5%9C%A8%E7%BA%BF-%E5%85%AC%E5%8A%A1%E5%91%98%E4%BA%8B%E4%B8%9A%E5%8D%95%E4%BD%8D%E8%80%83%E8%AF%95%E5%A4%87%E8%80%83%E5%AE%9D%E5%85%B8/id940376535",
+      "icon": "/icons/apps/huatu.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/24/28/032428e7-b84c-65dd-dbbd-298d32bdd4e9/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "huya",
+      "appName": "虎牙直播-游戏互动直播平台",
+      "artistName": "广州虎牙信息科技有限公司",
+      "appStoreId": 871095743,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E8%99%8E%E7%89%99%E7%9B%B4%E6%92%AD-%E6%B8%B8%E6%88%8F%E4%BA%92%E5%8A%A8%E7%9B%B4%E6%92%AD%E5%B9%B3%E5%8F%B0/id871095743",
+      "icon": "/icons/apps/huya.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/69/d8/a969d8d6-f7ca-46c3-1ca2-5e426f7cde23/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "icourse163",
+      "appName": "中国大学MOOC（慕课）",
+      "artistName": "Hangzhou Wangyi Critical Point Education Technology Co., Ltd.",
+      "appStoreId": 977883304,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6mooc-%E6%85%95%E8%AF%BE/id977883304",
+      "icon": "/icons/apps/icourse163.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/11/ab/0711ab26-8339-5bd1-c50f-c19d916601a6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
       "id": "iqiyi",
@@ -236,6 +398,15 @@
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/e7/77/aae77737-6a63-3835-a577-e4389f81ae76/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
+      "id": "kfc",
+      "appName": "肯德基KFC（官方版）",
+      "artistName": "肯鼎行信息科技(上海)有限公司",
+      "appStoreId": 587238847,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E8%82%AF%E5%BE%B7%E5%9F%BAkfc-%E5%AE%98%E6%96%B9%E7%89%88/id587238847",
+      "icon": "/icons/apps/kfc.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/41/5f/94415f58-f082-587f-b5ed-8f7768b9ff5a/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "id": "kimi",
       "appName": "Kimi",
       "artistName": "Moonshot AI",
@@ -252,6 +423,15 @@
       "appStoreUrl": "https://apps.apple.com/cn/app/%E5%8F%AF%E7%81%B5ai-ai%E5%9B%BE%E7%89%87-%E8%A7%86%E9%A2%91%E5%88%9B%E4%BD%9C%E5%B7%A5%E5%85%B7/id6670396916",
       "icon": "/icons/apps/kling.webp",
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/72/3b/1f723bf8-af7a-4589-0333-e0776782f96e/AppIconKlingapp-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "kuaiying",
+      "appName": "快影-快手官方AI视频剪辑创作工具",
+      "artistName": "Beijing Kwai Technology Co., Ltd.",
+      "appStoreId": 1195860596,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%BF%AB%E5%BD%B1-%E5%BF%AB%E6%89%8B%E5%AE%98%E6%96%B9ai%E8%A7%86%E9%A2%91%E5%89%AA%E8%BE%91%E5%88%9B%E4%BD%9C%E5%B7%A5%E5%85%B7/id1195860596",
+      "icon": "/icons/apps/kuaiying.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/24/97/4424978d-2b6b-2ed7-75e0-36ceb1d2db6f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
       "id": "kugou",
@@ -272,6 +452,24 @@
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/8a/f3/298af334-baba-9c28-96e6-4c4ba5ed3e5e/AppIcon-1x_U007emarketing-0-7-0-0-sRGB-85-220-0.png/512x512bb.jpg"
     },
     {
+      "id": "lazy-audio",
+      "appName": "懒人听书-有声小说评书相声音乐全畅听",
+      "artistName": "Lazyaudio Online Co., Ltd.",
+      "appStoreId": 559977766,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E6%87%92%E4%BA%BA%E5%90%AC%E4%B9%A6-%E6%9C%89%E5%A3%B0%E5%B0%8F%E8%AF%B4%E8%AF%84%E4%B9%A6%E7%9B%B8%E5%A3%B0%E9%9F%B3%E4%B9%90%E5%85%A8%E7%95%85%E5%90%AC/id559977766",
+      "icon": "/icons/apps/lazy-audio.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/a1/8e/e7a18efc-a96c-055e-ae25-1a5e53a93acd/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "le-video",
+      "appName": "乐视视频 就视不一样",
+      "artistName": "乐视网信息技术(北京)股份有限公司",
+      "appStoreId": 385285922,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E4%B9%90%E8%A7%86%E8%A7%86%E9%A2%91-%E5%B0%B1%E8%A7%86%E4%B8%8D%E4%B8%80%E6%A0%B7/id385285922",
+      "icon": "/icons/apps/le-video.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/91/a5/8b91a589-d3f4-4f3c-da16-345ae90183ec/AppIcon-iPhone-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
       "id": "liulishuo",
       "appName": "流利说·英语-学英语口语地道发音",
       "artistName": "Shanghai Liulishuo Information Technology Ltd.",
@@ -281,6 +479,15 @@
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/87/21/7487219b-9a1b-12b5-2280-3ccbfffab399/AppIcon-1x_U007emarketing-0-6-0-85-220-0.png/512x512bb.jpg"
     },
     {
+      "id": "luckin",
+      "appName": "瑞幸咖啡",
+      "artistName": "Beijing Luckin Coffee Co., Ltd",
+      "appStoreId": 1296749505,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E7%91%9E%E5%B9%B8%E5%92%96%E5%95%A1/id1296749505",
+      "icon": "/icons/apps/luckin.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/4f/fe/a54ffe79-82ea-0fbe-f57f-bfedb933b69b/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "id": "mango-tv",
       "appName": "芒果TV",
       "artistName": "快乐阳光",
@@ -288,6 +495,15 @@
       "appStoreUrl": "https://apps.apple.com/cn/app/%E8%8A%92%E6%9E%9Ctv/id629774477",
       "icon": "/icons/apps/mango-tv.webp",
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/ee/9f/beee9f3e-121c-143a-12ea-691229cae77b/AppIcon-0-0-1x_U007ephone-0-1-0-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "mcd",
+      "appName": "麦当劳McDonald's - 到店取餐 麦咖啡 麦乐送",
+      "artistName": "McDonald's (China) Co., Ltd.",
+      "appStoreId": 1054598922,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E9%BA%A6%E5%BD%93%E5%8A%B3mcdonalds-%E5%88%B0%E5%BA%97%E5%8F%96%E9%A4%90-%E9%BA%A6%E5%92%96%E5%95%A1-%E9%BA%A6%E4%B9%90%E9%80%81/id1054598922",
+      "icon": "/icons/apps/mcd.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/1c/58/5e1c5897-2670-ba64-a955-126791e0d105/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
     },
     {
       "id": "meitu",
@@ -305,7 +521,25 @@
       "appStoreId": 423084029,
       "appStoreUrl": "https://apps.apple.com/cn/app/%E7%BE%8E%E5%9B%A2-%E9%97%AE%E7%BE%8E%E5%9B%A2-%E9%83%BD%E5%AE%89%E6%8E%92/id423084029",
       "icon": "/icons/apps/meituan.webp",
-      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/d3/b9/55d3b92c-e5c8-e81e-3097-c06c9225d2b7/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-85-220.png/512x512bb.jpg"
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/80/20/62802016-bc1a-c053-2032-b16805d631d6/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "metaso",
+      "appName": "秘塔AI搜索",
+      "artistName": "上海秘塔网络科技有限公司",
+      "appStoreId": 6478196963,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E7%A7%98%E5%A1%94ai%E6%90%9C%E7%B4%A2/id6478196963",
+      "icon": "/icons/apps/metaso.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/9d/63/fb9d63c0-e188-bc3f-92ba-1cd080da1dae/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "migu-music",
+      "appName": "咪咕音乐 - 畅听音乐•换彩铃",
+      "artistName": "咪咕音乐有限公司",
+      "appStoreId": 725215315,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%92%AA%E5%92%95%E9%9F%B3%E4%B9%90-%E7%95%85%E5%90%AC%E9%9F%B3%E4%B9%90-%E6%8D%A2%E5%BD%A9%E9%93%83/id725215315",
+      "icon": "/icons/apps/migu-music.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/c3/da/14c3da60-96f0-2e64-7a18-0bbde1b58817/app_default_icon-0-1x_U007epad-0-1-0-sRGB-85-220-0.png/512x512bb.jpg"
     },
     {
       "id": "migu-video",
@@ -317,6 +551,15 @@
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/c7/56/bfc756b6-df23-1114-d3e7-e2d37b6c1e35/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
+      "id": "momo-word",
+      "appName": "墨墨背单词 | 四六级考研等英语词汇记忆",
+      "artistName": "MaiMemo Inc.",
+      "appStoreId": 888483369,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%A2%A8%E5%A2%A8%E8%83%8C%E5%8D%95%E8%AF%8D-%E5%9B%9B%E5%85%AD%E7%BA%A7%E8%80%83%E7%A0%94%E7%AD%89%E8%8B%B1%E8%AF%AD%E8%AF%8D%E6%B1%87%E8%AE%B0%E5%BF%86/id888483369",
+      "icon": "/icons/apps/momo-word.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/d0/a4/d0d0a468-9764-2fac-0a27-57631cc57003/memo_icon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "id": "netease-music",
       "appName": "网易云音乐-数亿音乐畅听",
       "artistName": "杭州网易云音乐科技有限公司",
@@ -324,6 +567,24 @@
       "appStoreUrl": "https://apps.apple.com/cn/app/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90-%E6%95%B0%E4%BA%BF%E9%9F%B3%E4%B9%90%E7%95%85%E5%90%AC/id590338362",
       "icon": "/icons/apps/netease-music.webp",
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/fe/6d/98fe6de3-0bc8-129d-2c35-2be925b479e2/appIconNew-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "nutstore",
+      "appName": "坚果云-团队必备办公网盘",
+      "artistName": "Yicun Network Technology Co. Ltd.",
+      "appStoreId": 444442371,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%9D%9A%E6%9E%9C%E4%BA%91-%E5%9B%A2%E9%98%9F%E5%BF%85%E5%A4%87%E5%8A%9E%E5%85%AC%E7%BD%91%E7%9B%98/id444442371",
+      "icon": "/icons/apps/nutstore.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/bf/39/a3bf392e-dd82-f88a-ce01-8c90298bf096/AppIconLiquid-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "offcn",
+      "appName": "中公教育",
+      "artistName": "北京中公教育科技股份有限公司",
+      "appStoreId": 735754930,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E4%B8%AD%E5%85%AC%E6%95%99%E8%82%B2/id735754930",
+      "icon": "/icons/apps/offcn.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/8c/02/e48c0231-1d8b-d25f-96ff-a9008e8462ba/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg"
     },
     {
       "id": "pdd",
@@ -335,6 +596,24 @@
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/59/ef/8759ef70-c24c-7779-dc29-56e3768f8ebf/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg"
     },
     {
+      "id": "pptv",
+      "appName": "PP视频-海量电视剧电影综艺视频高清播放",
+      "artistName": "Beijing Juxin Wenyang Culture Communication Co., Ltd",
+      "appStoreId": 438426078,
+      "appStoreUrl": "https://apps.apple.com/cn/app/pp%E8%A7%86%E9%A2%91-%E6%B5%B7%E9%87%8F%E7%94%B5%E8%A7%86%E5%89%A7%E7%94%B5%E5%BD%B1%E7%BB%BC%E8%89%BA%E8%A7%86%E9%A2%91%E9%AB%98%E6%B8%85%E6%92%AD%E6%94%BE/id438426078",
+      "icon": "/icons/apps/pptv.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/ed/7b/b6ed7b2e-d64f-f4d0-fa93-f77344b8223f/AppIcon-0-0-1x_U007emarketing-0-6-0-0-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "pupu",
+      "appName": "朴朴超市-30分钟快送",
+      "artistName": "福州朴朴电子商务有限公司",
+      "appStoreId": 1144025167,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E6%9C%B4%E6%9C%B4%E8%B6%85%E5%B8%82-30%E5%88%86%E9%92%9F%E5%BF%AB%E9%80%81/id1144025167",
+      "icon": "/icons/apps/pupu.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/af/25/5aaf25c1-e147-4b77-a1cc-394340c9a989/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "id": "qidian",
       "appName": "起点读书-看小说听书的阅读神器",
       "artistName": "起点中文网",
@@ -342,6 +621,15 @@
       "appStoreUrl": "https://apps.apple.com/cn/app/%E8%B5%B7%E7%82%B9%E8%AF%BB%E4%B9%A6-%E7%9C%8B%E5%B0%8F%E8%AF%B4%E5%90%AC%E4%B9%A6%E7%9A%84%E9%98%85%E8%AF%BB%E7%A5%9E%E5%99%A8/id534174796",
       "icon": "/icons/apps/qidian.webp",
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0d/70/8c/0d708c47-002f-0550-62e5-efe3772e7bb7/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-GLES2_U002c0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "qimao",
+      "appName": "七猫小说-看小说电子书的阅读神器",
+      "artistName": "Shanghai Seven-Cat Culture Media Co.,Ltd.",
+      "appStoreId": 1387717110,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E4%B8%83%E7%8C%AB%E5%B0%8F%E8%AF%B4-%E7%9C%8B%E5%B0%8F%E8%AF%B4%E7%94%B5%E5%AD%90%E4%B9%A6%E7%9A%84%E9%98%85%E8%AF%BB%E7%A5%9E%E5%99%A8/id1387717110",
+      "icon": "/icons/apps/qimao.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/9a/c9/b69ac9b8-e798-4161-8b05-dce8684a9460/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "id": "qingting",
@@ -362,6 +650,24 @@
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/fa/14/0ffa1421-debc-2782-11e2-33677cfd3d89/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
+      "id": "qishui",
+      "appName": "汽水音乐 - 随时听好歌",
+      "artistName": "Beijing Douyin Technology Co., Ltd.",
+      "appStoreId": 1605585211,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E6%B1%BD%E6%B0%B4%E9%9F%B3%E4%B9%90-%E9%9A%8F%E6%97%B6%E5%90%AC%E5%A5%BD%E6%AD%8C/id1605585211",
+      "icon": "/icons/apps/qishui.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/32/2a/26/322a26b0-80de-fe3f-04b8-8d1beac10833/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "qq-read",
+      "appName": "QQ阅读",
+      "artistName": "Tencent Mobile Games",
+      "appStoreId": 487608658,
+      "appStoreUrl": "https://apps.apple.com/cn/app/qq%E9%98%85%E8%AF%BB/id487608658",
+      "icon": "/icons/apps/qq-read.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/c9/13/84c913b1-72fd-13e3-313b-c4df7ba88e4b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "id": "qqmusic",
       "appName": "QQ音乐 - 听我想听",
       "artistName": "Tencent Technology (Shenzhen) Company Limited",
@@ -380,6 +686,15 @@
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/2a/e3/af2ae370-1138-86f3-74a4-67e61ff2e9b9/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
+      "id": "sam",
+      "appName": "山姆会员商店",
+      "artistName": "沃尔玛(中国)投资有限公司",
+      "appStoreId": 818237113,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%B1%B1%E5%A7%86%E4%BC%9A%E5%91%98%E5%95%86%E5%BA%97/id818237113",
+      "icon": "/icons/apps/sam.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/40/f9/0740f98b-ef88-67e2-c544-236496813727/AppIcon-1x_U007emarketing-0-5-0-85-220-0.png/512x512bb.jpg"
+    },
+    {
       "id": "shanbay",
       "appName": "扇贝单词英语版-四六级背单词、考研单词必备",
       "artistName": "Nanjing Beiwan Information & Tech Ltd.",
@@ -389,6 +704,15 @@
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/2e/7c/532e7cbb-b7f9-7caf-1160-86e30ffaa98f/AppIconLiquid-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg"
     },
     {
+      "id": "shimo",
+      "appName": "石墨文档 - 在线文档协作编辑和表格制作",
+      "artistName": "ChuXin Tec Co., Ltd.",
+      "appStoreId": 1013727678,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E7%9F%B3%E5%A2%A8%E6%96%87%E6%A1%A3-%E5%9C%A8%E7%BA%BF%E6%96%87%E6%A1%A3%E5%8D%8F%E4%BD%9C%E7%BC%96%E8%BE%91%E5%92%8C%E8%A1%A8%E6%A0%BC%E5%88%B6%E4%BD%9C/id1013727678",
+      "icon": "/icons/apps/shimo.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/0d/f8/db0df8bb-00b1-b680-9d67-61bf41e1638e/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "id": "sohu-video",
       "appName": "搜狐视频关注流-美剧短剧漫剧直播",
       "artistName": "Fox Information Technology (Tianjin) Limited",
@@ -396,6 +720,24 @@
       "appStoreUrl": "https://apps.apple.com/cn/app/%E6%90%9C%E7%8B%90%E8%A7%86%E9%A2%91%E5%85%B3%E6%B3%A8%E6%B5%81-%E7%BE%8E%E5%89%A7%E7%9F%AD%E5%89%A7%E6%BC%AB%E5%89%A7%E7%9B%B4%E6%92%AD/id458587755",
       "icon": "/icons/apps/sohu-video.webp",
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/71/c0/1171c0a4-1c70-a59f-473f-812334e5c6ad/AppIcon-0-0-1x_U007emarketing-0-9-0-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "study163",
+      "appName": "网易云课堂 - 悄悄变强大",
+      "artistName": "Hangzhou Wangyi Critical Point Education Technology Co., Ltd.",
+      "appStoreId": 880452926,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E7%BD%91%E6%98%93%E4%BA%91%E8%AF%BE%E5%A0%82-%E6%82%84%E6%82%84%E5%8F%98%E5%BC%BA%E5%A4%A7/id880452926",
+      "icon": "/icons/apps/study163.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/d2/b4/06d2b4cf-4ec1-405f-df3a-5d41334d593a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "suning",
+      "appName": "苏宁易购",
+      "artistName": "Suning Commerce Group Co.,Ltd.",
+      "appStoreId": 424598114,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E8%8B%8F%E5%AE%81%E6%98%93%E8%B4%AD/id424598114",
+      "icon": "/icons/apps/suning.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/36/78/063678cd-70fa-ed08-5c4f-809059fd1ba1/AppIcon-1-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "id": "taobao-88vip",
@@ -416,6 +758,15 @@
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/17/d9/b617d923-a7e8-b0d1-e56f-06e1e5d94400/AppIcon-0-0-1x_U007epad-0-11-0-0-sRGB-GLES2_U002c0-85-220.png/512x512bb.jpg"
     },
     {
+      "id": "tencent-meeting",
+      "appName": "腾讯会议-多人实时视频会议软件",
+      "artistName": "Tencent Technology (Shanghai) Company Limited",
+      "appStoreId": 1484048379,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E8%85%BE%E8%AE%AF%E4%BC%9A%E8%AE%AE-%E5%A4%9A%E4%BA%BA%E5%AE%9E%E6%97%B6%E8%A7%86%E9%A2%91%E4%BC%9A%E8%AE%AE%E8%BD%AF%E4%BB%B6/id1484048379",
+      "icon": "/icons/apps/tencent-meeting.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/ee/5b/adee5b6e-755a-83be-2a58-fe0877852894/AppIcon-Release-0-0-1x_U007epad-0-9-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "id": "tencent-sports",
       "appName": "腾讯体育",
       "artistName": "Tencent Technology (Beijing) Company Limited",
@@ -434,6 +785,24 @@
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/dd/a9/f6dda9c4-be4e-18db-b9b8-f3b4833dc034/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
+      "id": "tianyi-cloud",
+      "appName": "天翼云盘-家庭云•相册共享•云回看",
+      "artistName": "天翼数字生活科技有限公司",
+      "appStoreId": 507944293,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%A4%A9%E7%BF%BC%E4%BA%91%E7%9B%98-%E5%AE%B6%E5%BA%AD%E4%BA%91-%E7%9B%B8%E5%86%8C%E5%85%B1%E4%BA%AB-%E4%BA%91%E5%9B%9E%E7%9C%8B/id507944293",
+      "icon": "/icons/apps/tianyi-cloud.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/9f/2d/9f9f2da8-723b-02c9-8bf6-92d01d9e9d8f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "ticktick",
+      "appName": "滴答清单: 任务打卡日历番茄钟和时间管理提醒事项",
+      "artistName": "Appest Limited",
+      "appStoreId": 626144601,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E6%BB%B4%E7%AD%94%E6%B8%85%E5%8D%95-%E4%BB%BB%E5%8A%A1%E6%89%93%E5%8D%A1%E6%97%A5%E5%8E%86%E7%95%AA%E8%8C%84%E9%92%9F%E5%92%8C%E6%97%B6%E9%97%B4%E7%AE%A1%E7%90%86%E6%8F%90%E9%86%92%E4%BA%8B%E9%A1%B9/id626144601",
+      "icon": "/icons/apps/ticktick.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/b3/8b/7eb38b09-24c2-c4df-99cc-5f9f0b3c28e0/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "id": "tongcheng",
       "appName": "同程旅行-订酒店机票火车票,低价打车",
       "artistName": "Tongcheng Network Technology Co., Ltd.",
@@ -444,12 +813,12 @@
     },
     {
       "id": "tongyi",
-      "appName": "通义听悟 - AI录音笔·实时录音转文字·语音备忘录",
-      "artistName": "Minutes AI LLC",
-      "appStoreId": 6812650624,
-      "appStoreUrl": "https://apps.apple.com/cn/app/%E9%80%9A%E4%B9%89%E5%90%AC%E6%82%9F-ai%E5%BD%95%E9%9F%B3%E7%AC%94-%E5%AE%9E%E6%97%B6%E5%BD%95%E9%9F%B3%E8%BD%AC%E6%96%87%E5%AD%97-%E8%AF%AD%E9%9F%B3%E5%A4%87%E5%BF%98%E5%BD%95/id6812650624",
+      "appName": "千问 - 阿里AI助手",
+      "artistName": "Shanghai Zhixin Puhui Technology Co., Ltd.",
+      "appStoreId": 6466733523,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%8D%83%E9%97%AE-%E9%98%BF%E9%87%8Cai%E5%8A%A9%E6%89%8B/id6466733523",
       "icon": "/icons/apps/tongyi.webp",
-      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/67/8d/cd678d56-b5ed-9565-e153-7fa3bd0eb978/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/d8/60/f0d86095-96ab-fc37-15b9-afa91196b6a5/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "id": "vipshop",
@@ -468,6 +837,15 @@
       "appStoreUrl": "https://apps.apple.com/cn/app/%E5%BE%AE%E5%8D%9A/id350962117",
       "icon": "/icons/apps/weibo.webp",
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/cc/87/b1cc8729-e21e-773f-f3b1-18697972c3b0/WeiboAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "weiyun",
+      "appName": "腾讯微云-智能网盘",
+      "artistName": "Tencent Technology (Shanghai) Company Limited",
+      "appStoreId": 522700349,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E8%85%BE%E8%AE%AF%E5%BE%AE%E4%BA%91-%E6%99%BA%E8%83%BD%E7%BD%91%E7%9B%98/id522700349",
+      "icon": "/icons/apps/weiyun.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/aa/71/7eaa71a5-57a3-aacb-4fe2-3ac601bd11bf/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "id": "wenxin",
@@ -497,6 +875,15 @@
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/02/53/270253ee-3ad5-4c97-0eda-375f7aedd5ef/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-0-85-220.png/512x512bb.jpg"
     },
     {
+      "id": "xiaoxiang",
+      "appName": "小象超市",
+      "artistName": "Beijing Baobao Eat Better Food and Dining Management Co., Ltd.",
+      "appStoreId": 1444411068,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%B0%8F%E8%B1%A1%E8%B6%85%E5%B8%82/id1444411068",
+      "icon": "/icons/apps/xiaoxiang.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/08/b9/7208b9b5-c61e-59a5-3c2a-7322fe906478/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "id": "ximalaya",
       "appName": "喜马拉雅「听书社区」电台有声小说相声评书",
       "artistName": "Xi Da (Shanghai) Network Technology Co., Ltd.",
@@ -524,6 +911,15 @@
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2c/8b/98/2c8b980c-d5d4-80d4-5121-525f90a9cf8b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
+      "id": "xunfei-tingjian",
+      "appName": "讯飞听见-AI录音转文字实时翻译",
+      "artistName": "安徽听见科技有限公司",
+      "appStoreId": 1269000865,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E8%AE%AF%E9%A3%9E%E5%90%AC%E8%A7%81-ai%E5%BD%95%E9%9F%B3%E8%BD%AC%E6%96%87%E5%AD%97%E5%AE%9E%E6%97%B6%E7%BF%BB%E8%AF%91/id1269000865",
+      "icon": "/icons/apps/xunfei-tingjian.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c6/58/8b/c6588bd7-0308-60f7-010f-6ba415c78b4a/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "id": "xunlei",
       "appName": "迅雷-高速传输,网盘,4K原画",
       "artistName": "深圳市迅雷网络技术有限公司",
@@ -531,6 +927,33 @@
       "appStoreUrl": "https://apps.apple.com/cn/app/%E8%BF%85%E9%9B%B7-%E9%AB%98%E9%80%9F%E4%BC%A0%E8%BE%93-%E7%BD%91%E7%9B%98-4k%E5%8E%9F%E7%94%BB/id1503466530",
       "icon": "/icons/apps/xunlei.webp",
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/37/66/50376622-f49c-ec32-2eb2-16d7f6f89ecc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "yangshipin",
+      "appName": "央视频",
+      "artistName": "Yangshipin",
+      "appStoreId": 1479814602,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%A4%AE%E8%A7%86%E9%A2%91/id1479814602",
+      "icon": "/icons/apps/yangshipin.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/9e/5c/9b9e5c29-ca7b-0dda-6168-605b83c4d797/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "yanxuan",
+      "appName": "网易严选 - 严选好物，用心生活",
+      "artistName": "网易自营电商",
+      "appStoreId": 1065178761,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E7%BD%91%E6%98%93%E4%B8%A5%E9%80%89-%E4%B8%A5%E9%80%89%E5%A5%BD%E7%89%A9-%E7%94%A8%E5%BF%83%E7%94%9F%E6%B4%BB/id1065178761",
+      "icon": "/icons/apps/yanxuan.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/ff/5c/f3ff5c92-ee24-67bd-b4a1-e7a201c82e72/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "yinxiang",
+      "appName": "印象笔记-AI知识库,多端同步,会议录音,清单导图,全域剪藏",
+      "artistName": "北京印象笔记科技有限公司",
+      "appStoreId": 1356054761,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E5%8D%B0%E8%B1%A1%E7%AC%94%E8%AE%B0-ai%E7%9F%A5%E8%AF%86%E5%BA%93-%E5%A4%9A%E7%AB%AF%E5%90%8C%E6%AD%A5-%E4%BC%9A%E8%AE%AE%E5%BD%95%E9%9F%B3-%E6%B8%85%E5%8D%95%E5%AF%BC%E5%9B%BE-%E5%85%A8%E5%9F%9F%E5%89%AA%E8%97%8F/id1356054761",
+      "icon": "/icons/apps/yinxiang.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bb/4b/0e/bb4b0e03-8140-1e14-8205-a2b5218f7d30/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "id": "youdao",
@@ -560,6 +983,15 @@
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/92/c4/8b/92c48b71-2917-bcfd-4065-ea3335cb7903/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
+      "id": "zhangyue",
+      "appName": "掌阅 - 引领品质阅读",
+      "artistName": "IReader Technology Co., Ltd.",
+      "appStoreId": 463150061,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E6%8E%8C%E9%98%85-%E5%BC%95%E9%A2%86%E5%93%81%E8%B4%A8%E9%98%85%E8%AF%BB/id463150061",
+      "icon": "/icons/apps/zhangyue.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/55/59/5c55592b-e4cd-ea95-8e72-41f722d47a7b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "id": "zhihu",
       "appName": "知乎",
       "artistName": "Beijing Zhizhetianxia Technology Co., Ltd.",
@@ -567,6 +999,15 @@
       "appStoreUrl": "https://apps.apple.com/cn/app/%E7%9F%A5%E4%B9%8E/id432274380",
       "icon": "/icons/apps/zhihu.webp",
       "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/14/06/0714065f-9380-dc39-6978-f8f12e9b6c63/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": "zuoyebang",
+      "appName": "作业帮-原题精讲 教材同步学",
+      "artistName": "Guangzhou Polar Future Culture Technology Co., Ltd",
+      "appStoreId": 803781859,
+      "appStoreUrl": "https://apps.apple.com/cn/app/%E4%BD%9C%E4%B8%9A%E5%B8%AE-%E5%8E%9F%E9%A2%98%E7%B2%BE%E8%AE%B2-%E6%95%99%E6%9D%90%E5%90%8C%E6%AD%A5%E5%AD%A6/id803781859",
+      "icon": "/icons/apps/zuoyebang.webp",
+      "iconSource": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fd/94/af/fd94afef-6c2f-cf56-f965-f733e59a2693/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
     }
   ]
 }

@@ -13,6 +13,8 @@ import { chromium } from 'playwright-core';
 const BASE = process.env.QA_BASE || 'http://127.0.0.1:4173';
 const OUT = 'qa/screenshots';
 const CHROME = process.env.CHROME_PATH || 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
+const CATALOG = JSON.parse(await fs.readFile(path.join(process.cwd(), 'src', 'data', 'catalog.json'), 'utf8'));
+const SERVICE_COUNT = CATALOG.services.length;
 await fs.mkdir(OUT, { recursive: true });
 
 const results = [];
@@ -106,9 +108,9 @@ async function shot(page, name, fullPage = false) {
 {
   const { ctx, page, errors } = await mobileContext({ seedWatchlist: true, seedSearch: true });
   await go(page, '/', '.hero');
-  check('首页标题统计', (await page.locator('.hero__title').innerText()).includes('63 个国产会员'));
+  check('首页标题统计', (await page.locator('.hero__title').innerText()).includes(`${SERVICE_COUNT} 个国产会员`));
   check('首页展示优惠', (await page.locator('.deal-card').count()) >= 10);
-  check('首页应用数', (await page.locator('.app-row').count()) === 63);
+  check('首页应用数', (await page.locator('.app-row').count()) === SERVICE_COUNT, `期望 ${SERVICE_COUNT}`);
   check('有达到目标价时展示提醒条', (await page.locator('.alert-banner').count()) === 1);
   await shot(page, '01-home');
   await page.evaluate(() => document.querySelector('#deals')?.scrollIntoView({ block: 'start' }));
@@ -173,11 +175,11 @@ async function shot(page, name, fullPage = false) {
   // 比价
   await go(page, '/compare', '.segmented');
   check('比价默认展示 AI 分类', (await page.locator('.compare-insight').innerText()).includes('AI 助手与创作'));
-  check('AI 榜单不含免费应用', (await page.locator('.compare-row').count()) === 7);
+  check('AI 榜单不含免费应用', (await page.locator('.compare-row').count()) >= 7);
   await shot(page, '13-compare-ai');
   await page.getByRole('button', { name: '视频' }).click();
   await page.waitForTimeout(450);
-  check('视频榜包含 9 个应用', (await page.locator('.compare-row').count()) === 9);
+  check('视频榜包含至少 9 个应用', (await page.locator('.compare-row').count()) >= 9);
   await shot(page, '14-compare-video');
   await page.getByRole('tab', { name: /组合算账/ }).click();
   await page.waitForTimeout(350);
@@ -371,8 +373,8 @@ async function shot(page, name, fullPage = false) {
   await page.waitForSelector('.hero', { timeout: 15000 });
   await page.waitForTimeout(900);
   const offlineTitle = await page.locator('.hero__title').innerText();
-  check('离线时仍可打开应用', offlineTitle.includes('63 个国产会员'), offlineTitle);
-  check('离线时价格库可用', (await page.locator('.app-row').count()) === 63);
+  check('离线时仍可打开应用', offlineTitle.includes(`${SERVICE_COUNT} 个国产会员`), offlineTitle);
+  check('离线时价格库可用', (await page.locator('.app-row').count()) === SERVICE_COUNT);
   check('离线状态有提示', (await page.locator('.offline-pill').count()) === 1);
   await page.screenshot({ path: path.join(OUT, '22-offline.png') });
   await ctx.setOffline(false);

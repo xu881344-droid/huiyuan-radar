@@ -51,6 +51,9 @@ export function MePage() {
     watchlist,
     refreshing,
     isOffline,
+    liveMode,
+    liveServer,
+    lastLiveSyncAt,
     refreshCatalog,
     openTargetSheet,
     installEvent,
@@ -70,6 +73,7 @@ export function MePage() {
   const annualTotal = items.reduce((sum, item) => sum + item.annualized, 0);
   const maxCategory = Math.max(1, ...Object.values(stats.categories).map((entry) => entry.apps));
   const activeKinds = KIND_ORDER.filter((kind) => stats.kinds[kind].plans > 0);
+  const liveCoverage = catalog?.meta.liveCoverage;
 
   const handleRefresh = () => {
     void refreshCatalog({ silent: false });
@@ -101,7 +105,7 @@ export function MePage() {
           <h1 className="page-title">我的</h1>
           <p className="page-subtitle">价格观察台、提醒与数据说明</p>
         </div>
-        <span className="version-chip">V0.1</span>
+        <span className="version-chip">V0.2</span>
       </div>
 
       <section className="profile-card" aria-label="我的价格观察">
@@ -214,6 +218,8 @@ export function MePage() {
             </h2>
             <p className="section-sub">
               最近更新 {formatMonthDayTime(catalog?.meta.updatedAt)}
+              {catalog?.meta.liveUpdatedAt ? ' · 自动核验' : ''}
+              {liveServer ? ` · 每 ${liveServer.intervalMinutes ?? 30} 分钟自动检查` : ''}
               {isOffline ? ' · 离线缓存' : ''}
             </p>
           </div>
@@ -247,6 +253,30 @@ export function MePage() {
               <span>订阅类型</span>
             </div>
           </div>
+
+          {liveCoverage ? (
+            <div className="coverage-live">
+              <p>
+                <strong>App Store 渠道自动核验：</strong>
+                {liveCoverage.appStoreMatchedPlans ?? 0}/{liveCoverage.appStoreEligiblePlans ?? 0} 个方案
+                {liveCoverage.appStoreChangedPlans ? `（最近变更 ${liveCoverage.appStoreChangedPlans} 个）` : ''}；
+                {liveCoverage.manuallyReviewedPlans ?? 0} 个官网/活动价方案由人工复核。
+              </p>
+              <p>
+                {liveServer
+                  ? `实时服务已连接（${liveMode === 'sse' ? 'SSE 即时同步' : '轮询同步'}）${
+                      liveServer.nextRefreshAt ? `，下次自动检查 ${formatMonthDayTime(liveServer.nextRefreshAt)}` : ''
+                    }。`
+                  : '当前为静态数据源；连接实时服务或部署 live-server 后可自动核验。'}
+                {lastLiveSyncAt ? ` 客户端最近同步 ${formatMonthDayTime(lastLiveSyncAt)}。` : ''}
+              </p>
+            </div>
+          ) : (
+            <p className="coverage-hint">
+              当前为人工核验基线；连接实时服务后会自动核验 App Store 渠道价格。
+              {liveServer ? ' 实时服务已连接，等待首次自动核验。' : ''}
+            </p>
+          )}
 
           <div className="coverage-block">
             <div className="coverage-block__title">分类覆盖</div>
@@ -349,7 +379,7 @@ export function MePage() {
       <footer className="me-footer">
         <BrandMark link={false} size={26} />
         <p className="me-footer__tag">国产应用会员价格与关注清单</p>
-        <p className="me-footer__meta">V0.1 · 价格库 {stats.apps} 个应用 / {stats.plans} 个方案</p>
+        <p className="me-footer__meta">V0.2 · 价格库 {stats.apps} 个应用 / {stats.plans} 个方案</p>
         <p className="me-footer__legal">
           应用名称与图标来自各官方渠道及公开 App Store 信息，版权归各自开发者所有。本应用仅用于价格信息展示，不构成购买建议。
         </p>
@@ -420,10 +450,16 @@ export function MePage() {
           <div className="notes__block">
             <h3>更新方式与实时性</h3>
             <p>
-              当前版本是人工核验的价格快照：打开应用、回到前台或手动点击「刷新价格库」时会重新拉取价格数据。关注后本地会自动记录价格快照，并在清单里显示「较关注时」的涨跌与到价状态。
+              当前版本采用<strong>「自动核验 + 人工复核」</strong>：App Store 渠道方案由本地实时服务定时向中国区 App Store 官方内购接口核验（默认每 30 分钟），客户端通过 SSE 或轮询自动同步；打开应用、回到前台或手动点击「刷新价格库」也会立即拉取。
+              {liveServer
+                ? ` 当前实时服务已连接（${liveMode === 'sse' ? 'SSE 即时同步' : '轮询同步'}），每 ${liveServer.intervalMinutes ?? 30} 分钟自动检查。`
+                : ' 当前为静态数据源；连接实时服务或部署 live-server 后可自动核验。'}
+              {liveCoverage
+                ? ` 最近自动核验覆盖：App Store 渠道 ${liveCoverage.appStoreMatchedPlans ?? 0}/${liveCoverage.appStoreEligiblePlans ?? 0} 个方案。`
+                : ''}
             </p>
             <p>
-              真正的定时抓取、全自动比价与系统级推送需要服务端支持，计划在下一版接入；当前提醒仅在应用内生效，应用关闭时不会弹出系统通知。
+              官网活动价、学生/联合/首月优惠等需要登录或人工确认的价格仍由人工复核，可能略有滞后；每个应用的详情页都标注来源与最后核验日期。系统级推送尚未接入：当前到价提醒仅在应用内生效，应用关闭时不会弹出系统通知。关注后本地会自动记录价格快照，并在清单里显示「较关注时」的涨跌与到价状态。
             </p>
           </div>
           <div className="notes__block">

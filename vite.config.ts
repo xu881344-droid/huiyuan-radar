@@ -43,8 +43,8 @@ export default defineConfig(({ mode }) => {
           display: 'standalone',
           display_override: ['standalone', 'minimal-ui'],
           orientation: 'portrait',
-          theme_color: '#F4F4F0',
-          background_color: '#F4F4F0',
+          theme_color: '#EEF7FF',
+          background_color: '#EEF7FF',
           categories: ['shopping', 'finance', 'utilities'],
           prefer_related_applications: false,
           icons: [

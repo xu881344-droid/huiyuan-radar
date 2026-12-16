@@ -11,7 +11,8 @@
 
 > 免责：本文是产品与上架调研，不构成法律意见。备案、税务、经营性资质与广告/返佣合规，建议在商业化前由属地通信管理局、接入商或专业律师确认。
 
-> **成稿后更新（2026-12-15 23:30 / 12-16 更新）**：仓库随后已补齐 `ios/` Capacitor 工程（仅 iPhone、iOS 16+、版本 0.1.0）、自有 AppIcon/Splash、App Store 1024 图标、6.9"/6.7"/6.5" 安全版截图与带营销标题截图、法务页面模板与配置、安全检查脚本；A2 中“当前没有 ios/ 工程”的描述已过时，以 [IOS_BUILD.md](./IOS_BUILD.md) 与 [APP_STORE_CN_ACTION_PLAN.md](./APP_STORE_CN_ACTION_PLAN.md) 为准。安全模式已构建并被同步进 iOS 工程（无第三方图标/外链/Service Worker）；普通预览包保留官方图标与外链。Android 已产出 debug/release 测试 APK（均为 debug 签名，未真机验证）。  
+> **成稿后更新（2026-12-15 23:30 / 12-16 更新）**：仓库随后已补齐 `ios/` Capacitor 工程（仅 iPhone、iOS 16+、版本 0.1.0 → 现 0.2.0 Build 2）、自有 AppIcon/Splash、App Store 1024 图标、6.9"/6.7"/6.5" 安全版截图与带营销标题截图、法务页面模板与配置、安全检查脚本；A2 中“当前没有 ios/ 工程”的描述已过时，以 [IOS_BUILD.md](./IOS_BUILD.md) 与 [APP_STORE_CN_ACTION_PLAN.md](./APP_STORE_CN_ACTION_PLAN.md) 为准。安全模式已构建并被同步进 iOS 工程（无第三方图标/外链/Service Worker）；普通预览包保留官方图标与外链。Android 已产出 debug/release 测试 APK（均为 debug 签名，未真机验证）。  
+> **V0.2 更新（2026-12-16 晚）**：应用扩充至 **109 个 / 584 个方案**，全站改为**天蓝色**主题并重做图标/启动图/截图；新增 `scripts/live-server.mjs` + `scripts/refresh-prices.mjs` 自动核验 App Store 渠道价格（客户端 SSE/轮询自动同步）；iOS/Android 版本号升至 **0.2.0**。本文中 63/342、0.1.0、未做实时更新等现状描述以 [README](../README.md) 与 [LIVE_UPDATE.md](./LIVE_UPDATE.md) 为准；核心调研结论（APP 备案、审核风险、主体建议、竞品）仍适用。
 > 另：`MePage` 已补上备案号链接 `https://beian.miit.gov.cn/`，备案/隐私/支持信息改由 `legal.config.json` 统一注入；正文中关于 `VITE_ICP_NUMBER`、无备案链接、缺 iOS 工程的仓库现状描述均以本更新与上述文档为准。
 
 ---
