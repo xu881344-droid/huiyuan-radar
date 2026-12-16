@@ -128,6 +128,7 @@ scripts/live-server.mjs（默认 0.0.0.0:4173）
 - **人工复核**：官网活动价、学生/联合/首月优惠、以及官方未通过 App Store 内购售卖的价格（京东PLUS、88VIP、美团、携程、山姆、肯德基等大量生活类会员）无法用 App Store 接口自动核验，仍由人工复核；**不会用 App Store 价格覆盖官网活动价**。
 - **未匹配保护**：同一档位多 SKU、渠道价与官网价不一致、非中国区方案、接口失败时保留旧数据并记入 `unmatchedPlans` / `failedApps` / `skippedPlans`，不使用错误价格覆盖。
 - **桌面默认**：桌面快捷方式启动 `scripts/live-server.mjs`；打开即自动刷新，之后每 30 分钟检查，页面自动更新。普通静态预览 `pnpm serve` 只提供打包时的价格库。
+- **失败重试与超时**：单次全量自动刷新子进程超时默认 1800 秒（81 个应用通常 9–12 分钟，受 App Store 429 退避影响）；刷新失败/超时后 10 分钟自动重试一次，成功则恢复每 30 分钟。`--refresh-timeout=<秒>` 可覆盖。
 - **手机 / App Store 实时更新**：需要把 `scripts/live-server.mjs` 部署到公网 HTTPS（如境内云服务器），构建 APK/iOS 时设置 `VITE_CATALOG_URL=https://你的域名/data/catalog.json`；客户端轮询走远程价格库，`/api/health`、`/api/events` 走同源 `/api/*`；未部署 API 时自动回退为轮询。**当前本地环境未部署公网服务**，所以 Android APK 内置的是构建时快照（联网后仍会按远程 URL 检查，如果构建时设置了该变量）。
 - **系统推送**：尚未接入 APNs/FCM；到价提醒仅在应用内生效（打开/回到前台/价格库更新时检查）。
 - **隐私**：自动核验服务会记录标准访问日志（IP、时间、UA、请求路径），用于安全与故障排查，保留不超过 30 天，不用于广告/画像/追踪；详见 [隐私政策](docs/legal/privacy-policy.md)。

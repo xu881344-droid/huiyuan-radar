@@ -70,7 +70,7 @@ if (HELP) {
   --no-startup-refresh       仅禁用启动时的立即刷新，保留定时刷新
   --token=<secret>           POST /api/refresh 所需 token（环境变量 REFRESH_TOKEN）；未设置时仅本机回环地址可调用
   --api-base=<url>           传给 refresh-prices 的 App Store API 前缀（测试/代理用）
-  --refresh-timeout=<sec>    单次刷新子进程超时，默认 600 秒
+  --refresh-timeout=<sec>    单次刷新子进程超时，默认 1800 秒（全量 81 个应用通常 9–12 分钟）
   --quiet                    减少日志
   -h, --help                 显示帮助`);
   process.exit(0);
@@ -87,7 +87,8 @@ const LIVE_STATE = path.join(DATA_DIR, 'live-state.json');
 const AUTO_REFRESH = !hasFlag(argv, 'no-refresh') && process.env.REFRESH_DISABLED !== '1';
 const STARTUP_REFRESH = AUTO_REFRESH && !hasFlag(argv, 'no-startup-refresh');
 const REFRESH_INTERVAL_MINUTES = Math.max(0.01, Number(argValue(argv, 'refresh-interval') || process.env.REFRESH_INTERVAL_MINUTES || 30) || 30);
-const REFRESH_TIMEOUT_MS = Math.max(10_000, Number(argValue(argv, 'refresh-timeout') || 600) * 1000 || 600_000);
+// 全量刷新 81 个 App Store 应用通常需要 9–12 分钟（受 429 退避影响）；600 秒过紧会把完整刷新误杀。
+const REFRESH_TIMEOUT_MS = Math.max(10_000, Number(argValue(argv, 'refresh-timeout') || process.env.REFRESH_TIMEOUT_SECONDS || 1800) * 1000 || 1_800_000);
 const TOKEN = argValue(argv, 'token') || process.env.REFRESH_TOKEN || '';
 const API_BASE = argValue(argv, 'api-base') || process.env.APPSTORE_API_BASE || '';
 const AUTO_APP = argValue(argv, 'auto-app') || process.env.REFRESH_APPS || '';
@@ -641,7 +642,13 @@ async function performRefresh(opts = {}) {
     return await task;
   } finally {
     runtime.current = null;
-    if (AUTO_REFRESH && !opts.dryRun) scheduleAutoRefresh(REFRESH_INTERVAL_MINUTES * 60_000);
+    if (AUTO_REFRESH && !opts.dryRun) {
+      // 成功后按正常间隔；失败（超时/限流/子进程异常）时最多 10 分钟重试，避免整轮失败后长时间停在旧数据。
+      const failed = runtime.lastResult && runtime.lastResult.ok === false;
+      const waitMinutes = failed ? Math.min(REFRESH_INTERVAL_MINUTES, 10) : REFRESH_INTERVAL_MINUTES;
+      scheduleAutoRefresh(waitMinutes * 60_000);
+      if (failed) log(`自动刷新失败，${waitMinutes} 分钟后重试`);
+    }
   }
 }
 
