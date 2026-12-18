@@ -14,6 +14,8 @@
 - Android 0.3.0（versionCode 3）debug/release 测试包；iOS 工程 0.3.0 Build 3（未构建/未上架）。
 - QA：78/78、qa:live 85/85、qa:appstore 46/46；Android 校验 0 失败。
 - **GitHub 开源发布**：公开仓库、MIT License、GitHub Pages 静态演示、Releases（APK/Web 包）、重写公开 README、安全/贡献/Issue 模板、CI 与 Pages 自动部署工作流。
+- **应用图标更新（2026-12-18 晚）**：更换为「王冠雷达」图标；`scripts/build-app-icons.mjs` 改为从 `app-store-assets/AppIcon-source.png` 生成 PWA/favicon/ICO/App Store 图标；Android、iOS、Splash、三套截图、APK 与 Web 包同步重建。
+- **GitHub 原生自动更新**：新增 `Refresh prices & deploy Pages` 工作流（手动 + 每天北京时间 03:17），全量核验后提交 `catalog.json` 并部署 Pages；说明见 [docs/GITHUB_AUTOMATION.md](docs/GITHUB_AUTOMATION.md)。
 - 新增覆盖与缺口文档：[docs/COVERAGE_AND_GAPS.md](docs/COVERAGE_AND_GAPS.md)、[docs/LIVE_UPDATE.md](docs/LIVE_UPDATE.md)、[docs/RELEASE_V0.3.0.md](docs/RELEASE_V0.3.0.md)。
 
 ## V0.2.0 — 2026-12-16

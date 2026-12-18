@@ -64,9 +64,9 @@ Download from **[Releases](https://github.com/xu881344-droid/huiyuan-radar/relea
 
 | File | Size | Notes |
 |---|---|---|
-| `huiyuan-radar-0.3.0-debug.apk` | 9.26 MB | Recommended test build; no R8 |
-| `huiyuan-radar-0.3.0-release.apk` | 5.67 MB | Smaller R8 build |
-| `huiyuan-radar-0.3.0-web.zip` | 2.09 MB | Static web bundle (`dist/`) for self-hosting |
+| `huiyuan-radar-0.3.0-debug.apk` | 10.41 MB | Recommended test build; no R8 |
+| `huiyuan-radar-0.3.0-release.apk` | 6.48 MB | Smaller R8 build |
+| `huiyuan-radar-0.3.0-web.zip` | 2.47 MB | Static web bundle (`dist/`) for self-hosting |
 
 - Package `com.huiyuan.radar`; Android 8.0+ (minSdk 26) / targetSdk 37; versionName `0.3.0` / versionCode `3`.
 - Both APKs are **debug-signed test builds** — not for store submission; install only one per device.

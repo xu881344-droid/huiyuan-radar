@@ -78,9 +78,9 @@
 
 | 文件 | 大小 | 说明 |
 |---|---|---|
-| `huiyuan-radar-0.3.0-debug.apk` | 9.26 MB | **首选测试包**；未开 R8，行为最接近 PWA |
-| `huiyuan-radar-0.3.0-release.apk` | 5.67 MB | R8 精简版，体积更小 |
-| `huiyuan-radar-0.3.0-web.zip` | 2.09 MB | 静态 Web 包（`dist/`），解压后任意静态服务器/对象存储即可托管 |
+| `huiyuan-radar-0.3.0-debug.apk` | 10.41 MB | **首选测试包**；未开 R8，行为最接近 PWA |
+| `huiyuan-radar-0.3.0-release.apk` | 6.48 MB | R8 精简版，体积更小 |
+| `huiyuan-radar-0.3.0-web.zip` | 2.47 MB | 静态 Web 包（`dist/`），解压后任意静态服务器/对象存储即可托管 |
 
 - 包名 `com.huiyuan.radar`；`minSdk 26`（Android 8.0+）/ `targetSdk 37`；versionName `0.3.0` / versionCode `3`。
 - 两个 APK 都是 **debug 签名**（测试包，**不能上架应用商店**），同一台手机只装一个即可。
@@ -178,7 +178,7 @@ scripts/            merge / refresh-prices / live-server / qa* / assets / androi
 research/           调研 JSON、notes、SCHEMA 与批次 brief
 public/             PWA 图标、应用图标、法务页面模板、favicon
 android/ ios/       Capacitor 原生工程
-app-store-assets/   原创图标、安全版/带标题截图（README 截图来自安全品牌模式）
+app-store-assets/   原创图标（AppIcon-source.png 源图 + AppIcon-1024.png）、安全版/带标题截图
 docs/               覆盖与缺口、实时更新、上架资料、法务模板、iOS 构建等
 release/            SHA256SUMS 与打包说明（APK 在 GitHub Releases）
 ```
@@ -196,6 +196,7 @@ pnpm android:build   # 需 JDK 21 + Android SDK；可先跑 scripts/android-setu
 ```
 
 - 数据流水线：`research/*.json` → `pnpm merge:data` → `scripts/sync-data.mjs` → `public/data/catalog.json`；新增应用后运行 `node scripts/fetch-app-icons.mjs` 抓图标/写 `app-meta.json`。
+- 更换应用图标：替换 `app-store-assets/AppIcon-source.png`（1024×1024 正方形），再运行 `node scripts/build-app-icons.mjs` → `node scripts/android-assets.mjs` → `node scripts/build-ios-assets.mjs`；随后重建截图/APK/Web 包。
 - 研究规范：[research/SCHEMA.md](research/SCHEMA.md)、[research/extra3-BRIEF.md](research/extra3-BRIEF.md)。
 - 验收细节与截图：`qa/screenshots/`（本地生成，不入库）、`app-store-assets/screenshots*/`。
 - 构建/打包说明：[release/README.md](release/README.md)、[docs/IOS_BUILD.md](docs/IOS_BUILD.md)。

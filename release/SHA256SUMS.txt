@@ -1,13 +1,17 @@
-# 会员雷达 V0.3 · 2026-12-18 18:30 (UTC+8)
+# 会员雷达 V0.3.0 · 图标更新版 · 2026-12-18 20:00 (UTC+8)
 # 校验：Get-FileHash <file> -Algorithm SHA256 或 sha256sum -c
-3df18de31cdb5f985017f14fd84f7a218a88cb33ce34144acf1618134e2f2c1d  release/huiyuan-radar-0.3.0-debug.apk
-b317a69cfdbc70243789f7d33dfde5756b3126a2595c78698dbc3a02252448da  release/huiyuan-radar-0.3.0-release.apk
+7db21682aefa7dffeed3a8b1911a681aa33527a32635717364539c8732ec345e  release/huiyuan-radar-0.3.0-debug.apk
+1863ef0b443c6b1d621ccfed08bf31fb065b167f000e8b36758fc3b05d74a80a  release/huiyuan-radar-0.3.0-release.apk
+9c710ea2e5d663511358fd4f646269713cab56b048bfae04fb5537864dbc27a2  release/huiyuan-radar-0.3.0-web.zip
 cffd3f8cab10e57209bf735ad6e982aeda654b5dc538761debc7aaa439b5263f  dist/index.html
 6dc2354b1527ee6fa678e2f06a3572508fd543f680a2e3e5515babe2480d127b  dist/assets/index-DU5oGeu3.js
 04d6b65c13a2b148f239697b75f6d013b9bd276b7056234a0e46a6bc7cce58c0  dist/assets/index-B8tDwNCN.css
 a596726b2a195cc1a6263db40c2b708ece50110df4e0587a063d686672a9da0b  dist/data/catalog.json
-17f54f84f09bcfc09bc99535a0ab76846cda5d36c935c2677a9fe200d9941283  public/icons/icon-512.png
-01d1259e4c8f9932880728a78333995e52b03b1e7da9664e1c0f89571d390db4  public/icons/icon-maskable-512.png
-d27575d5ba145e1dce978eede620c6d40a7fad193e4c7207f47246582382fb93  app-store-assets/AppIcon-1024.png
+b8b25e36d4adb920e82a1dcd8ed2fd50987bdd9b302d0f33cc943c3c859b26a4  app-store-assets/AppIcon-source.png
+c4548bdd37554ae2fcc9770e0fa321b821804335a1b642adf13dd4841bb182da  app-store-assets/AppIcon-1024.png
+8ca680eea3b247c90918786a03c66309d3d8cac868d3a704eff012c930645bbe  public/icons/icon-512.png
+a7a95fcdcd7d1d02029c578e83853ad8f9920eed84f48f5366e5f3a3cf43913b  public/icons/icon-maskable-512.png
+d68c5a6444a4275fdecc0126cc4018e53288cedbf129f5ac54b3a43d9f50297a  public/icons/icon-192.png
+30ae0625e9c5a99ff5e733a77c5d85614647c3c5c6b17f7ae0fd21b37583174e  public/icons/app-icon.ico
+9720615e70bc0915f2c4d1b52f92b09cf83480cac519a12cdc5ce0b7977d15f0  public/icons/apple-touch-icon.png
 d91aef51f70e70e213396ea044e23232a3edd131ba8c31261d93d6581193b751  capacitor.config.ts
-b93b4d0e4d16a65c67601ebdd2fe7fd824d239a1183bb0e44f8dea87bd1feef3  release/huiyuan-radar-0.3.0-web.zip

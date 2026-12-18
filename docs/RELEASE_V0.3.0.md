@@ -7,9 +7,9 @@
 
 | 文件 | 大小 | 说明 |
 |---|---|---|
-| `huiyuan-radar-0.3.0-debug.apk` | 9.26 MB | Android 测试包（首选）；未开 R8，最接近 PWA 行为 |
-| `huiyuan-radar-0.3.0-release.apk` | 5.67 MB | Android R8 精简版；体积更小 |
-| `huiyuan-radar-0.3.0-web.zip` | 2.09 MB | 静态 Web 包（`dist/`）；解压到任意静态服务器/对象存储即可使用 |
+| `huiyuan-radar-0.3.0-debug.apk` | 10.41 MB | Android 测试包（首选）；未开 R8，最接近 PWA 行为 |
+| `huiyuan-radar-0.3.0-release.apk` | 6.48 MB | Android R8 精简版；体积更小 |
+| `huiyuan-radar-0.3.0-web.zip` | 2.47 MB | 静态 Web 包（`dist/`）；解压到任意静态服务器/对象存储即可使用 |
 | `SHA256SUMS.txt` | — | 关键文件 SHA-256 校验值 |
 
 - 两个 APK 均为 **debug 签名测试包**，不可上架应用商店；同包名 `com.huiyuan.radar`，同一台手机只装一个。
@@ -19,6 +19,7 @@
 
 ## 本版内容
 
+- **应用图标更新（2026-12-18 晚，图标更新版）**：应用图标更换为「王冠雷达」图标；源图 `app-store-assets/AppIcon-source.png`（已裁去黑边并补底为 1024×1024 不透明全幅）；`scripts/build-app-icons.mjs` 改为从源图生成 PWA/favicon/ICO/App Store 图标；Android、iOS、Splash、三套截图、APK 与 Web 包同步重建（APK/Web 包哈希见 `SHA256SUMS.txt`）。
 - **16 大品类**：AI、视频、体育、音乐、阅读、网盘办公、设计与剪辑、学习考试、健康医疗、生活美食、电商购物、出行旅行、社交婚恋、游戏加速、母婴亲子、金融理财。
 - **266 个应用 / 1,286 个订阅方案 / 7 类订阅形态**；较 V0.2 新增 157 个应用 / 702 个方案。
 - **App Store 渠道自动核验**：216 个 App Store 应用全部成功、0 失败；897/988 个可核验方案命中（90.8%）；91 个未匹配保留人工价；24 个调价采纳（3 个错配被拒绝/人工保留）；全库自动覆盖 69.8%；295 个官网/活动价方案人工复核。
