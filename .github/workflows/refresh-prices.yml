@@ -1,0 +1,88 @@
+name: Refresh prices & deploy Pages
+
+# GitHub 原生“零服务器”定时更新：
+# 每天 03:17（北京时间）自动核验 App Store 渠道价格 → 更新 catalog → 构建并部署 Pages。
+# 也可以手动触发（Actions → Refresh prices & deploy Pages → Run workflow）。
+on:
+  workflow_dispatch:
+    inputs:
+      max_pages:
+        description: "每个 App 最多翻页数（默认 16，用于覆盖深页 SKU）"
+        required: false
+        default: "16"
+        type: string
+  schedule:
+    # UTC 19:17 = 北京时间次日 03:17；避开白天与用户高峰
+    - cron: "17 19 * * *"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  refresh-and-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 12.3.4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Refresh App Store prices (full)
+        run: |
+          node scripts/refresh-prices.mjs \
+            --max-pages=${{ inputs.max_pages || '16' }} \
+            --delay=500 \
+            --app-delay=100 \
+            --interval=1440 \
+            --strict
+
+      - name: Promote refreshed catalog & build
+        run: |
+          cp live-data/catalog.json src/data/catalog.json
+          pnpm build
+
+      - name: Commit updated catalog
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/catalog.json public/data/catalog.json
+          if git diff --cached --quiet; then
+            echo "No catalog changes to commit."
+          else
+            git commit -m "chore(data): auto refresh App Store prices"
+            git pull --rebase origin master
+            git push origin master
+          fi
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
