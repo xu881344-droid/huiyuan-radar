@@ -4,7 +4,7 @@
 
 .DESCRIPTION
   本机不安装 Java / Android Studio，全部组件放在项目上级的 .toolchains/ 目录
-  （默认 C:\Users\mFct1\OneDrive\Projects\.toolchains），不修改系统全局环境变量。
+  （默认 <toolchains>），不修改系统全局环境变量。
   脚本可重复执行：已存在的组件会跳过下载与解压。
 
   之后运行 `pnpm run android:build` 即可打包；本脚本只在换机器/工具链丢失时需要。

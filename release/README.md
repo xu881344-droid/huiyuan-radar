@@ -1,7 +1,7 @@
 # 会员雷达 · Android APK 交付说明（V0.3）
 
 > 打包时间：2026-12-18 18:25（+08:00） · Capacitor 9.2.0 · AGP 9.4.1 · Gradle 9.8.2 · JDK 21  
-> 工作目录：`C:\Users\mFct1\OneDrive\Projects\huiyuan-radar`  
+> 工作目录：`<repo>`  
 > 基于 2026-12-18 18:20 的普通构建：天蓝主题；**266 个应用 / 1,286 个方案 / 16 大品类**；App Store 渠道自动核验（897/988 命中、24 个调价采纳、91 未匹配保留人工复核）；含法务页占位（默认未配置主体，页脚不显示备案号/政策链接）。
 
 ## 1. 交付产物
@@ -11,7 +11,7 @@
 | `release/huiyuan-radar-0.3.0-debug.apk` | 9,705,855 B（9.26 MiB） | `3df18de31cdb5f985017f14fd84f7a218a88cb33ce34144acf1618134e2f2c1d` | debug 签名（v2） | **首选测试安装包**；未开启 R8，最接近 PWA 行为 |
 | `release/huiyuan-radar-0.3.0-release.apk` | 5,947,285 B（5.67 MiB） | `b317a69cfdbc70243789f7d33dfde5756b3126a2595c78698dbc3a02252448da` | debug 签名（v2 + v3） | 体积更小（R8 压缩 + 资源优化），同样可侧载 |
 
-- 两个 APK 使用**同一个 debug keystore** 签名（`C:\Users\mFct1\.android\debug.keystore`），可互相覆盖安装；`applicationId` 相同（`com.huiyuan.radar`），versionName `0.3.0` / versionCode `3`，**同一台手机只装其一**。
+- 两个 APK 使用**同一个 debug keystore** 签名（`%USERPROFILE%\.android\debug.keystore`），可互相覆盖安装；`applicationId` 相同（`com.huiyuan.radar`），versionName `0.3.0` / versionCode `3`，**同一台手机只装其一**。
 - 这是**测试签名包**，不是应用商店发布包；正式上架 Android 商店需换成发布 keystore，并完成对应商店/备案/软著要求。
 - `SHA256SUMS.txt` 记录当前 APK 与关键文件的校验值。
 - 本机无 ADB 设备，未做真机安装/运行；已通过静态可安装性校验（签名有效 + zipalign + 清单/资源完整 + 与 dist 逐字节一致），日志见 `release/logs/verify.log`。
@@ -62,7 +62,7 @@
 ## 5. 重新打包
 
 ```powershell
-cd C:\Users\mFct1\OneDrive\Projects\huiyuan-radar
+cd <repo>
 pnpm run android:build            # debug（默认会先重新构建普通 dist）
 pnpm run android:release          # debug + release（测试签名）
 node scripts/android-build.mjs --skip-web --release --skip-assets   # 复用现有 dist，快速重打

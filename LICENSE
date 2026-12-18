@@ -1,0 +1,32 @@
+MIT License
+
+Copyright (c) 2026 会员雷达 (Huiyuan Radar) contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--- 附加说明（不属于 MIT 授权范围）---
+
+1. 本仓库中的第三方应用名称、图标、商标、截图与价格信息（包括但不限于
+   public/icons/apps/、research/、docs/ 与 app-store-assets/ 中的相关内容）
+   归各自权利人所有，仅用于识别、比价与信息展示，不表示任何合作、授权
+   或背书。它们不随 MIT 许可证授权；如权利人认为使用不当，请通过 GitHub
+   Issues 联系，我们会及时调整或移除。
+2. 本项目的价格数据来自公开渠道，仅供参考，不构成购买建议；会员价格、
+   权益、活动规则与设备限制以各官方结算页为准。
+3. 本项目与 Apple、Google、各应用开发者及任何应用商店均无关联。

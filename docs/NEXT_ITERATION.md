@@ -1,6 +1,6 @@
 # 下一轮待办（用户 2026-12-16 提出，V0.2 完成；后续 V0.3 已扩至 266 应用 / 1,286 方案 / 16 品类）
 
-> **状态：V0.2 已完成；V0.3 扩至 266 应用 / 1,286 方案 / 16 大品类（2026-12-18）**：天蓝色改版、自动核验链路、实时服务、V0.3 品类扩充与缺口补录均已落地；项目位于 `C:\Users\mFct1\OneDrive\Projects\huiyuan-radar`。下方保留原始需求与方案记录；最新状态以 [README](../README.md)、[LIVE_UPDATE](./LIVE_UPDATE.md)、[COVERAGE_AND_GAPS](./COVERAGE_AND_GAPS.md)、[APP_STORE_CN_ACTION_PLAN](./APP_STORE_CN_ACTION_PLAN.md) 为准。
+> **状态：V0.2 已完成；V0.3 扩至 266 应用 / 1,286 方案 / 16 大品类（2026-12-18）**：天蓝色改版、自动核验链路、实时服务、V0.3 品类扩充与缺口补录均已落地；项目位于 `<repo>`。下方保留原始需求与方案记录；最新状态以 [README](../README.md)、[LIVE_UPDATE](./LIVE_UPDATE.md)、[COVERAGE_AND_GAPS](./COVERAGE_AND_GAPS.md)、[APP_STORE_CN_ACTION_PLAN](./APP_STORE_CN_ACTION_PLAN.md) 为准。
 > 原基线：63 个应用 / 342 个方案 / 7 类订阅；价格库为 2026-12-15 人工核验快照；普通版与 App Store 安全版均已通过 QA（71/71、45/45）；Android 双 APK、iOS 安全包、上架资料、法务模板已就绪。
 
 ## 用户本轮新要求

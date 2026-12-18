@@ -5,7 +5,7 @@
  * 不修改系统全局环境：所有路径在子进程内通过环境变量注入。
  * 查找顺序：
  *   1. 环境变量 HUIYUAN_TOOLCHAIN（工具链根目录）
- *   2. 项目上级的 .toolchains/（当前机器：C:\Users\mFct1\OneDrive\Projects\.toolchains）
+ *   2. 项目上级的 .toolchains/（当前机器：<toolchains>）
  *   3. 项目内的 .tools/
  *   4. 已存在的 JAVA_HOME / ANDROID_HOME / GRADLE_USER_HOME
  */

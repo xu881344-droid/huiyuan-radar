@@ -61,7 +61,7 @@
 ## 5. 续做步骤（下次说「继续」时）
 
 ```powershell
-cd C:\Users\mFct1\OneDrive\Projects\huiyuan-radar
+cd <repo>
 git checkout wip/v0.3-expansion
 # 1) 处理第 4 节取舍/低置信项后：
 node scripts/validate-extra3.cjs

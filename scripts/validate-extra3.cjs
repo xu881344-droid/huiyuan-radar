@@ -1,4 +1,4 @@
-const fs=require('fs'), path=require('path'); const base='C:/Users/mFct1/OneDrive/Projects/huiyuan-radar/';
+const fs=require('fs'), path=require('path'); const base='<repo>/';
 const CATS=['ai','video','sports','music','reading','tools','design','growth','health','life','shopping','travel','social','gaming','parenting','finance'];
 const BATCHES=['extra3-video-sports','extra3-music-reading','extra3-tools-design','extra3-study-parenting','extra3-health','extra3-ai-finance','extra3-shopping-travel','extra3-social-gaming','extra3-gaps-a','extra3-gaps-b'];
 let baseCat; try{ baseCat=JSON.parse(require('child_process').execSync('git show fb0351a:src/data/catalog.json',{cwd:base,encoding:'utf8',maxBuffer:20e6})); }catch{ baseCat=JSON.parse(fs.readFileSync(base+'src/data/catalog.json','utf8')); }
