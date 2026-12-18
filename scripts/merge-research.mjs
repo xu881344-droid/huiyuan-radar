@@ -36,6 +36,8 @@ const FILES = [
   'extra3-ai-finance.json',
   'extra3-shopping-travel.json',
   'extra3-social-gaming.json',
+  'extra3-gaps-a.json',
+  'extra3-gaps-b.json',
 ];
 
 const CATEGORY_ORDER = [

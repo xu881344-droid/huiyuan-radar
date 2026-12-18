@@ -1,0 +1,1895 @@
+{
+  "meta": {
+    "researchedAt": "2026-12-18",
+    "categories": [
+      "growth",
+      "health"
+    ],
+    "notes": "本文件为「会员雷达」extra3 补录批次 A（学习/考试 + 医疗健康缺口），新增 11 个应用 / 50 个方案：growth 7 个（多邻国、驾考宝典、考试宝、医考帮、公考雷达、中医智库、HelloTalk）、health 4 个（微医、好大夫在线、医脉通、知源经络穴位）。价格核验日 2026-12-18。App Store 内购均通过中国区 App Store 官方目录接口（top-in-app-purchasables）实时拉取；多邻国家庭人数取自官方帮助页；微医超级会员、好大夫小牛会员来自官方问诊/会员激活页明文价格；中医智库、知源经络穴位、医考帮、公考雷达、考试宝、驾考宝典的官网已实测可访问。已跳过无公开周期会员或仅售课程/学币/充值/一次性 VIP 包的候选（开言英语、233网校、东奥会计云课堂、正保会计网校、高顿、之了课堂、斯尔教育、对啊课堂、环球网校快题库、万题库、元贝驾考、驾校一点通、不背单词、墨墨背单词、星火英语、觉晓法考、竹马、上岸鸭公考、考研帮；丁香妈妈、健康160、就医160、牙套之家、新氧、更美、微脉、月食等），详见 notes 的 candidateGaps。App Store 存在多档 A/B/促销 SKU 的应用（多邻国、考试宝、HelloTalk、医脉通、知源经络穴位、公考雷达、驾考宝典）已在 priceNote 说明取舍；所有 listPrice 为 null，未编造原价/历史价，history 仅当前点。"
+  },
+  "services": [
+    {
+      "id": "duolingo",
+      "name": "多邻国",
+      "englishName": "Duolingo",
+      "developer": "Duolingo, Inc.",
+      "category": "growth",
+      "subcategory": "语言学习",
+      "tagline": "游戏化多语言学习",
+      "description": "多邻国是游戏化语言学习应用，提供英语、日语、韩语、法语、西班牙语等 40 多个语种的课程，以短练习、连胜与排行榜帮助用户利用碎片时间学习。App Store 内购包含 Super Duolingo、Super Lite、Duolingo Max 与家庭套餐；Super 提供无广告、离线学习等权益，Max 增加 AI 学习功能，家庭套餐最多可供 6 个账号共享。",
+      "officialUrl": "https://www.duolingo.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id570060128",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id570060128",
+      "tags": [
+        "语言学习",
+        "英语",
+        "多语种"
+      ],
+      "highlights": [
+        "Super 会员无广告并支持离线学习",
+        "Duolingo Max 提供 AI 学习功能",
+        "家庭套餐最多 6 个账号共享"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购（2026-12-18 拉取，前 100 项）。同一权益存在多档 A/B/促销价格：Super 连续包月见 ¥70/¥88/¥93，连续包年见 ¥328–¥738（主流 ¥588）；家庭版年费 ¥958（另有 ¥478 促销 SKU）；Duolingo Max 年费 ¥798、Max 家庭版 ¥998；Super Lite 年费 ¥219（另有 ¥110 促销 SKU）。本表取高频常规档，首期/试用优惠与低价促销 SKU 未作为常规价；宝石为虚拟道具，不计入方案。",
+      "plans": [
+        {
+          "id": "duolingo-super-month",
+          "name": "Super Duolingo 连续包月",
+          "tier": "Super Duolingo",
+          "cycle": "month",
+          "price": 93,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "连续包月自动续费；内购另见 ¥70/¥88 月付 SKU，部分含 7 天免费试用。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id570060128",
+          "lastChecked": "2026-12-18",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 93,
+              "note": "当前售价（连续包月高频档）",
+              "sourceUrl": "https://apps.apple.com/cn/app/id570060128"
+            }
+          ]
+        },
+        {
+          "id": "duolingo-super-year",
+          "name": "Super Duolingo 连续包年",
+          "tier": "Super Duolingo",
+          "cycle": "year",
+          "price": 588,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "年付高频档；内购另见 ¥328/¥369/¥448/¥538/¥666/¥738 等 A/B/促销年付 SKU。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id570060128",
+          "lastChecked": "2026-12-18",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 588,
+              "note": "当前售价（连续包年高频档）",
+              "sourceUrl": "https://apps.apple.com/cn/app/id570060128"
+            }
+          ]
+        },
+        {
+          "id": "duolingo-family-year",
+          "name": "Super Duolingo 家庭版 连续包年",
+          "tier": "Super Duolingo 家庭版",
+          "cycle": "year",
+          "price": 958,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "family",
+          "audience": "家庭/好友共享（最多 6 个账号）",
+          "requires": null,
+          "familyMembers": 6,
+          "note": "官方帮助页写明家庭套餐最多 6 个账号（本人 + 5 位），成员身份不限；另有 ¥478 促销年费 SKU。",
+          "badge": "6人共享",
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id570060128",
+          "lastChecked": "2026-12-18",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 958,
+              "note": "当前售价（家庭版年费高频档）",
+              "sourceUrl": "https://apps.apple.com/cn/app/id570060128"
+            }
+          ]
+        },
+        {
+          "id": "duolingo-max-year",
+          "name": "Duolingo Max 连续包年",
+          "tier": "Duolingo Max",
+          "cycle": "year",
+          "price": 798,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "Max 含 AI 学习功能；另有 Max 家庭版年费 ¥998；本次内购列表未见 Max 月付 SKU。",
+          "badge": "AI 功能",
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id570060128",
+          "lastChecked": "2026-12-18",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 798,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id570060128"
+            }
+          ]
+        },
+        {
+          "id": "duolingo-lite-year",
+          "name": "Super Lite 连续包年",
+          "tier": "Super Lite",
+          "cycle": "year",
+          "price": 219,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "轻量档，App Store 描述为「Learn more with 2x Energy」；内购另见 ¥110 促销 SKU。",
+          "badge": "轻量档",
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id570060128",
+          "lastChecked": "2026-12-18",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 219,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id570060128"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id570060128",
+          "title": "App Store 中国区 - 多邻国（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "url": "https://www.duolingo.com/help/family-plan",
+          "title": "多邻国官方帮助：家庭套餐（最多 6 个账号）",
+          "type": "official",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-18",
+      "confidence": "medium"
+    },
+    {
+      "id": "jiakao-baodian",
+      "name": "驾考宝典",
+      "englishName": "Jiakao Baodian",
+      "developer": "武汉木仓科技股份有限公司",
+      "category": "growth",
+      "subcategory": "驾考 / 职业考试",
+      "tagline": "驾照考试题库与模拟练车",
+      "description": "驾考宝典提供科目一至科目四的驾考题库、仿真模拟考试、考点视频解析以及科二/科三 3D 模拟练车，覆盖小车、客车、货车、摩托车等车型。VIP 连续订阅按科目（科一/科二/科三/科四）、组合（科一科四、科二科三、科三科四）与全科分别售卖，会员可解锁精简题库、真实考场模拟、考前秘卷与 3D 练车等权益。",
+      "officialUrl": "https://www.jiakaobaodian.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id491024740",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id491024740",
+      "tags": [
+        "驾考",
+        "科目一",
+        "科目四"
+      ],
+      "highlights": [
+        "精简题库、真实考场模拟与考前秘卷",
+        "科二/科三 3D 模拟练车（全科 VIP）",
+        "按科目/组合/全科分别订阅，连续包月自动续费"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购（2026-12-18）；App Store 产品页自动续费说明亦写明订阅周期 1 个月，示例价「小车科一 VIP 连续包月 38 元、小车全科 VIP 连续包月 50 元」。另有「通关包半年期」¥128（6 个月，未列入 plans）、VIP 全科限时优惠 ¥88/¥98/¥118/¥138/¥168、科目二连续包月 ¥28、科目三 ¥38、科目二+科目三 ¥45、科目三+科目四 ¥50、小车科一 VIP 周卡 ¥18、学生周卡 ¥12、AI 陪练 ¥45，以及科二/科三 3D、速成课、钻石充值等一次性 SKU，均未单列。",
+      "plans": [
+        {
+          "id": "jiakao-baodian-ke1-month",
+          "name": "科目一 VIP 连续包月",
+          "tier": "科目一VIP",
+          "cycle": "month",
+          "price": 38,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "小车科目一学员",
+          "requires": null,
+          "familyMembers": null,
+          "note": "自动续费；内购另见「科一 VIP 连续包月」¥38 多个活动 SKU 及周卡 ¥18、学生周卡 ¥12。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id491024740",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 38,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id491024740"
+            }
+          ]
+        },
+        {
+          "id": "jiakao-baodian-ke4-month",
+          "name": "科目四 VIP 连续包月",
+          "tier": "科目四VIP",
+          "cycle": "month",
+          "price": 38,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "小车科目四学员",
+          "requires": null,
+          "familyMembers": null,
+          "note": "自动续费；另有周卡/活动 SKU（未逐一列出）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id491024740",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 38,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id491024740"
+            }
+          ]
+        },
+        {
+          "id": "jiakao-baodian-ke1ke4-month",
+          "name": "科一科四 VIP 连续包月",
+          "tier": "科一科四VIP",
+          "cycle": "month",
+          "price": 45,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "小车科目一、科目四学员",
+          "requires": null,
+          "familyMembers": null,
+          "note": "含科一&科四精简题库、真实考场模拟、考前秘卷；另有 ¥45 固定期限限时优惠 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id491024740",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 45,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id491024740"
+            }
+          ]
+        },
+        {
+          "id": "jiakao-baodian-all-month",
+          "name": "全科 VIP 连续包月",
+          "tier": "全科VIP",
+          "cycle": "month",
+          "price": 50,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "小车全科（科一至科四）学员",
+          "requires": null,
+          "familyMembers": null,
+          "note": "含科一&科四精简题库、真实考场模拟、考前秘卷及科二&科三模拟练车；另有 ¥50 优惠 SKU。",
+          "badge": "全科",
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id491024740",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 50,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id491024740"
+            }
+          ]
+        },
+        {
+          "id": "jiakao-baodian-year-pass",
+          "name": "通关包一年期",
+          "tier": "通关包",
+          "cycle": "year",
+          "price": 258,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "小车驾考学员",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限一次性购买（非自动续费）；App Store 描述为帮助通过科目一、科目三和科目四；另有「通关包半年期」¥128（6 个月，未列入）。",
+          "badge": "一年期",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id491024740",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 258,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id491024740"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id491024740",
+          "title": "App Store 中国区 - 驾考宝典（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "url": "https://www.jiakaobaodian.com/",
+          "title": "驾考宝典官网",
+          "type": "official",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-18",
+      "confidence": "high"
+    },
+    {
+      "id": "kaoshibao",
+      "name": "考试宝",
+      "englishName": "Kaoshibao",
+      "developer": "上海聚学网络科技有限公司",
+      "category": "growth",
+      "subcategory": "职业资格 / 题库刷题",
+      "tagline": "职业资格与大学生考试题库",
+      "description": "考试宝提供职业资格、技能鉴定、学历提升、大学生考试等在线题库与刷题服务，支持拍照/悬浮窗搜题、传题导题、在线组织考试和企业题库管理。VIP 会员解锁多项专项功能服务，另有面向小团队、培训班与企业的企业会员版本。",
+      "officialUrl": "https://www.kaoshibao.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1625047243",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1625047243",
+      "tags": [
+        "题库",
+        "刷题",
+        "职业资格"
+      ],
+      "highlights": [
+        "覆盖职业资格、技能鉴定、学历提升等 1 万+ 考试类目",
+        "拍照搜题、传题导题与在线考试",
+        "VIP 提供专项功能服务；另有企业会员"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购（2026-12-18）。VIP 有自动续费（连续包月/连续包季）与固定期限（1/3/6 个月、1/2 年）两套 SKU；另有 7 天卡 ¥14.8、6 个月 ¥68、2 年 ¥198、高级会员 1/3/12 个月 ¥128/¥368/¥1288、个人 VIP 增购 ¥28/¥40、企业会员 ¥399–¥9999、AI/人工导题、智能解析、在线考试服务、元宝/通宝充值等，未列入 plans。连续包月内购说明写明「首次订阅首月可享优惠」，续费价未在接口单列，本表按当前标价 ¥19.9 收录并标 medium。",
+      "plans": [
+        {
+          "id": "kaoshibao-vip-auto-month",
+          "name": "考试宝 VIP 连续包月",
+          "tier": "考试宝VIP",
+          "cycle": "month",
+          "price": 19.9,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "自动续费；内购说明写明首次订阅首月可享优惠，续费价未单列，以结算页为准；另有 7 天卡 ¥14.8。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1625047243",
+          "lastChecked": "2026-12-18",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 19.9,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1625047243"
+            }
+          ]
+        },
+        {
+          "id": "kaoshibao-vip-auto-quarter",
+          "name": "考试宝 VIP 连续包季",
+          "tier": "考试宝VIP",
+          "cycle": "quarter",
+          "price": 48,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "自动续费，每 3 个月续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1625047243",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 48,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1625047243"
+            }
+          ]
+        },
+        {
+          "id": "kaoshibao-month",
+          "name": "考试会员 1 个月",
+          "tier": "考试会员",
+          "cycle": "month",
+          "price": 30,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限一次性购买；另有「考试宝会员 1 个月优惠价」¥28 活动 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1625047243",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 30,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1625047243"
+            }
+          ]
+        },
+        {
+          "id": "kaoshibao-quarter",
+          "name": "考试会员 3 个月",
+          "tier": "考试会员",
+          "cycle": "quarter",
+          "price": 58,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限一次性购买；另有 3 个月优惠价 ¥30 活动 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1625047243",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 58,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1625047243"
+            }
+          ]
+        },
+        {
+          "id": "kaoshibao-year",
+          "name": "考试宝 1 年 VIP",
+          "tier": "考试宝VIP",
+          "cycle": "year",
+          "price": 98,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限一次性购买；另有「考试宝年度会员优惠价」¥98、6 个月 ¥68、2 年 ¥198。",
+          "badge": "年卡",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1625047243",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 98,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1625047243"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1625047243",
+          "title": "App Store 中国区 - 考试宝（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "url": "https://www.kaoshibao.com/",
+          "title": "考试宝官网",
+          "type": "official",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-18",
+      "confidence": "high"
+    },
+    {
+      "id": "yikaobang",
+      "name": "医考帮",
+      "englishName": "YiKaoBang",
+      "developer": "北京医考帮科技有限公司",
+      "category": "growth",
+      "subcategory": "医学考试 / 考研",
+      "tagline": "执业医师与医学考研备考",
+      "description": "医考帮是面向医学生与医疗从业者的医学考试备考平台，覆盖期末、考研、执业医师、规培、主治医师、三基与卫生招聘等 300 多个考试学科，提供真题题库、题单、模考、题目评论与课程。App 会员可享真题、题单、模考、评论、课程及个人身份等特权。",
+      "officialUrl": "https://www.yikaobang.com.cn/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1312142829",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1312142829",
+      "tags": [
+        "医学考试",
+        "执业医师",
+        "考研"
+      ],
+      "highlights": [
+        "真题、题单、模考、评论、课程等会员特权",
+        "覆盖期末/考研/执业医师/规培/主治/三基等考试",
+        "会员按 1/3/12 个月固定期限售卖"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购（2026-12-18）；App 会员为固定期限一次性购买，非自动续费，内购中未见连续包月/连续包年 SKU。另有「医考帮期末考试 VIP」6 个月 ¥148（未列入 plans，6 个月不在 cycle 取值内）与「238 会员」等价格/期限待确认 SKU；单科课程、题单、真题视频（如 1 年真题视频 ¥498）为单项购买，不计入会员方案。",
+      "plans": [
+        {
+          "id": "yikaobang-month",
+          "name": "医考帮 APP 会员 1 个月",
+          "tier": "医考帮APP会员",
+          "cycle": "month",
+          "price": 98,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "医学生 / 医学考生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限；含真题、题单、模考、评论、课程、个人身份等特权。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1312142829",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 98,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1312142829"
+            }
+          ]
+        },
+        {
+          "id": "yikaobang-quarter",
+          "name": "医考帮 APP 会员 3 个月",
+          "tier": "医考帮APP会员",
+          "cycle": "quarter",
+          "price": 198,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "医学生 / 医学考生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限一次性购买。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1312142829",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 198,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1312142829"
+            }
+          ]
+        },
+        {
+          "id": "yikaobang-year",
+          "name": "医考帮 APP 会员 1 年",
+          "tier": "医考帮APP会员",
+          "cycle": "year",
+          "price": 398,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "医学生 / 医学考生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限；另有期末考试 VIP 6 个月 ¥148。",
+          "badge": "年卡",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1312142829",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 398,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1312142829"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1312142829",
+          "title": "App Store 中国区 - 医考帮（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "url": "https://www.yikaobang.com.cn/",
+          "title": "医考帮官网",
+          "type": "official",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-18",
+      "confidence": "high"
+    },
+    {
+      "id": "gongkao-leida",
+      "name": "公考雷达",
+      "englishName": "Gongkao Leida",
+      "developer": "长沙麦都网络科技有限公司",
+      "category": "growth",
+      "subcategory": "公务员考试 / 选岗",
+      "tagline": "公务员考试选岗与招录数据",
+      "description": "公考雷达是公职类及国企央企招聘选岗工具，提供国考、省考、事业单位、教师、医疗、银行等招考资讯、职位智能匹配、历年招录数据与报名大数据。付费会员分为黄金 VIP 与星钻 VIP 两档，按 30/90/365 天等固定期限售卖（具体权益以 App 内说明为准）。",
+      "officialUrl": "https://www.gongkaoleida.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1337474440",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1337474440",
+      "tags": [
+        "公务员",
+        "选岗",
+        "职位表"
+      ],
+      "highlights": [
+        "黄金 VIP、星钻 VIP 两档会员",
+        "30/90/365 天等固定期限售卖",
+        "职位智能匹配、历年招录数据与报名大数据"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购（2026-12-18）；会员为固定期限一次性购买，非自动续费，未见连续订阅 SKU。短周期/半年 SKU：黄金 VIP 3 天 ¥8、7 天 ¥15、10 天 ¥22、180 天 ¥148；星钻 VIP 1 天 ¥15、3 天 ¥22、7 天 ¥38、10 天 ¥58、180 天 ¥398，均未列入 plans。部分 SKU 内购描述金额低于当前标价（如星钻 365 天标价 ¥598、描述写「人民币 588 元」），本表以 App Store 当前标价为准；权益差异以 App 内说明为准。",
+      "plans": [
+        {
+          "id": "gongkao-leida-gold-month",
+          "name": "黄金 VIP 30 天",
+          "tier": "黄金VIP",
+          "cycle": "month",
+          "price": 28,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "公考/事业单位考生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限，购买后 30 天有效；另有 3/7/10 天短期卡（未列入）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1337474440",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 28,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1337474440"
+            }
+          ]
+        },
+        {
+          "id": "gongkao-leida-gold-quarter",
+          "name": "黄金 VIP 90 天",
+          "tier": "黄金VIP",
+          "cycle": "quarter",
+          "price": 68,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "公考/事业单位考生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限 90 天。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1337474440",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 68,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1337474440"
+            }
+          ]
+        },
+        {
+          "id": "gongkao-leida-gold-year",
+          "name": "黄金 VIP 365 天",
+          "tier": "黄金VIP",
+          "cycle": "year",
+          "price": 198,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "公考/事业单位考生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限 365 天；另有 180 天 ¥148。",
+          "badge": "年卡",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1337474440",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 198,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1337474440"
+            }
+          ]
+        },
+        {
+          "id": "gongkao-leida-diamond-month",
+          "name": "星钻 VIP 30 天",
+          "tier": "星钻VIP",
+          "cycle": "month",
+          "price": 68,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "公考/事业单位考生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限 30 天；另有 1/3/7/10 天短期卡（未列入）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1337474440",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 68,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1337474440"
+            }
+          ]
+        },
+        {
+          "id": "gongkao-leida-diamond-quarter",
+          "name": "星钻 VIP 90 天",
+          "tier": "星钻VIP",
+          "cycle": "quarter",
+          "price": 198,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "公考/事业单位考生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限 90 天。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1337474440",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 198,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1337474440"
+            }
+          ]
+        },
+        {
+          "id": "gongkao-leida-diamond-year",
+          "name": "星钻 VIP 365 天",
+          "tier": "星钻VIP",
+          "cycle": "year",
+          "price": 598,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "公考/事业单位考生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "内购描述写「人民币 588 元」，当前标价 ¥598，以结算页为准；另有 180 天 ¥398。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1337474440",
+          "lastChecked": "2026-12-18",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 598,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1337474440"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1337474440",
+          "title": "App Store 中国区 - 公考雷达（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "url": "https://www.gongkaoleida.com/",
+          "title": "公考雷达官网",
+          "type": "official",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-18",
+      "confidence": "medium"
+    },
+    {
+      "id": "zhongyi-zhiku",
+      "name": "中医智库",
+      "englishName": "Zhongyi Zhiku",
+      "developer": "Beijing Shenhuang Technology Co., Ltd.",
+      "category": "growth",
+      "subcategory": "医学教育 / 中医学习",
+      "tagline": "中医古籍与临床学习资源库",
+      "description": "中医智库是面向中医师、医学生与中医爱好者的中医学习及临床参考资源库，收录古籍、医案、方剂、百科、智库学院课程与智能辨证/开方等内容。App 内提供基础学习会员与学霸会员两档，按 1/3/12 个月固定期限售卖。",
+      "officialUrl": "https://zhongyigen.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1093047932",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1093047932",
+      "tags": [
+        "中医",
+        "古籍",
+        "医学学习"
+      ],
+      "highlights": [
+        "覆盖 90% 存世古籍及域外珍本的中医图书馆",
+        "名医医案、方剂检索、中医百科与智库学院课程",
+        "基础学习会员 / 学霸会员按 1/3/12 个月售卖"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购（2026-12-18）；会员为固定期限一次性购买，非自动续费。另有「VIP 会员」SKU（1 个月 ¥28/¥38、3 个月 ¥98、12 个月 ¥398、24 个月 ¥498）以及基础学习会员双年卡 ¥488、学霸会员双年卡 ¥749，未列入 plans。基础学习会员与学霸会员的权益差异以 App 内说明为准。",
+      "plans": [
+        {
+          "id": "zhongyi-zhiku-base-month",
+          "name": "基础学习会员 月卡",
+          "tier": "基础学习会员",
+          "cycle": "month",
+          "price": 38,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "中医学习者 / 中医师",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限 1 个月；另有「VIP 会员 1 个月」¥28/¥38 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1093047932",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 38,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1093047932"
+            }
+          ]
+        },
+        {
+          "id": "zhongyi-zhiku-base-quarter",
+          "name": "基础学习会员 季卡",
+          "tier": "基础学习会员",
+          "cycle": "quarter",
+          "price": 98,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "中医学习者 / 中医师",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限 3 个月；另有「VIP 会员 3 个月」¥98 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1093047932",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 98,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1093047932"
+            }
+          ]
+        },
+        {
+          "id": "zhongyi-zhiku-base-year",
+          "name": "基础学习会员 尊享年卡",
+          "tier": "基础学习会员",
+          "cycle": "year",
+          "price": 299,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "中医学习者 / 中医师",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限 1 年；另有「VIP 会员 12 个月」¥398。",
+          "badge": "年卡",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1093047932",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 299,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1093047932"
+            }
+          ]
+        },
+        {
+          "id": "zhongyi-zhiku-super-month",
+          "name": "学霸会员 月卡",
+          "tier": "学霸会员",
+          "cycle": "month",
+          "price": 58,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "中医学习者 / 中医师",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限 1 个月，较高档位。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1093047932",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 58,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1093047932"
+            }
+          ]
+        },
+        {
+          "id": "zhongyi-zhiku-super-quarter",
+          "name": "学霸会员 季卡",
+          "tier": "学霸会员",
+          "cycle": "quarter",
+          "price": 149,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "中医学习者 / 中医师",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限 3 个月，较高档位。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1093047932",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 149,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1093047932"
+            }
+          ]
+        },
+        {
+          "id": "zhongyi-zhiku-super-year",
+          "name": "学霸会员 尊享年卡",
+          "tier": "学霸会员",
+          "cycle": "year",
+          "price": 459,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "中医学习者 / 中医师",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限 1 年，较高档位；另有学霸双年卡 ¥749。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1093047932",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 459,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1093047932"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1093047932",
+          "title": "App Store 中国区 - 中医智库（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "url": "https://zhongyigen.com/",
+          "title": "中医智库官网",
+          "type": "official",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-18",
+      "confidence": "high"
+    },
+    {
+      "id": "hellotalk",
+      "name": "HelloTalk",
+      "englishName": "HelloTalk",
+      "developer": "HELLOTALK FOREIGN LANGUAGE EXCHANGE LEARNING TALK CHAT APP",
+      "category": "growth",
+      "subcategory": "语言学习 / 语言交换",
+      "tagline": "语言交换与口语练习社区",
+      "description": "HelloTalk 是面向语言交换的全球化语言学习社区，用户可与 260 多种语言的母语者一对一聊天、参加多人语聊房与外语直播，并配套语言课程。VIP / VIP Plus / Super VIP 提供无限翻译、多语言同时学、无广告等会员特权。",
+      "officialUrl": "https://apps.apple.com/cn/app/id557130558",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id557130558",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id557130558",
+      "tags": [
+        "语言学习",
+        "口语",
+        "语言交换"
+      ],
+      "highlights": [
+        "无限翻译、多种语言同时学、无广告等 10+ 特权",
+        "VIP Plus 与 Super VIP 提供更多档位",
+        "按月/年自动续费，另有终身等一次性 SKU"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购（2026-12-18，前 100 项）；HelloTalk 官网 hellotalk.com 在本环境直连失败，故以 App Store 为官方价格来源。内购存在大量 A/B/活动价：VIP 连续包月 ¥78/¥88、连续包年 ¥338/¥488/¥598；VIP Plus 连续包月 ¥58/¥158、连续包年 ¥268/¥888；Super VIP 连续包月 ¥78、连续包年 ¥488；另有 Pro 会员（1 个月 ¥78、3 个月 ¥218、1 年 ¥488）、周卡 ¥23/¥38、终身 VIP ¥498–¥998、Super VIP 终身 ¥1198，以及各语种课程/课程畅学卡、HT 币充值等，均未列入 plans。本表取频次较高的 VIP 与 VIP Plus 月/年档；VIP Plus 与 VIP 权益差异未在 App Store 明示，以 App 内说明为准。",
+      "plans": [
+        {
+          "id": "hellotalk-vip-month",
+          "name": "VIP 会员 连续包月",
+          "tier": "VIP会员",
+          "cycle": "month",
+          "price": 78,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "外语学习者",
+          "requires": null,
+          "familyMembers": null,
+          "note": "自动续费；内购另见 ¥88 月付及周卡 ¥23/¥38。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id557130558",
+          "lastChecked": "2026-12-18",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 78,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id557130558"
+            }
+          ]
+        },
+        {
+          "id": "hellotalk-vip-year",
+          "name": "VIP 会员 连续包年",
+          "tier": "VIP会员",
+          "cycle": "year",
+          "price": 488,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "外语学习者",
+          "requires": null,
+          "familyMembers": null,
+          "note": "自动续费；内购另见 ¥338/¥598 年付 SKU，另有 VIP 终身 ¥498–¥998。",
+          "badge": null,
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id557130558",
+          "lastChecked": "2026-12-18",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 488,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id557130558"
+            }
+          ]
+        },
+        {
+          "id": "hellotalk-vip-plus-month",
+          "name": "VIP Plus 连续包月",
+          "tier": "VIP Plus",
+          "cycle": "month",
+          "price": 58,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "外语学习者",
+          "requires": null,
+          "familyMembers": null,
+          "note": "自动续费；内购另见 ¥158 月付 SKU；VIP Plus 与 VIP 权益差异以 App 内说明为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id557130558",
+          "lastChecked": "2026-12-18",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 58,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id557130558"
+            }
+          ]
+        },
+        {
+          "id": "hellotalk-vip-plus-year",
+          "name": "VIP Plus 连续包年",
+          "tier": "VIP Plus",
+          "cycle": "year",
+          "price": 268,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "外语学习者",
+          "requires": null,
+          "familyMembers": null,
+          "note": "自动续费；内购另见 ¥888 年付 SKU；VIP Plus 与 VIP 权益差异以 App 内说明为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id557130558",
+          "lastChecked": "2026-12-18",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 268,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id557130558"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id557130558",
+          "title": "App Store 中国区 - HelloTalk（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-18",
+      "confidence": "medium"
+    },
+    {
+      "id": "weiyi",
+      "name": "微医",
+      "englishName": "WeDoctor",
+      "developer": "杭州微医健康科技有限公司",
+      "category": "health",
+      "subcategory": "在线问诊 / 互联网医院",
+      "tagline": "互联网医院与专家问诊",
+      "description": "微医是互联网医院平台，聚合全国医院与医生资源，提供在线问诊（图文/电话/视频）、预约挂号、电子处方与在线配药、专家问诊及健康管理服务。微医超级会员为专家问诊折扣权益包，官方专家问诊页显示 1/3/6/12 个月福利包，会员可享专家问诊低至 5 折、问诊每单最高减 10 元等优惠。",
+      "officialUrl": "https://www.guahao.com/",
+      "officialPriceUrl": "https://yihulian.wy.guahao.com/expert/consult/220a95e6-b95b-49aa-9c1d-9a250ff18b0d000",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id595277934",
+      "tags": [
+        "在线问诊",
+        "专家问诊",
+        "互联网医院"
+      ],
+      "highlights": [
+        "专家问诊低至 5 折",
+        "超级会员福利包按 1/3/6/12 个月售卖",
+        "8 元特惠试用包，问诊每单最高减 10 元"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自微医官方专家问诊页（2026-12-18 实测，页面明文展示）：超级会员福利包 1 个月 ¥15、3 个月 ¥42、6 个月 ¥80、12 个月 ¥150；另有 8 元特惠试用包（问诊每单最高减 10 元）。App Store 中国区内购仅见专家课程、1 元围观等 SKU，未售会员；会员在微医问诊页/App 内购买。6 个月档因 cycle 仅支持月/季/年，未列入 plans；页面未说明是否自动续费，按固定期限福利包处理（autoRenew: false），以实际购买页为准。",
+      "plans": [
+        {
+          "id": "weiyi-month",
+          "name": "微医超级会员福利包 1 个月",
+          "tier": "微医超级会员",
+          "cycle": "month",
+          "price": 15,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "有专家问诊需求的用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限福利包；另有 8 元特惠试用包（非周期，未列入）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://yihulian.wy.guahao.com/expert/consult/220a95e6-b95b-49aa-9c1d-9a250ff18b0d000",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 15,
+              "note": "当前售价",
+              "sourceUrl": "https://yihulian.wy.guahao.com/expert/consult/220a95e6-b95b-49aa-9c1d-9a250ff18b0d000"
+            }
+          ]
+        },
+        {
+          "id": "weiyi-quarter",
+          "name": "微医超级会员福利包 3 个月",
+          "tier": "微医超级会员",
+          "cycle": "quarter",
+          "price": 42,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "有专家问诊需求的用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限福利包，3 个月。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://yihulian.wy.guahao.com/expert/consult/220a95e6-b95b-49aa-9c1d-9a250ff18b0d000",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 42,
+              "note": "当前售价",
+              "sourceUrl": "https://yihulian.wy.guahao.com/expert/consult/220a95e6-b95b-49aa-9c1d-9a250ff18b0d000"
+            }
+          ]
+        },
+        {
+          "id": "weiyi-year",
+          "name": "微医超级会员福利包 12 个月",
+          "tier": "微医超级会员",
+          "cycle": "year",
+          "price": 150,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "有专家问诊需求的用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限福利包，12 个月；6 个月福利包 ¥80 未列入（cycle 不支持半年）。",
+          "badge": "年包最省",
+          "recommended": true,
+          "sourceUrl": "https://yihulian.wy.guahao.com/expert/consult/220a95e6-b95b-49aa-9c1d-9a250ff18b0d000",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 150,
+              "note": "当前售价",
+              "sourceUrl": "https://yihulian.wy.guahao.com/expert/consult/220a95e6-b95b-49aa-9c1d-9a250ff18b0d000"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://yihulian.wy.guahao.com/expert/consult/220a95e6-b95b-49aa-9c1d-9a250ff18b0d000",
+          "title": "微医官方专家问诊页（含微医超级会员福利包价格与权益）",
+          "type": "official",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id595277934",
+          "title": "App Store 中国区 - 微医（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-18",
+      "confidence": "high"
+    },
+    {
+      "id": "haodf",
+      "name": "好大夫在线",
+      "englishName": "Haodf Online",
+      "developer": "北京新医强国科技有限公司",
+      "category": "health",
+      "subcategory": "在线问诊 / 就医服务",
+      "tagline": "在线问诊与就医顾问服务",
+      "description": "好大夫在线专注在线医疗 20 年，提供全国三甲医院医生图文/电话/视频问诊、预约挂号、在线复诊开药与私人医生等服务。小牛会员提供每月 2 次好大夫顾问服务、2 张极速图文问诊券、1 张极速电话问诊券、2 张专家问诊满减券，并可添加更多就诊患者。",
+      "officialUrl": "https://www.haodf.com/",
+      "officialPriceUrl": "https://m.haodf.com/nhealthpal/m/nvip/activateVip",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id919502358",
+      "tags": [
+        "在线问诊",
+        "小牛会员",
+        "专家问诊"
+      ],
+      "highlights": [
+        "每月 2 次好大夫顾问服务（病情分析与医生推荐）",
+        "每月 2 张极速图文券、1 张极速电话券、2 张专家问诊满减券",
+        "小牛会员可添加更多患者（普通用户最多 3 个）"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自好大夫在线官方「小牛会员」激活页（2026-12-18 实测页面数据）：1 个月 ¥19.9、12 个月 ¥99（页面标注 8.3 元/月）。页面未展示 3 个月档，未发现自动续费/连续包月 SKU，均按固定期限一次性购买处理（autoRenew: false）。App Store 中国区内购列表为空，会员在 App/官方页面购买。另见媒体/用户提到的家庭版 ¥1399/年、紧急通道 ¥5000/年（2022–2024 年报道，非当前官方页展示价，未收录）；「好大夫会员」其他档位待核实。",
+      "plans": [
+        {
+          "id": "haodf-month",
+          "name": "小牛会员 1 个月",
+          "tier": "小牛会员",
+          "cycle": "month",
+          "price": 19.9,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "有线上问诊/就医规划需求的用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限 1 个月；每月含 2 次顾问服务、2 张极速图文券、1 张极速电话券、2 张专家问诊满减券（满 50-5、满 100-10）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://m.haodf.com/nhealthpal/m/nvip/activateVip",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 19.9,
+              "note": "当前售价",
+              "sourceUrl": "https://m.haodf.com/nhealthpal/m/nvip/activateVip"
+            }
+          ]
+        },
+        {
+          "id": "haodf-year",
+          "name": "小牛会员 12 个月",
+          "tier": "小牛会员",
+          "cycle": "year",
+          "price": 99,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "有线上问诊/就医规划需求的用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限 12 个月，折合 8.3 元/月；各项权益按月发放；页面未展示 3 个月档。",
+          "badge": "年卡最省",
+          "recommended": true,
+          "sourceUrl": "https://m.haodf.com/nhealthpal/m/nvip/activateVip",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 99,
+              "note": "当前售价",
+              "sourceUrl": "https://m.haodf.com/nhealthpal/m/nvip/activateVip"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://m.haodf.com/nhealthpal/m/nvip/activateVip",
+          "title": "好大夫在线「小牛会员」官方激活页（价格与权益）",
+          "type": "official",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id919502358",
+          "title": "App Store 中国区 - 好大夫在线（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-18",
+      "confidence": "high"
+    },
+    {
+      "id": "medlive",
+      "name": "医脉通",
+      "englishName": "Medlive",
+      "developer": "北京金叶天盛科技有限公司",
+      "category": "health",
+      "subcategory": "医生工具 / 医学知识库",
+      "tagline": "医生临床决策与医学知识库",
+      "description": "医脉通是面向临床医生与医学生的医学专业平台，提供医学资讯、临床指南、用药参考、诊疗知识库、病例讨论、医考课程与科研辅助等内容。会员体系包括指南 VIP、诊疗知识库会员、用药参考会员与医脉通超级会员（含指南、文献王、用药参考、知识库等权益），另有 MedSeeker AI 会员。",
+      "officialUrl": "https://apps.apple.com/cn/app/id694925256",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id694925256",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id694925256",
+      "tags": [
+        "临床指南",
+        "用药参考",
+        "医生工具"
+      ],
+      "highlights": [
+        "万份临床指南检索、翻译与 PDF 下载",
+        "3 万份原版药品说明书与诊疗知识库",
+        "超级会员含指南、文献王、用药参考、知识库等权益"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购（2026-12-18）；医脉通官网 medlive.cn 在本环境直连失败（重定向循环），故以 App Store 为官方价格来源（产品页亦写明指南连续包月 ¥19/月）。同一权益存在多档 A/B/促销 SKU：指南 VIP 连续包月 ¥19；指南连续包年 ¥158（另有 ¥98/¥108/¥118/¥128/¥138/¥148/¥153/¥168 等年付 SKU）；知识库会员 1 个月 ¥18、3 个月 ¥40、1 年 ¥98；超级会员 1 年有 ¥298/¥308/¥338/¥348 多档（另有 ¥268）；MedSeeker 会员连续包月 ¥29.9、1 年 ¥48–¥338 多档；指南+用药/知识库/文献王联合会员及半年、2–5 年等 SKU 未逐一列出。本表取常用基础档与超级会员 ¥338 档，实际以 App 结算页为准。",
+      "plans": [
+        {
+          "id": "medlive-guide-auto-month",
+          "name": "指南 VIP 连续包月",
+          "tier": "指南VIP",
+          "cycle": "month",
+          "price": 19,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "医生 / 医学生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "自动续费；App Store 产品页订阅说明示例价 ¥19/月；另有单次购买指南月度会员 ¥12–¥30 多档。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id694925256",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 19,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id694925256"
+            }
+          ]
+        },
+        {
+          "id": "medlive-guide-auto-year",
+          "name": "指南 VIP 连续包年",
+          "tier": "指南VIP",
+          "cycle": "year",
+          "price": 158,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "医生 / 医学生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "自动续费；另有 ¥98–¥168 多档年度/促销 SKU；半年 ¥50–¥88 未列入。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id694925256",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 158,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id694925256"
+            }
+          ]
+        },
+        {
+          "id": "medlive-knowledge-month",
+          "name": "知识库会员 1 个月",
+          "tier": "知识库会员",
+          "cycle": "month",
+          "price": 18,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "医生 / 医学生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限一次性购买。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id694925256",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 18,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id694925256"
+            }
+          ]
+        },
+        {
+          "id": "medlive-knowledge-quarter",
+          "name": "知识库会员 3 个月",
+          "tier": "知识库会员",
+          "cycle": "quarter",
+          "price": 40,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "医生 / 医学生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限一次性购买。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id694925256",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 40,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id694925256"
+            }
+          ]
+        },
+        {
+          "id": "medlive-knowledge-year",
+          "name": "知识库会员 1 年",
+          "tier": "知识库会员",
+          "cycle": "year",
+          "price": 98,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "医生 / 医学生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限一次性购买；另有指南+知识库联合会员 1 年 ¥178/¥208。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id694925256",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 98,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id694925256"
+            }
+          ]
+        },
+        {
+          "id": "medlive-super-year",
+          "name": "医脉通超级会员 1 年",
+          "tier": "医脉通超级会员",
+          "cycle": "year",
+          "price": 338,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "医生 / 医学生",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限 1 年，含临床指南、文献王、用药参考与知识库会员服务；另有 ¥268/¥298/¥308/¥348 等 SKU。",
+          "badge": "超级会员",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id694925256",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 338,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id694925256"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id694925256",
+          "title": "App Store 中国区 - 医脉通（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-18",
+      "confidence": "medium"
+    },
+    {
+      "id": "zhiyuan-jingluo",
+      "name": "知源经络穴位",
+      "englishName": "LightTCM",
+      "developer": "重庆知源健康管理有限公司（App Store 署名 Chongqing Lighting Travel Technology Co., Ltd.）",
+      "category": "health",
+      "subcategory": "中医 / 经络穴位学习",
+      "tagline": "3D 经络穴位与中医学习",
+      "description": "知源经络穴位（原中济经络穴位）是面向中医从业者、医学生及中医养生爱好者的 3D 经络穴位与人体解剖学习平台，提供 3D 经络穴位模型、进针透视动画、分步定位取穴、解剖叠加与 AI 舌诊/面诊/体质检测等功能。会员可解锁 3D 模型、进针动画、针刺断层图、经络知识库与专属客服等权益。",
+      "officialUrl": "https://www.lighttcm.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1554030035",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1554030035",
+      "tags": [
+        "中医",
+        "经络穴位",
+        "3D解剖"
+      ],
+      "highlights": [
+        "3D 经络穴位模型、进针透视动画与分步定位取穴",
+        "3D 解剖叠加与国家标准经穴挂图",
+        "AI 舌诊、面诊、手诊与体质检测"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自中国区 App Store 内购（2026-12-18）；官网 lighttcm.com 可访问并展示《知源经络穴位付费会员服务协议》（开发者为重庆知源健康管理有限公司，App Store 署名 Chongqing Lighting Travel Technology Co., Ltd.）。App 内同时存在「会员」与「完整版」两套档位及多档促销 SKU：连续包月 ¥38（另有 ¥58）、会员月卡 ¥48（另有描述为完整版的 ¥78 月卡）、会员季度卡 ¥38、会员年卡 ¥138（另有 ¥128 非订阅 SKU）、完整版三个月 ¥98、完整版一年 ¥198、完整版三年 ¥258、完整版终身 ¥698；另有会员三年卡 ¥198、终身会员 ¥358、永久卡 ¥388 及视频课程/单次面诊等一次性 SKU，未逐一列入。本表保留 5 个常用周期档；「完整版」与「会员」权益差异及促销价以 App 内说明/结算页为准。",
+      "plans": [
+        {
+          "id": "zhiyuan-jingluo-auto-month",
+          "name": "连续包月",
+          "tier": "完整版（连续订阅）",
+          "cycle": "month",
+          "price": 38,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "中医从业者 / 医学生 / 中医爱好者",
+          "requires": null,
+          "familyMembers": null,
+          "note": "自动续费；订阅组名称为「知源经络穴位完整版」；另有 ¥58 连续包月 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1554030035",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 38,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1554030035"
+            }
+          ]
+        },
+        {
+          "id": "zhiyuan-jingluo-month",
+          "name": "会员月卡",
+          "tier": "会员",
+          "cycle": "month",
+          "price": 48,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "中医从业者 / 医学生 / 中医爱好者",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限一次性购买；另有描述为「完整版」的 ¥78 月卡 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1554030035",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 48,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1554030035"
+            }
+          ]
+        },
+        {
+          "id": "zhiyuan-jingluo-quarter",
+          "name": "完整版三个月",
+          "tier": "完整版",
+          "cycle": "quarter",
+          "price": 98,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "中医从业者 / 医学生 / 中医爱好者",
+          "requires": null,
+          "familyMembers": null,
+          "note": "完整版档位，固定期限 3 个月；另有「会员季度卡」¥38 促销 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1554030035",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 98,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1554030035"
+            }
+          ]
+        },
+        {
+          "id": "zhiyuan-jingluo-year",
+          "name": "会员年卡",
+          "tier": "会员",
+          "cycle": "year",
+          "price": 138,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "中医从业者 / 医学生 / 中医爱好者",
+          "requires": null,
+          "familyMembers": null,
+          "note": "固定期限 1 年；另有 ¥128 非订阅年卡 SKU。",
+          "badge": "年卡",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1554030035",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 138,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1554030035"
+            }
+          ]
+        },
+        {
+          "id": "zhiyuan-jingluo-full-year",
+          "name": "完整版一年",
+          "tier": "完整版",
+          "cycle": "year",
+          "price": 198,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板（以官方说明为准）",
+          "kind": "personal",
+          "audience": "中医从业者 / 医学生 / 中医爱好者",
+          "requires": null,
+          "familyMembers": null,
+          "note": "完整版档位，固定期限 1 年；另有完整版三年 ¥258、完整版终身 ¥698。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1554030035",
+          "lastChecked": "2026-12-18",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-18",
+              "price": 198,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1554030035"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1554030035",
+          "title": "App Store 中国区 - 知源经络穴位（内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-18"
+        },
+        {
+          "url": "https://www.lighttcm.com/prime-membership-contract",
+          "title": "知源经络穴位付费会员服务协议（官方）",
+          "type": "official",
+          "accessedAt": "2026-12-18"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-18",
+      "confidence": "medium"
+    }
+  ]
+}

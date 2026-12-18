@@ -1222,6 +1222,11 @@ function briefItem(item, score = null) {
  * 返回 { results: Map<planId, match>, diagnostics: Map<planId, diag> }
  */
 export function matchPlans({ plans, items, persistedMapping = {}, overrides = {}, appStoreId = '', appName = '', now = nowIso() }) {
+  // 人工标记「保留基线、不参与自动匹配」：override 设为 __manual__ / manual / skip / false / { skip: true }
+  const isManualSkip = (v) =>
+    v === false || v === 'manual' || v === 'manual-skip' || v === '__manual__' || v === 'skip' ||
+    (v && typeof v === 'object' && (v.skip === true || v.manual === true));
+  const skipIds = new Set(plans.filter((rec) => isManualSkip(overrides?.[rec.plan.id])).map((rec) => rec.plan.id));
   const eligibleItems = items.filter((it) => it.isMembership);
   const itemKey = (it) => it.key;
   const usedKeys = new Set();
@@ -1233,7 +1238,7 @@ export function matchPlans({ plans, items, persistedMapping = {}, overrides = {}
     const pre = precomputePlan(rec);
     preByPlan.set(rec.plan.id, pre);
     diagnostics.set(rec.plan.id, {
-      reason: null,
+      reason: skipIds.has(rec.plan.id) ? 'manual-skip' : null,
       stageA: [],
       stageB: null,
       rejectCounts: {},
@@ -1247,6 +1252,7 @@ export function matchPlans({ plans, items, persistedMapping = {}, overrides = {}
   // --- 0/1) override 与持久化映射 -----------------------------------------
   for (const rec of plans) {
     const planId = rec.plan.id;
+    if (skipIds.has(planId)) continue;
     const diag = diagOf(rec);
     const override = overrides?.[planId];
     const overrideOffer = typeof override === 'string' ? override : override?.offerName;
@@ -1286,6 +1292,7 @@ export function matchPlans({ plans, items, persistedMapping = {}, overrides = {}
   // --- Stage A：名称/档位/价格相似度 ---------------------------------------
   for (const rec of plans) {
     const planId = rec.plan.id;
+    if (skipIds.has(planId)) continue;
     if (results.has(planId)) continue;
     const pre = preByPlan.get(planId);
     const diag = diagOf(rec);
@@ -1359,6 +1366,7 @@ export function matchPlans({ plans, items, persistedMapping = {}, overrides = {}
   const stageBClaims = new Map(); // groupKey -> [{ rec, items, item }]
   for (const rec of plans) {
     const planId = rec.plan.id;
+    if (skipIds.has(planId)) continue;
     if (results.has(planId)) continue;
     const pre = preByPlan.get(planId);
     const diag = diagOf(rec);
@@ -1400,6 +1408,7 @@ export function matchPlans({ plans, items, persistedMapping = {}, overrides = {}
     }
     const { rec, items: groupItems } = claims[0];
     const planId = rec.plan.id;
+    if (skipIds.has(planId)) continue;
     if (results.has(planId)) continue;
     const item = pickCanonical(groupItems);
     if (usedKeys.has(itemKey(item))) continue;
@@ -1426,6 +1435,7 @@ export function matchPlans({ plans, items, persistedMapping = {}, overrides = {}
   const genericClaims = new Map();
   for (const rec of plans) {
     const planId = rec.plan.id;
+    if (skipIds.has(planId)) continue;
     if (results.has(planId)) continue;
     const pre = preByPlan.get(planId);
     const diag = diagOf(rec);
@@ -1470,6 +1480,7 @@ export function matchPlans({ plans, items, persistedMapping = {}, overrides = {}
     }
     const { rec, items: groupItems } = claims[0];
     const planId = rec.plan.id;
+    if (skipIds.has(planId)) continue;
     if (results.has(planId)) continue;
     const item = pickCanonical(groupItems);
     if (usedKeys.has(itemKey(item))) continue;
@@ -1518,7 +1529,8 @@ export function matchPlans({ plans, items, persistedMapping = {}, overrides = {}
   // 也利用上一轮持久化映射里记录的订阅族信息（本轮未命中的方案可以先学习已命中方案的档位）
   for (const rec of plans) {
     if (results.has(rec.plan.id)) continue;
-    const mapping = persistedMapping?.[rec.plan.id];
+      if (skipIds.has(rec.plan.id)) continue;
+      const mapping = persistedMapping?.[rec.plan.id];
     if (mapping?.familyKey && mapping?.tierIdentity && NAME_BASED.has(String(mapping.firstMatchedBy || ''))) {
       // 仅采用与本轮学习一致的档位信息；映射自带 tier 时也纳入学习
       const pre = preByPlan.get(rec.plan.id);
@@ -1536,6 +1548,7 @@ export function matchPlans({ plans, items, persistedMapping = {}, overrides = {}
 
   for (const rec of plans) {
     const planId = rec.plan.id;
+    if (skipIds.has(planId)) continue;
     if (results.has(planId)) continue;
     const pre = preByPlan.get(planId);
     const diag = diagOf(rec);
@@ -1580,6 +1593,7 @@ export function matchPlans({ plans, items, persistedMapping = {}, overrides = {}
   // --- 未匹配诊断 ----------------------------------------------------------
   for (const rec of plans) {
     const planId = rec.plan.id;
+    if (skipIds.has(planId)) continue;
     if (results.has(planId)) continue;
     const pre = preByPlan.get(planId);
     const diag = diagOf(rec);

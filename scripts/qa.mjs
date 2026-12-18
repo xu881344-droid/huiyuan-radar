@@ -111,6 +111,7 @@ async function shot(page, name, fullPage = false) {
   check('首页标题统计', (await page.locator('.hero__title').innerText()).includes(`${SERVICE_COUNT} 个国产会员`));
   check('首页展示优惠', (await page.locator('.deal-card').count()) >= 10);
   check('首页应用数', (await page.locator('.app-row').count()) === SERVICE_COUNT, `期望 ${SERVICE_COUNT}`);
+  check('首页提供 16 个品类筛选', (await page.locator('.home-categories .chip').count()) === 17, `实际 ${await page.locator('.home-categories .chip').count()}（含全部）`);
   check('有达到目标价时展示提醒条', (await page.locator('.alert-banner').count()) === 1);
   await shot(page, '01-home');
   await page.evaluate(() => document.querySelector('#deals')?.scrollIntoView({ block: 'start' }));
@@ -171,6 +172,12 @@ async function shot(page, name, fullPage = false) {
   check('搜索「学生」有结果', (await page.locator('.app-row').count()) >= 8);
   check('搜索结果展示匹配方案', (await page.locator('.app-row__hint').count()) >= 3);
   await shot(page, '12-search-results');
+  for (const [keyword, expected] of [['Soul', 'Soul'], ['同花顺', '同花顺'], ['开市客', '开市客']]) {
+    await page.locator('.search-topbar input').fill(keyword);
+    await page.waitForTimeout(450);
+    const firstName = (await page.locator('.app-row__name').first().innerText().catch(() => '')).trim();
+    check(`搜索新应用「${keyword}」命中`, firstName.includes(expected), firstName);
+  }
 
   // 比价
   await go(page, '/compare', '.segmented');
@@ -181,6 +188,11 @@ async function shot(page, name, fullPage = false) {
   await page.waitForTimeout(450);
   check('视频榜包含至少 9 个应用', (await page.locator('.compare-row').count()) >= 9);
   await shot(page, '14-compare-video');
+  check('比价提供 16 个品类', (await page.locator('.compare-categories .chip').count()) === 16, `实际 ${await page.locator('.compare-categories .chip').count()}`);
+  await page.getByRole('button', { name: '体育' }).click();
+  await page.waitForTimeout(450);
+  check('体育榜包含至少 5 个应用', (await page.locator('.compare-row').count()) >= 5, `实际 ${await page.locator('.compare-row').count()}`);
+  await shot(page, '14b-compare-sports');
   await page.getByRole('tab', { name: /组合算账/ }).click();
   await page.waitForTimeout(350);
   await shot(page, '15-combo-empty');

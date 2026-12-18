@@ -120,7 +120,7 @@ export function HomePage() {
             <br />
             <span className="hero__num">{stats.plans}</span> 种订阅方案
           </h1>
-          <p className="hero__sub">AI、视频、体育、音乐、阅读、办公、设计、学习、健康、生活、电商、出行、社交、游戏、母婴、金融——16 大品类，标出官方优惠与年付折算。</p>
+          <p className="hero__sub">AI、视频、体育、音乐、阅读、健康、电商、出行、社交、游戏等 16 大品类。</p>
           <div className="hero__actions">
             <button
               type="button"
