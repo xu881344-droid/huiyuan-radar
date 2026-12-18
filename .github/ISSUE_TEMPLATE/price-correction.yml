@@ -1,0 +1,60 @@
+name: 价格纠错
+description: 发现某个应用/方案的价格、权益或来源有误？请提供可核验的依据。
+title: "[价格纠错] 应用名 / 方案名"
+labels: ["price-correction", "data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢纠错！请尽量提供**可公开访问的来源**（官方价格页 / 中国区 App Store 内购页 / 官方公告）。
+        没有来源的价格不会被直接采用；活动价请注明活动时间。
+  - type: input
+    id: app
+    attributes:
+      label: 应用名称
+      placeholder: 例如：爱奇艺
+    validations:
+      required: true
+  - type: input
+    id: plan
+    attributes:
+      label: 方案名称
+      placeholder: 例如：黄金VIP 连续包年
+    validations:
+      required: true
+  - type: input
+    id: current
+    attributes:
+      label: 页面当前显示的价格 / 权益
+      placeholder: 例如：¥258/年；当前页面写的是 258
+    validations:
+      required: true
+  - type: input
+    id: correct
+    attributes:
+      label: 正确的价格 / 权益
+      placeholder: 例如：官方结算页 ¥238/年
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 来源 URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: checked
+    attributes:
+      label: 你看到该价格的日期
+      placeholder: 2026-12-18
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充说明 / 截图
+      description: 可拖入截图；活动价、学生价、首月价、渠道差异请说明。
+      placeholder: 例如：仅限新用户首月；官网活动到 12-31；iOS 端内购价不同。
+    validations:
+      required: false

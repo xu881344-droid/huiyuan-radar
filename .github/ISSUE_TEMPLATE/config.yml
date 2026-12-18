@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 在线体验（静态演示）
+    url: https://xu881344-droid.github.io/huiyuan-radar/
+    about: 无需安装，直接浏览 266 个应用 / 1,286 个方案（静态快照，不自动更新）。
+  - name: 下载 Android APK / Web 包
+    url: https://github.com/xu881344-droid/huiyuan-radar/releases/latest
+    about: 从 Releases 下载最新 APK 与静态 Web 包。
+  - name: 数据口径与覆盖说明
+    url: https://github.com/xu881344-droid/huiyuan-radar/blob/master/docs/COVERAGE_AND_GAPS.md
+    about: 已收录、未纳入原因、低置信项与下一轮缺口。

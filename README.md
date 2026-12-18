@@ -8,9 +8,13 @@
 
 国产应用会员价格与关注清单：App Store 式浏览 × Pinlist 式关注清单，本地优先、可自托管。
 
+[English](README.en.md) | 简体中文
+
 [![apps](https://img.shields.io/badge/应用-266-0D8CE8)](https://github.com/xu881344-droid/huiyuan-radar)
 [![plans](https://img.shields.io/badge/方案-1,286-0D8CE8)](https://github.com/xu881344-droid/huiyuan-radar)
 [![categories](https://img.shields.io/badge/品类-16-0D8CE8)](https://github.com/xu881344-droid/huiyuan-radar)
+[![CI](https://github.com/xu881344-droid/huiyuan-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/xu881344-droid/huiyuan-radar/actions/workflows/ci.yml)
+[![Deploy Pages](https://github.com/xu881344-droid/huiyuan-radar/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/xu881344-droid/huiyuan-radar/actions/workflows/deploy-pages.yml)
 [![license](https://img.shields.io/badge/license-MIT-2EA44F)](LICENSE)
 
 [在线体验](https://xu881344-droid.github.io/huiyuan-radar/) · [下载 Android APK](https://github.com/xu881344-droid/huiyuan-radar/releases/latest) · [覆盖与缺口](docs/COVERAGE_AND_GAPS.md) · [实时更新说明](docs/LIVE_UPDATE.md)
@@ -212,12 +216,15 @@ pnpm android:build   # 需 JDK 21 + Android SDK；可先跑 scripts/android-setu
 
 ## 参与贡献
 
-欢迎 Issue / PR：
+欢迎 Issue / PR；详细规范见 **[CONTRIBUTING.md](CONTRIBUTING.md)**，Issue 表单已准备好（价格纠错 / 新增应用 / Bug）。
 
 - **价格纠错**：请附应用名、方案名、当前官方价、来源 URL 与截图/日期；不接受无来源价格。
 - **新增应用**：先确认有公开、周期性的付费会员/订阅，并按 `research/SCHEMA.md` / `research/extra3-BRIEF.md` 提交数据；不收录一次性购买、课程包、游戏内购或企业版。
 - **代码/界面**：请先开 Issue 说明想法；保持轻量、无追踪、可离线。
 - **边界项/低置信项**：欢迎提供官方当前价或指出错误，我们会复核后更新。
+- **安全**：请按 [SECURITY.md](SECURITY.md) 私下报告，不要在公开 Issue 贴利用细节或敏感信息。
+
+CI 会在 push/PR 时跑类型检查与构建；`master` 推送后自动部署到 GitHub Pages（见 `.github/workflows/`）。版本历史见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## License
 

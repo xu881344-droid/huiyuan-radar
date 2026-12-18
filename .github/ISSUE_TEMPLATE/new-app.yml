@@ -1,0 +1,74 @@
+name: 新增应用 / 新方案
+description: 推荐一个尚未收录、且有公开付费会员/订阅的应用。
+title: "[新增应用] 应用名称"
+labels: ["new-app", "data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        收录口径：**有公开、周期性的付费会员/订阅**（连续包月/季/年、月/季/年卡、学生/家庭/TV/联合等）。
+        不收录：一次性购买、积分包、课程包、游戏内购/战令、企业版、银行积分、无公开价的服务。
+        提交前请先搜索 [catalog.json](https://github.com/xu881344-droid/huiyuan-radar/blob/master/src/data/catalog.json) 是否已收录。
+  - type: input
+    id: app
+    attributes:
+      label: 应用名称
+      placeholder: 例如：某应用
+    validations:
+      required: true
+  - type: input
+    id: store
+    attributes:
+      label: 中国区 App Store 链接
+      placeholder: https://apps.apple.com/cn/app/id...
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 建议品类
+      options:
+        - AI 助手与创作
+        - 视频与直播
+        - 体育与赛事
+        - 音乐与音频
+        - 阅读与社区
+        - 网盘与办公
+        - 设计与剪辑
+        - 学习与考试
+        - 健康与医疗
+        - 生活与美食
+        - 电商与购物
+        - 出行与旅行
+        - 社交与婚恋
+        - 游戏与加速
+        - 母婴与亲子
+        - 金融与理财
+        - 其他 / 不确定
+    validations:
+      required: true
+  - type: textarea
+    id: plans
+    attributes:
+      label: 会员方案与价格
+      description: 请列出你能核验的方案（名称、周期、价格、是否自动续费）与来源 URL。
+      placeholder: |
+        例：
+        - 连续包月 ¥25/月（自动续费）https://...
+        - 连续包年 ¥198/年（自动续费）https://...
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 官方价格页 / App Store 内购页
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: checked
+    attributes:
+      label: 核验日期
+      placeholder: 2026-12-18
+    validations:
+      required: true

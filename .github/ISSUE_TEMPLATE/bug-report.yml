@@ -1,0 +1,48 @@
+name: Bug / 使用问题
+description: 页面、功能、构建、安装或数据同步出现问题。
+title: "[Bug] 简要描述"
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么
+      description: 请写清楚页面/功能、预期结果与实际结果。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开 ...
+        2. 点击 ...
+        3. 看到 ...
+    validations:
+      required: true
+  - type: dropdown
+    id: env
+    attributes:
+      label: 使用方式
+      options:
+        - 在线体验（GitHub Pages）
+        - Android APK
+        - 自托管 pnpm live
+        - 开发模式 pnpm dev
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: 环境 / 版本
+      placeholder: 例如：Windows 11 + Chrome 142；或 Android 14 + APK 0.3.0
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: 截图 / 日志 / 其他
+      description: 可拖入截图；如果是自托管，请附 `pnpm live` 或浏览器控制台的相关日志（不要贴 token/密钥）。
+    validations:
+      required: false
