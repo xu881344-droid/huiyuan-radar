@@ -25,5 +25,6 @@ legal.config.local.json
 
 # 本地打包产物（体积较大；交付时另行提供）
 release/*.apk
+release/*.zip
 release/logs/
 *.keystore

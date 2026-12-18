@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 <img src="app-store-assets/AppIcon-1024.png" width="104" alt="会员雷达 App 图标" />
 
@@ -76,13 +76,13 @@
 |---|---|---|
 | `huiyuan-radar-0.3.0-debug.apk` | 9.26 MB | **首选测试包**；未开 R8，行为最接近 PWA |
 | `huiyuan-radar-0.3.0-release.apk` | 5.67 MB | R8 精简版，体积更小 |
-| `huiyuan-radar-0.3.0-web.zip` | — | 静态 Web 包（`dist/`），解压后任意静态服务器/对象存储即可托管 |
+| `huiyuan-radar-0.3.0-web.zip` | 2.09 MB | 静态 Web 包（`dist/`），解压后任意静态服务器/对象存储即可托管 |
 
 - 包名 `com.huiyuan.radar`；`minSdk 26`（Android 8.0+）/ `targetSdk 37`；versionName `0.3.0` / versionCode `3`。
 - 两个 APK 都是 **debug 签名**（测试包，**不能上架应用商店**），同一台手机只装一个即可。
 - 安装：传到手机 → 文件管理器点击安装 → 允许“安装未知应用”；或 `adb install -r huiyuan-radar-0.3.0-debug.apk`。
 - 内置 2026-12-18 快照；**手机端自动更新**需部署自己的 HTTPS 实时服务，并在构建时设置 `VITE_CATALOG_URL`（见下文）。
-- SHA-256 见 [release/SHA256SUMS.txt](release/SHA256SUMS.txt) 与 Release 说明。
+- SHA-256 见 [release/SHA256SUMS.txt](release/SHA256SUMS.txt) 与 Release 说明；版本变更见 [docs/RELEASE_V0.3.0.md](docs/RELEASE_V0.3.0.md)。
 
 > iOS：仓库包含 Capacitor iOS 工程（`ios/`，0.3.0 Build 3），但**没有预编译 IPA，也未提交 App Store**；需要 Mac + Xcode 自行构建（见 [docs/IOS_BUILD.md](docs/IOS_BUILD.md)）。
 
