@@ -1,0 +1,1769 @@
+{
+  "meta": {
+    "researchedAt": "2026-12-16",
+    "categories": ["shopping", "travel"],
+    "notes": "第三轮品类扩充·电商/购物 + 出行/旅行批次：共 16 个应用（shopping 6、travel 10）、33 个方案。价格核验以 2026-12-16 为准：飞常准取中国区 App Store 内购（Pro+连续包月 ¥18/月，high）；首旅如家取官方新家宾卡销售页（¥169/年，high）；其余应用 App Store 内购列表无订阅项，价格来自官方会员条款/官方活动页、权威媒体或第三方渠道标价，均按证据强度标注 confidence（medium/low），并逐条在 priceNote 与 extra3-shopping-travel-notes.md 说明。得物、考拉海购、天猫国际、1688、抖音商城、快手小店、永辉、大润发等因无公开付费会员、仅商家会员、App 已下架/会员不可核验等原因列入 gaps，未收录。"
+  },
+  "services": [
+    {
+      "id": "costco",
+      "name": "开市客",
+      "englishName": "Costco",
+      "developer": "Costco (China) Investment Co., Ltd.",
+      "category": "shopping",
+      "subcategory": "会员制仓储超市",
+      "tagline": "会员制仓储会员店",
+      "description": "开市客（Costco）是会员制仓储式超市，消费者须持有效会员卡方可进店购物。中国大陆地区会员分为金星会员与企业会员，主卡年费均为 299 元/年；主卡可免费办理 1 张家庭卡，企业主卡最多可申请 6 张企业副卡。",
+      "officialUrl": "https://www.costco.com.cn/",
+      "officialPriceUrl": "https://www.costco.com.cn/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1457942022",
+      "tags": ["会员制商超", "金星会员", "家庭卡"],
+      "highlights": [
+        "金星主卡 299 元/年，可免费办 1 张家庭卡",
+        "企业主卡 299 元/年，最多申请 6 张企业副卡（299 元/年/张）",
+        "会员卡在全球 Costco 卖场通用（章程口径）"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "两档主卡均为 299 元/年（12 个月），未发现月卡/季卡；家庭卡免费、企业副卡 299 元/年/张。会员章程由平安银行渠道转载，2026-06 媒体报道亦确认大陆会员 299 元/年；App Store 内购列表为空，会员在官网/APP/门店办理。",
+      "plans": [
+        {
+          "id": "costco-gold-star-year",
+          "name": "金星会员年卡",
+          "tier": "金星会员",
+          "cycle": "year",
+          "price": 299,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "线下卖场 / Costco App / 官网 / 微信公众号",
+          "kind": "personal",
+          "audience": "个人/家庭（含 1 张免费家庭卡）",
+          "requires": null,
+          "familyMembers": 2,
+          "note": "年费 299 元，有效期 12 个月；每位主卡可办理 1 张免费家庭卡（须与主卡人居住于共同地址且年满 18 岁）；会员卡仅限本人使用，进店/结账须出示会员卡或电子会员卡。",
+          "badge": "含家庭卡",
+          "recommended": true,
+          "sourceUrl": "https://b.pingan.com.cn/creditcard/huodong/fujian/costco/hygl.shtml",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 299,
+              "note": "当前年费（《中国大陆地区Costco会员章程》口径）",
+              "sourceUrl": "https://b.pingan.com.cn/creditcard/huodong/fujian/costco/hygl.shtml"
+            }
+          ]
+        },
+        {
+          "id": "costco-business-main-year",
+          "name": "企业会员主卡年卡",
+          "tier": "企业会员",
+          "cycle": "year",
+          "price": 299,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "线下卖场 / Costco App / 官网",
+          "kind": "other",
+          "audience": "企业/个体工商户",
+          "requires": "申请人须为营利法人、事业单位、社会团体、基金会或社会服务机构的法定代表人，或个体工商户/农村承包经营户负责人",
+          "familyMembers": null,
+          "note": "企业主卡年费 299 元/年；最多可申请 6 张企业副卡（每张 299 元/年）；可办理 1 张免费家庭卡；续约仅主卡人可办理。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://b.pingan.com.cn/creditcard/huodong/fujian/costco/hygl.shtml",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 299,
+              "note": "当前年费（会员章程口径）",
+              "sourceUrl": "https://b.pingan.com.cn/creditcard/huodong/fujian/costco/hygl.shtml"
+            }
+          ]
+        },
+        {
+          "id": "costco-business-addon-year",
+          "name": "企业副卡年卡",
+          "tier": "企业会员",
+          "cycle": "year",
+          "price": 299,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "线下卖场 / Costco App",
+          "kind": "other",
+          "audience": "企业会员的副卡持卡人",
+          "requires": "须先持有企业主卡",
+          "familyMembers": null,
+          "note": "每张企业副卡年费 299 元/年；每张企业主卡最多申请 6 张；主卡过期后副卡同时失效。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://b.pingan.com.cn/creditcard/huodong/fujian/costco/hygl.shtml",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 299,
+              "note": "当前年费（会员章程口径）",
+              "sourceUrl": "https://b.pingan.com.cn/creditcard/huodong/fujian/costco/hygl.shtml"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://b.pingan.com.cn/creditcard/huodong/fujian/costco/hygl.shtml",
+          "title": "《中国大陆地区 Costco 会员章程》（平安银行渠道转载，金星/企业主卡 299 元/年、家庭卡与副卡规则）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.toutiao.com/article/7644382896232432182/",
+          "title": "21 世纪经济报道：开市客 Costco 入驻京东（已开通 Costco 会员 299 元/年，非会员按高 20% 结算）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id1457942022",
+          "title": "App Store 中国区：开市客（内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.costco.com.cn/",
+          "title": "开市客中国官网（会员章程中列明的续约/办卡渠道）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "haiziwang",
+      "name": "孩子王",
+      "englishName": "Kidswant",
+      "developer": "上海童渠信息技术有限公司（App Store 显示 Shanghai Tongqu Information Technology Co., Ltd.）",
+      "category": "shopping",
+      "subcategory": "母婴零售会员店",
+      "tagline": "亲子家庭购物与育儿服务",
+      "description": "孩子王是面向亲子家庭的一站式购物与育儿服务平台，除免费成长型会员外，还提供付费黑金会员。黑金会员分轻享卡（99 元/年）与成长卡（199 元/年）两档，在成长型会员权益基础上增加开卡礼、返现、生日礼等权益。",
+      "officialUrl": "https://www.haiziwang.com/",
+      "officialPriceUrl": "https://www.haiziwang.com/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id974534776",
+      "tags": ["母婴零售", "黑金会员", "付费会员"],
+      "highlights": [
+        "黑金轻享卡 99 元/年、黑金成长卡 199 元/年",
+        "成长卡含开卡礼、全年 2% 返现、每周三 5% 返现（2026-06 报道）",
+        "黑金会员在成长型会员权益基础上叠加付费权益"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "黑金会员分 99 元/年轻享卡与 199 元/年成长卡（中国药店、行业研究口径）；2026-06 报道确认成长卡年费 199 元，导购所称“年费只需 69 元”是扣除 50 元无门槛券、50 元生日券及 3 次游园卡后的折算，不是标价。App Store 内购列表为空，会员在门店/App 内开通。",
+      "plans": [
+        {
+          "id": "haiziwang-black-lite-year",
+          "name": "黑金轻享卡年卡",
+          "tier": "黑金·轻享卡",
+          "cycle": "year",
+          "price": 99,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "孩子王 App / 门店",
+          "kind": "personal",
+          "audience": "个人/家庭",
+          "requires": null,
+          "familyMembers": null,
+          "note": "99 元/年，享成长试验站 12 次等 6 项权益（中国药店口径）；具体权益以孩子王 App 内展示为准。",
+          "badge": "入门档",
+          "recommended": false,
+          "sourceUrl": "http://www.ydzz.com/zgyd.php?col=22&file=66544",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 99,
+              "note": "当前年费（中国药店口径）",
+              "sourceUrl": "http://www.ydzz.com/zgyd.php?col=22&file=66544"
+            }
+          ]
+        },
+        {
+          "id": "haiziwang-black-growth-year",
+          "name": "黑金成长卡年卡",
+          "tier": "黑金·成长卡",
+          "cycle": "year",
+          "price": 199,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "孩子王 App / 门店",
+          "kind": "personal",
+          "audience": "个人/家庭",
+          "requires": null,
+          "familyMembers": null,
+          "note": "199 元/年，含开卡礼、全年 2% 返现、每周三 5% 返现及生日礼等；2026-06 报道导购口径“年费 199 元减 50 元无门槛券、50 元生日券、3 次游园卡折合 69 元”。",
+          "badge": "2%返现",
+          "recommended": true,
+          "sourceUrl": "https://36kr.com/p/3869744884956036",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 199,
+              "note": "当前年费（36氪 2026-06-26 报道口径）",
+              "sourceUrl": "https://36kr.com/p/3869744884956036"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://36kr.com/p/3869744884956036",
+          "title": "36氪：母婴界的“山姆”孩子王，卖完奶粉又去搞头疗（黑金会员年费 199 元，返现与扣券折算）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "http://www.ydzz.com/zgyd.php?col=22&file=66544",
+          "title": "中国药店：孩子王“黑金会员”这样精准运营（99 元/年轻享卡、199 元/年成长卡）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.sgpjbg.com/labelsyh/shimeshidankejingji/1/7345438.html",
+          "title": "三个皮匠报告：孩子王会员体系与黑金付费制解析（成长卡 199 元/年、轻享卡 99 元/年）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id974534776",
+          "title": "App Store 中国区：孩子王（内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.haiziwang.com/",
+          "title": "孩子王官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "watsons",
+      "name": "屈臣氏",
+      "englishName": "Watsons",
+      "developer": "Guangzhou Watson's Personal Care Stores Limited（广州屈臣氏个人用品商店有限公司）",
+      "category": "shopping",
+      "subcategory": "美妆个护零售",
+      "tagline": "美妆个护连锁零售",
+      "description": "屈臣氏是美妆、个人护理与健康产品连锁零售商，除免费会员外还销售付费会员卡。2025 年上半年起推出 99 元年卡，此前还销售 19.9 元 30 天会员，会员可享会员价、积分与优惠券。",
+      "officialUrl": "https://www.watsons.com.cn/",
+      "officialPriceUrl": "https://www.watsons.com.cn/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1181251682",
+      "tags": ["美妆个护", "付费会员", "年卡"],
+      "highlights": [
+        "99 元年卡，每月 5 日/25 日可返 25 元积分",
+        "30 天会员 19.9 元，含会员价与优惠券（2023-12 银行活动页口径）",
+        "200+ 款指定商品会员价低至 5 折起（30 天会员页口径）"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "99 元年卡自 2025 年上半年推出；99 元为年卡服务费而非储值，每月 5 日或 25 日可返 25 元，单笔消费满 50 元方可抵扣。19.9 元 30 天会员为 2023-12 银行活动页口径，当前是否仍在售未核实。App Store 内购列表为空，会员在门店/App 内开通。",
+      "plans": [
+        {
+          "id": "watsons-annual-99",
+          "name": "屈臣氏年卡",
+          "tier": "年卡",
+          "cycle": "year",
+          "price": 99,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "屈臣氏 App / 门店 / 小程序",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "99 元/年；非储值卡，每月 5 日/25 日返 25 元积分，单笔消费满 50 元方可抵扣；有用户反馈导购话术容易误解为充值卡，且每月返的 25 元使用门槛较硬。",
+          "badge": "年卡",
+          "recommended": true,
+          "sourceUrl": "http://m.cbndata.com/information/294917",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 99,
+              "note": "当前年卡价（CBNData 2026-01-20 转载《灵兽》报道）",
+              "sourceUrl": "http://m.cbndata.com/information/294917"
+            }
+          ]
+        },
+        {
+          "id": "watsons-30day-19.9",
+          "name": "屈臣氏 30 天会员",
+          "tier": "30 天会员",
+          "cycle": "month",
+          "price": 19.9,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "屈臣氏 App / 门店",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "19.9 元/30 天，含指定商品会员价、积分、全场券及价值 50 元+品牌品类券；数据来自 2023-12 银行活动页，当前在售情况与价格未核实。",
+          "badge": "30天",
+          "recommended": false,
+          "sourceUrl": "https://www.abchina.com/cn/personalservices/abcpromotion/National/W020231212494126209080.pdf",
+          "lastChecked": "2026-12-16",
+          "confidence": "low",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 19.9,
+              "note": "2023-12 农业银行活动页标价（可能已调整）",
+              "sourceUrl": "https://www.abchina.com/cn/personalservices/abcpromotion/National/W020231212494126209080.pdf"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "http://m.cbndata.com/information/294917",
+          "title": "CBNData（转载《灵兽》）：被诟病的会员卡——屈臣氏 99 元年卡，每月返 25 元积分（2026-01-20）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.abchina.com/cn/personalservices/abcpromotion/National/W020231212494126209080.pdf",
+          "title": "农业银行活动页：屈臣氏 30 天会员，19.9 元，有效期 30 天（2023-12）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id1181251682",
+          "title": "App Store 中国区：屈臣氏（内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.watsons.com.cn/",
+          "title": "屈臣氏中国官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "dmall",
+      "name": "多点",
+      "englishName": "Dmall",
+      "developer": "多点新鲜(北京)电子商务有限公司",
+      "category": "shopping",
+      "subcategory": "生鲜商超会员",
+      "tagline": "物美系生鲜商超到家",
+      "description": "多点（Dmall）是物美集团旗下的生鲜商超到家平台，提供“尊享会员”付费会员服务。尊享会员包含月卡、年卡及 PLUS 年卡等形态，会员可享专属会员价、领券与免运费等权益。",
+      "officialUrl": "https://www.dmall.com/",
+      "officialPriceUrl": "https://www.dmall.com/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1002314698",
+      "tags": ["生鲜商超", "尊享会员", "月卡/年卡"],
+      "highlights": [
+        "尊享会员年卡 99.8 元（2026-08 应用介绍口径）",
+        "尊享会员含连续包月、年卡、PLUS 年卡等形态",
+        "仅 PLUS 年卡用户可享线下尊享会员价（用户截图口径）"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "官方未公开完整档位价格页；年卡 99.8 元来自 2026-08 第三方应用介绍，连续包月 10 元、PLUS 年卡 199 元来自 2023 年用户截图，档位与续费价口径不一（截图显示连续包月 10 元、下次续费 99 元），需以 App 结算页为准。",
+      "plans": [
+        {
+          "id": "dmall-monthly",
+          "name": "尊享会员连续包月",
+          "tier": "尊享会员",
+          "cycle": "month",
+          "price": 10,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "多点 App",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "用户截图显示连续包月 10 元、下次续费 99 元；续费周期与价格口径存疑，请以 App 内协议为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://www.xiaohongshu.com/discovery/item/64603d7d000000000800eb0c",
+          "lastChecked": "2026-12-16",
+          "confidence": "low",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 10,
+              "note": "2023 年用户截图标价（可能已调整）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/64603d7d000000000800eb0c"
+            }
+          ]
+        },
+        {
+          "id": "dmall-year",
+          "name": "尊享会员年卡",
+          "tier": "尊享会员",
+          "cycle": "year",
+          "price": 99.8,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "多点 App",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "99.8 元/年；含专属领券、专属会员价与尊享大礼包；用户口径称仅 PLUS 年卡可享线下尊享会员价。",
+          "badge": "年卡",
+          "recommended": true,
+          "sourceUrl": "https://www.njeis.cn/soft/5407.html",
+          "lastChecked": "2026-12-16",
+          "confidence": "low",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 99.8,
+              "note": "2026-08 第三方应用介绍标价",
+              "sourceUrl": "https://www.njeis.cn/soft/5407.html"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.njeis.cn/soft/5407.html",
+          "title": "多点网上商城应用介绍（2026-08-26 更新）：尊享会员 99.80/年卡",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/64603d7d000000000800eb0c",
+          "title": "小红书用户：多点尊享会员套餐（年卡 99 元、连续包月 10 元、PLUS 年卡 199 元）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id1002314698",
+          "title": "App Store 中国区：多点（内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.dmall.com/",
+          "title": "多点官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "low"
+    },
+    {
+      "id": "metro",
+      "name": "麦德龙",
+      "englishName": "METRO",
+      "developer": "上海麦德龙商贸有限公司（App Store 显示 Shanghai MDL Commerce & Trading Co., Ltd.）",
+      "category": "shopping",
+      "subcategory": "会员制仓储超市",
+      "tagline": "会员制批发与品质生活超市",
+      "description": "麦德龙（METRO）是会员制批发与品质生活超市，中国区推行 PLUS 付费会员体系。PLUS 会员年费 199 元/年，可享会员专属价、月度商品券、优先付款、生日礼包等权益。",
+      "officialUrl": "https://www.metro.cn/",
+      "officialPriceUrl": "https://www.metro.cn/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1540021694",
+      "tags": ["会员制商超", "PLUS会员", "年费"],
+      "highlights": [
+        "PLUS 会员年费 199 元/年",
+        "会员可享专属折扣、月度商品券与会员闪购",
+        "优先付款、生日礼包、任意消费可享 4 小时免费停车（百科口径）"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "PLUS 会员 199 元/年；2023 年中信银行联名卡活动页仍标注“价值 199 元麦德龙付费会员一年会籍”，2026 年是否调价未直接核实。App Store 内购列表为空，会员在门店/多点 App 等渠道办理。",
+      "plans": [
+        {
+          "id": "metro-plus-year",
+          "name": "PLUS 会员年卡",
+          "tier": "PLUS会员",
+          "cycle": "year",
+          "price": 199,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "麦德龙 App / 门店 / 多点 App",
+          "kind": "personal",
+          "audience": "个人/家庭",
+          "requires": null,
+          "familyMembers": null,
+          "note": "199 元/年；可在麦德龙门店、多点 App/小程序等渠道办理；具体权益以 App 内展示为准。",
+          "badge": "年卡",
+          "recommended": true,
+          "sourceUrl": "https://creditcard.citicbank.cn/h5/youhui/231023_3/index2.html",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 199,
+              "note": "中信银行联名卡活动页“价值 199 元麦德龙付费会员一年会籍”",
+              "sourceUrl": "https://creditcard.citicbank.cn/h5/youhui/231023_3/index2.html"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://creditcard.citicbank.cn/h5/youhui/231023_3/index2.html",
+          "title": "中信银行麦德龙联名卡活动专区：积分兑麦德龙会籍（价值 199 元付费会员一年会籍）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://baike.baidu.com/item/%E5%8F%8C%E4%BC%9A%E5%91%98%E4%BD%93%E7%B3%BB/68380886",
+          "title": "百度百科：双会员体系（麦德龙 2020 年 5 月起推出 PLUS 会员，会费 199 元/年）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id1540021694",
+          "title": "App Store 中国区：麦德龙（内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.metro.cn/",
+          "title": "麦德龙中国官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "zhuanzhuan",
+      "name": "转转",
+      "englishName": "Zhuanzhuan",
+      "developer": "Zhuanzhuan Co.,Ltd.",
+      "category": "shopping",
+      "subcategory": "二手交易",
+      "tagline": "二手闲置交易平台",
+      "description": "转转是二手闲置交易平台，提供付费“转转 VIP”会员以及面向卖家的“极速卖”服务。转转 VIP 按月/季/年付费，含优先客服、曝光卡、免广告等权益。",
+      "officialUrl": "https://www.zhuanzhuan.com/",
+      "officialPriceUrl": "https://www.zhuanzhuan.com/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1002355194",
+      "tags": ["二手交易", "转转VIP", "月/季/年"],
+      "highlights": [
+        "转转 VIP 月付 30 元、季付 78 元、年付 268 元（第三方文章口径）",
+        "含优先客服、曝光卡、免广告等权益",
+        "极速卖为面向卖家的独立服务，9.9 元/次"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购列表无订阅项；转转 VIP 价格来自 2026-06 第三方文章，官方未公开独立价格页，2026-12 是否调整未核实；“极速卖 9.9 元/次”为单次服务，不列为方案。",
+      "plans": [
+        {
+          "id": "zhuanzhuan-vip-month",
+          "name": "转转 VIP 月卡",
+          "tier": "转转VIP",
+          "cycle": "month",
+          "price": 30,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "转转 App",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "月付 30 元，含优先客服、曝光卡、免广告；是否为连续包月/自动续费未核实。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://www.php.cn/faq/2668088.html",
+          "lastChecked": "2026-12-16",
+          "confidence": "low",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 30,
+              "note": "2026-06 第三方文章标价（官方未核实）",
+              "sourceUrl": "https://www.php.cn/faq/2668088.html"
+            }
+          ]
+        },
+        {
+          "id": "zhuanzhuan-vip-quarter",
+          "name": "转转 VIP 季卡",
+          "tier": "转转VIP",
+          "cycle": "quarter",
+          "price": 78,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "转转 App",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "季付 78 元；来源为第三方文章，官方未核实。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://www.php.cn/faq/2668088.html",
+          "lastChecked": "2026-12-16",
+          "confidence": "low",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 78,
+              "note": "2026-06 第三方文章标价（官方未核实）",
+              "sourceUrl": "https://www.php.cn/faq/2668088.html"
+            }
+          ]
+        },
+        {
+          "id": "zhuanzhuan-vip-year",
+          "name": "转转 VIP 年卡",
+          "tier": "转转VIP",
+          "cycle": "year",
+          "price": 268,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "转转 App",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "年付 268 元；来源为第三方文章，官方未核实。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://www.php.cn/faq/2668088.html",
+          "lastChecked": "2026-12-16",
+          "confidence": "low",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 268,
+              "note": "2026-06 第三方文章标价（官方未核实）",
+              "sourceUrl": "https://www.php.cn/faq/2668088.html"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.php.cn/faq/2668088.html",
+          "title": "php中文网：转转下载需要收费吗？会员功能权益全面分析（2026-06-17，VIP 月付 30/季付 78/年付 268）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id1002355194",
+          "title": "App Store 中国区：转转-二手官方验（内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.zhuanzhuan.com/",
+          "title": "转转官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "low"
+    },
+    {
+      "id": "btghotels",
+      "name": "首旅如家",
+      "englishName": "BTG Homeinns",
+      "developer": "如家酒店连锁（App Store 显示 Home Inns Hotel Management(Shanghai) Co.Ltd.）",
+      "category": "travel",
+      "subcategory": "酒店会员",
+      "tagline": "首旅如家酒店集团官方预订",
+      "description": "首旅如家是首旅酒店集团旗下酒店官方预订平台，除免费会员等级外，还销售付费“新家宾卡”。新家宾卡 169 元/年，含专享 85 折、1 份早餐、14:00 退房、积分加速及可赠 1 张金卡等权益。",
+      "officialUrl": "https://www.bthhotels.com/",
+      "officialPriceUrl": "https://idea.homeinns.com/event/sellcard_v2/home",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id435921465",
+      "tags": ["酒店会员", "新家宾卡", "年卡"],
+      "highlights": [
+        "新家宾卡 169 元/年",
+        "专享 85 折、1 份早餐、14:00 退房、积分 1.8 倍",
+        "可赠 1 张金卡 + 百元优惠券包 + 酒店权益券 3 张"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "新家宾卡 169 元/年（官方销售页直接标价）；购买页另展示“生活权益包”（生活特权），但未标明独立价格与是否属于会员，故不单列为方案；需完善证件信息后享受完整权益，1 年 1 间夜可保级。",
+      "plans": [
+        {
+          "id": "btghotels-xinjiabincard-year",
+          "name": "新家宾卡年卡",
+          "tier": "新家宾卡",
+          "cycle": "year",
+          "price": 169,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "首旅如家 App / 小程序 / 官网",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": "需完善证件信息",
+          "familyMembers": null,
+          "note": "有效期 1 年；1 个会员周期内本人本卡入住 1 间夜即可保级；购买后赠百元优惠券包 + 酒店权益券 3 张；到期后才可续费购买；权益严格认“本人订、本人住”。",
+          "badge": "含早餐",
+          "recommended": true,
+          "sourceUrl": "https://idea.homeinns.com/event/sellcard_v2/home",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 169,
+              "note": "当前年费（官方新家宾卡销售页）",
+              "sourceUrl": "https://idea.homeinns.com/event/sellcard_v2/home"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://idea.homeinns.com/event/sellcard_v2/home",
+          "title": "首旅如家新家宾卡官方销售页（169 元/年，85 折、早餐、14:00 退房等）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.bthhotels.com/",
+          "title": "首旅如家官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id435921465",
+          "title": "App Store 中国区：首旅如家（内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "huazhu",
+      "name": "华住会",
+      "englishName": "H Rewards",
+      "developer": "China Lodging Group Co., Ltd.（华住集团）",
+      "category": "travel",
+      "subcategory": "酒店会员",
+      "tagline": "华住集团官方预订与会员平台",
+      "description": "华住会是华住集团旗下酒店官方预订与会员平台。除免费星会员外，可购买华住会会员卡升级银/金会员：银会员 49 元/年、金会员 219 元/年（银会员升金 170 元），另有金季卡 99 元。",
+      "officialUrl": "https://www.huazhu.com/",
+      "officialPriceUrl": "https://campaign.huazhu.com/static/2019/privacy-policy",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id556808349",
+      "tags": ["酒店会员", "银会员", "金会员"],
+      "highlights": [
+        "银会员 49 元/年、金会员 219 元/年（官方会员条款）",
+        "银会员升金 170 元",
+        "金会员含 88 折、1 份早餐、14 点退房（2026-12 社区口径）"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "银会员卡 49 元、金会员卡 219 元、银升金 170 元来自华住官方会员服务条款；金季卡 99 元来自 2026-12 社区整理，App 内可能随活动调整；铂金不直接售卖，需 1 年内住满 20 个定级间夜且 Noshow 不超过 3 次。",
+      "plans": [
+        {
+          "id": "huazhu-silver-year",
+          "name": "银会员年卡",
+          "tier": "银会员",
+          "cycle": "year",
+          "price": 49,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "华住会 App / 门店",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "49 元/年；购买并绑定华住会会员卡后升级银会员；星会员累计入住满 3 个客历间夜也可自动升银；2026-12 社区口径银会员 92 折。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://campaign.huazhu.com/static/2019/privacy-policy",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 49,
+              "note": "当前年费（官方会员服务条款）",
+              "sourceUrl": "https://campaign.huazhu.com/static/2019/privacy-policy"
+            }
+          ]
+        },
+        {
+          "id": "huazhu-gold-quarter",
+          "name": "金会员季卡",
+          "tier": "金会员",
+          "cycle": "quarter",
+          "price": 99,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "华住会 App / 门店",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "99 元/季（2026-12 社区整理口径）；金会员享 88 折、1 份早餐、14 点退房等；以 App 当前页面为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://post.smzdm.com/p/al34q228/",
+          "lastChecked": "2026-12-16",
+          "confidence": "low",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 99,
+              "note": "2026-12 社区整理口径（非官方页）",
+              "sourceUrl": "https://post.smzdm.com/p/al34q228/"
+            }
+          ]
+        },
+        {
+          "id": "huazhu-gold-year",
+          "name": "金会员年卡",
+          "tier": "金会员",
+          "cycle": "year",
+          "price": 219,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "华住会 App / 门店",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "219 元/年；银会员购买金卡为 170 元（官方条款）；金会员住满 20 个定级间夜且 Noshow 不超过 3 次可升铂金；权益严格认“本人订、本人住”。",
+          "badge": "含早餐",
+          "recommended": true,
+          "sourceUrl": "https://campaign.huazhu.com/static/2019/privacy-policy",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 219,
+              "note": "当前年费（官方会员服务条款）",
+              "sourceUrl": "https://campaign.huazhu.com/static/2019/privacy-policy"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://campaign.huazhu.com/static/2019/privacy-policy",
+          "title": "华住集团会员服务条款及会员权益（银会员卡 49 元、金会员卡 219 元、银升金 170 元、铂金升级规则）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://post.smzdm.com/p/al34q228/",
+          "title": "什么值得买：华住会员卡回本线（2026-12-07，银会员 49 元、金季卡 99 元、金年卡 219 元）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "http://mp.weixin.qq.com/s?__biz=Mzg2MTE4MjM0MQ==&mid=2247486555&idx=3&sn=0474076731458baf62b21b81f893decd",
+          "title": "微信公众号：泉师毕业季｜校友的华住专属福利（银会员 49 元/年、金会员 219 元/年）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id556808349",
+          "title": "App Store 中国区：华住会（内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.huazhu.com/",
+          "title": "华住集团官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "atour",
+      "name": "亚朵",
+      "englishName": "Atour",
+      "developer": "上海亚朵商业管理(集团)股份有限公司",
+      "category": "travel",
+      "subcategory": "酒店会员",
+      "tagline": "人文主题酒店与会员",
+      "description": "亚朵是人文主题酒店品牌及官方预订平台。除免费注册会员外，可付费购买亚朵金会员年卡（199 元/年），享门市价 88 折订房、双人早餐券、延迟退房券等权益。",
+      "officialUrl": "https://www.yaduo.com/",
+      "officialPriceUrl": "https://www.yaduo.com/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1113883381",
+      "tags": ["酒店会员", "亚朵金卡", "年卡"],
+      "highlights": [
+        "金会员年卡 199 元/年",
+        "门市价 88 折订房（App/小程序）",
+        "双人早餐券、延迟退房券等权益"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "金卡年卡 199 元来自 2026-11/12 社区与媒体报道（用户晒单口径一致）；双十二曾出现 68 元限时价，非日常价；铂金不直接售卖，需按间夜升级或体验。支付宝芝麻信用、滴滴里程等渠道可免费领体验会员。",
+      "plans": [
+        {
+          "id": "atour-gold-year",
+          "name": "亚朵金会员年卡",
+          "tier": "金会员",
+          "cycle": "year",
+          "price": 199,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "亚朵 App / 小程序",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "199 元/年；门市价 88 折、双人早餐券、延迟退房券等；权益跟着预订渠道走，第三方平台订单可能不享；促销期有 68 元限时价；会员需保级。",
+          "badge": "含双早",
+          "recommended": true,
+          "sourceUrl": "https://post.smzdm.com/p/avgve2zn/",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 199,
+              "note": "当前金卡年费（2026-11-29 社区整理，多用户晒单口径一致）",
+              "sourceUrl": "https://post.smzdm.com/p/avgve2zn/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://post.smzdm.com/p/avgve2zn/",
+          "title": "什么值得买：先别掏那 199——亚朵会员的免费入口和用不上的券（2026-11-29，金卡年卡 199 元）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://post.smzdm.com/p/a26q5437/",
+          "title": "什么值得买：亚朵金卡 12 月突然人人抢（金会员年卡 199 元、限时 68 元）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id1113883381",
+          "title": "App Store 中国区：亚朵（内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.yaduo.com/",
+          "title": "亚朵官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "umetrip",
+      "name": "航旅纵横",
+      "englishName": "Umetrip",
+      "developer": "China Travelsky Technology Limited（中国民航信息网络股份有限公司）",
+      "category": "travel",
+      "subcategory": "航班服务会员",
+      "tagline": "民航官方行程与航班服务平台",
+      "description": "航旅纵横是中国民航信息网络旗下民航出行服务平台，提供航班动态、行程管理与机票/免税等服务，并推出付费会员体系。2026-12-01 起 App 内会员页面显示银翼、金翼、钻翼三档；此前 PLUS 会员分基础版、返利版、启航版和臻享版。",
+      "isFree": false,
+      "freeNote": null,
+      "officialUrl": "https://www.umetrip.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id480161784",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id480161784",
+      "tags": ["出行会员", "航延保障", "多档年卡"],
+      "highlights": [
+        "银翼会员 79 元/年（2026-10 报道）",
+        "金翼 199 元/年、钻翼 499 元/年（2026-12-01 调价后用户截图）",
+        "含完整飞行记录、退改保障、航延保障、消费返利等"
+      ],
+      "priceNote": "2026-05 报道 PLUS 分基础版 79、返利版 139、启航版 299、臻享版 499；2026-12-01 起 App 内会员页面显示银翼/金翼/钻翼三档，金翼 199、钻翼 499，银翼最新价未核实（2026-10 报道为 79 元）。航旅纵横 App Store 内购列表为空，会员在端内直接购买；档位与价格仍在调整，以 App 内为准。",
+      "plans": [
+        {
+          "id": "umetrip-silver-year",
+          "name": "银翼会员年卡",
+          "tier": "银翼会员",
+          "cycle": "year",
+          "price": 79,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "航旅纵横 App",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "2026-10 报道 79 元/年，含 1 年航班延误险；2026-12-01 起三档会员调价，银翼最新价格请以 App 内为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://www.sohu.com/a/1085570569_121124418",
+          "lastChecked": "2026-12-16",
+          "confidence": "low",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 79,
+              "note": "2026-10-09 报道价（2026-12-01 调价后未核实）",
+              "sourceUrl": "https://www.sohu.com/a/1085570569_121124418"
+            }
+          ]
+        },
+        {
+          "id": "umetrip-gold-year",
+          "name": "金翼会员年卡",
+          "tier": "金翼会员",
+          "cycle": "year",
+          "price": 199,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "航旅纵横 App",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "2026-12-01 调价后 199 元/年（较此前贵 50 元），含 15 项权益，新增退改赔付；以 App 内页面为准。",
+          "badge": "含退改保障",
+          "recommended": true,
+          "sourceUrl": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4884133",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 199,
+              "note": "2026-12-01 调价后用户截图价",
+              "sourceUrl": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4884133"
+            }
+          ]
+        },
+        {
+          "id": "umetrip-diamond-year",
+          "name": "钻翼会员年卡",
+          "tier": "钻翼会员",
+          "cycle": "year",
+          "price": 499,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "航旅纵横 App",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "2026-12-01 调价后 499 元/年（较此前贵 200 元），含 19 项权益、全年航延保障与退改赔付、贵宾厅/快速安检、机场停车 3 天等；以 App 内页面为准。",
+          "badge": "19项权益",
+          "recommended": false,
+          "sourceUrl": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4884133",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 499,
+              "note": "2026-12-01 调价后用户截图价",
+              "sourceUrl": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4884133"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4884133",
+          "title": "飞客（FLYERT）：航旅纵横会员涨价（2026-12-01 三档会员调价，金翼 199 元/年、钻翼 499 元/年截图）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://field.10jqka.com.cn/20260514/c676700713.shtml",
+          "title": "北京商报（同花顺转载）：加码免税、机上消费，航旅纵横铺路会员付费（2026-05-14，PLUS 基础版 79/返利版 139/启航版 299/臻享版 499）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.163.com/dy/article/L5APF0AS0511CPVM.html",
+          "title": "快科技：航旅纵横被爆套娃式收费（2026-08-27，PLUS 基础版 79/返利版 139/启航版 299）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.sohu.com/a/1085570569_121124418",
+          "title": "搜狐：79 元 1 年延误险（2026-10-09，花 79 元开通航旅纵横银翼会员）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id480161784",
+          "title": "App Store 中国区：航旅纵横（内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.umetrip.com/",
+          "title": "航旅纵横官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "qunar",
+      "name": "去哪儿",
+      "englishName": "Qunar",
+      "developer": "Beijing Qunar Information Technology Company Limited（北京趣拿信息技术有限公司）",
+      "category": "travel",
+      "subcategory": "在线旅游",
+      "tagline": "机票酒店火车票比价预订",
+      "description": "去哪儿是中国在线旅行服务平台，提供机票、酒店、火车票、门票等预订服务，并在 App 内销售付费 PLUS 会员。PLUS 会员年卡 88 元/年，含抢票、火车票、酒店优享价、接送机立减等权益。",
+      "officialUrl": "https://www.qunar.com/",
+      "officialPriceUrl": "https://www.qunar.com/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id395096736",
+      "tags": ["在线旅游", "PLUS会员", "年卡"],
+      "highlights": [
+        "PLUS 会员 88 元/年（用户订单口径）",
+        "含抢票、火车票退改、酒店优享价、接送机立减等权益",
+        "App 内下单页面可选购，注意是否默认勾选"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "PLUS 年卡 88 元来自用户晒单与 2026 年投诉记录；App Store 内购列表无订阅项；未核实是否存在月卡/季卡；下单时可能与其他服务一起默认勾选，且退票时会员费不退，以下单结算页为准。",
+      "plans": [
+        {
+          "id": "qunar-plus-year",
+          "name": "PLUS 会员年卡",
+          "tier": "PLUS会员",
+          "cycle": "year",
+          "price": 88,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "去哪儿 App",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "88 元/年；含抢票、火车票退改、酒店优享价、接送机立减等；有用户投诉下单时被默认勾选 88 元会员费且退票时会员费不退。",
+          "badge": null,
+          "recommended": true,
+          "sourceUrl": "https://tousu.sina.com.cn/complaint/view/17397481015",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 88,
+              "note": "2026-05 用户投诉订单标价（另见 2026-04 投诉与 2025-07 用户晒单）",
+              "sourceUrl": "https://tousu.sina.com.cn/complaint/view/17397481015"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://tousu.sina.com.cn/complaint/view/17397481015",
+          "title": "黑猫投诉：2026-05-19 用户订单支付 88 元购买“钻石 PLUS 会员”",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/64758e15000000001303df8b",
+          "title": "小红书：去哪儿网和芒果的联合会员真不错（PLUS 会员 88 元/年，原价 176 元）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id395096736",
+          "title": "App Store 中国区：去哪儿旅行（内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.qunar.com/",
+          "title": "去哪儿官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "mafengwo",
+      "name": "马蜂窝",
+      "englishName": "Mafengwo",
+      "developer": "马蜂窝旅游网（北京马蜂窝网络科技有限公司）",
+      "category": "travel",
+      "subcategory": "在线旅游",
+      "tagline": "旅游攻略与自由行预订",
+      "description": "马蜂窝是旅游攻略与自由行预订平台，推出付费“金卡会员”。金卡含机场贵宾厅、快速通道、交通酒店门票立减、意外保险等 13 项权益，年卡官方定价 268 元/年。",
+      "officialUrl": "https://www.mafengwo.cn/",
+      "officialPriceUrl": "https://www.mafengwo.cn/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id406596432",
+      "tags": ["在线旅游", "金卡会员", "年卡"],
+      "highlights": [
+        "金卡年卡 268 元/年（2019 官方口径）",
+        "机场贵宾厅、快速通道、交通酒店门票立减等 13 项权益",
+        "第三方兑换渠道标价月卡 9 元、季卡 59 元"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "官方 2019 年公布金卡 VIP 268 元/年；月卡 9 元、季卡 59 元来自第三方兑换券平台（页面未标日期），2026 年 App 内实际售价与在售档位未核实。App Store 内购列表无订阅项。",
+      "plans": [
+        {
+          "id": "mafengwo-gold-month",
+          "name": "金卡月卡",
+          "tier": "金卡会员",
+          "cycle": "month",
+          "price": 9,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "马蜂窝 App",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "9 元/月，第三方兑换渠道口径；是否自动续费未核实，以 App 内为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://www.qianxiquan.com/productlist/71.html",
+          "lastChecked": "2026-12-16",
+          "confidence": "low",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 9,
+              "note": "第三方兑换券平台标价（未标日期）",
+              "sourceUrl": "https://www.qianxiquan.com/productlist/71.html"
+            }
+          ]
+        },
+        {
+          "id": "mafengwo-gold-quarter",
+          "name": "金卡季卡",
+          "tier": "金卡会员",
+          "cycle": "quarter",
+          "price": 59,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "马蜂窝 App",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "59 元/季，第三方兑换渠道口径；以 App 内为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://www.qianxiquan.com/productlist/71.html",
+          "lastChecked": "2026-12-16",
+          "confidence": "low",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 59,
+              "note": "第三方兑换券平台标价（未标日期）",
+              "sourceUrl": "https://www.qianxiquan.com/productlist/71.html"
+            }
+          ]
+        },
+        {
+          "id": "mafengwo-gold-year",
+          "name": "金卡年卡",
+          "tier": "金卡会员",
+          "cycle": "year",
+          "price": 268,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "马蜂窝 App",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "268 元/年（官方 2019 年公布价）；含 13 项权益及腾讯视频、星巴克、QQ 音乐、爱奇艺等联合福利；2026 年现价未核实。",
+          "badge": null,
+          "recommended": true,
+          "sourceUrl": "https://finance.sina.com.cn/roll/2019-08-20/doc-ihytcern2207934.shtml",
+          "lastChecked": "2026-12-16",
+          "confidence": "low",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 268,
+              "note": "2019 年官方公布价（当前价未核实）",
+              "sourceUrl": "https://finance.sina.com.cn/roll/2019-08-20/doc-ihytcern2207934.shtml"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://finance.sina.com.cn/roll/2019-08-20/doc-ihytcern2207934.shtml",
+          "title": "新浪财经：构建会员体系 马蜂窝打造全链路服务（2019-08-20，金卡 VIP 268 元/年、13 项权益）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.qianxiquan.com/productlist/71.html",
+          "title": "千禧券：马蜂窝金卡会员（￥9/月、￥59/季、￥268/年，第三方兑换渠道）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id406596432",
+          "title": "App Store 中国区：马蜂窝（内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.mafengwo.cn/",
+          "title": "马蜂窝官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "low"
+    },
+    {
+      "id": "shouqi",
+      "name": "首汽约车",
+      "englishName": "Shouqi",
+      "developer": "首约科技集团股份有限公司（App Store 显示 Shouyue Technology Group Co.,Ltd.）",
+      "category": "travel",
+      "subcategory": "网约车",
+      "tagline": "网约车与专车出行",
+      "description": "首汽约车是首汽集团旗下网约车/专车出行平台，推出 PLUS 付费会员。PLUS 会员分月卡、季卡、年卡三档，第三方直充渠道标价分别为 9.9 元、56.9 元、219.9 元。",
+      "officialUrl": "https://apps.apple.com/cn/app/id997586276",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id997586276",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id997586276",
+      "tags": ["网约车", "PLUS会员", "月/季/年"],
+      "highlights": [
+        "PLUS 月卡 9.9 元、季卡 56.9 元、年卡 219.9 元（第三方直充标价）",
+        "官方 App 内购买，非 App Store 订阅",
+        "具体权益以 App 会员页为准"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自第三方直充平台（kaagoo）商品页，标价 9.9/56.9/219.9 元，未标注更新时间；首汽约车 App Store 内购列表为空，官方未公开独立价格页，建议以下单结算页为准；月卡价格可能为首月/活动价。",
+      "plans": [
+        {
+          "id": "shouqi-plus-month",
+          "name": "PLUS 会员月卡",
+          "tier": "PLUS会员",
+          "cycle": "month",
+          "price": 9.9,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "首汽约车 App",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "9.9 元/月（第三方直充渠道原价）；具体权益与是否自动续费以 App 为准，可能为首月/活动价。",
+          "badge": null,
+          "recommended": true,
+          "sourceUrl": "https://www.kaagoo.cn/product/detail/8573.html",
+          "lastChecked": "2026-12-16",
+          "confidence": "low",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 9.9,
+              "note": "第三方直充渠道标价（未标日期）",
+              "sourceUrl": "https://www.kaagoo.cn/product/detail/8573.html"
+            }
+          ]
+        },
+        {
+          "id": "shouqi-plus-quarter",
+          "name": "PLUS 会员季卡",
+          "tier": "PLUS会员",
+          "cycle": "quarter",
+          "price": 56.9,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "首汽约车 App",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "56.9 元/季（第三方直充渠道原价）；以 App 内为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://www.kaagoo.cn/product/detail/8573.html",
+          "lastChecked": "2026-12-16",
+          "confidence": "low",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 56.9,
+              "note": "第三方直充渠道标价（未标日期）",
+              "sourceUrl": "https://www.kaagoo.cn/product/detail/8573.html"
+            }
+          ]
+        },
+        {
+          "id": "shouqi-plus-year",
+          "name": "PLUS 会员年卡",
+          "tier": "PLUS会员",
+          "cycle": "year",
+          "price": 219.9,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "首汽约车 App",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "219.9 元/年（第三方直充渠道原价）；以 App 内为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://www.kaagoo.cn/product/detail/8573.html",
+          "lastChecked": "2026-12-16",
+          "confidence": "low",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 219.9,
+              "note": "第三方直充渠道标价（未标日期）",
+              "sourceUrl": "https://www.kaagoo.cn/product/detail/8573.html"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kaagoo.cn/product/detail/8573.html",
+          "title": "kaagoo（第三方直充）：首汽约车 PLUS 会员月卡 9.9 元、季卡 56.9 元、年卡 219.9 元",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id997586276",
+          "title": "App Store 中国区：首汽约车（内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "low"
+    },
+    {
+      "id": "spring",
+      "name": "春秋航空",
+      "englishName": "Spring Airlines",
+      "developer": "春秋航空股份有限公司（Spring Airlines Co.,Ltd）",
+      "category": "travel",
+      "subcategory": "航司权益卡",
+      "tagline": "低成本航空与省钱卡",
+      "description": "春秋航空是低成本航空公司，官方 App 销售“想飞就飞®省钱卡”。省钱卡分单人版 79 元与亲子版 99 元，航班有效期 365 天，购卡用户可购买省钱卡专享机票并享票价优惠。",
+      "officialUrl": "https://www.ch.com/",
+      "officialPriceUrl": "https://pages.ch.com/act/sqk-qinziban",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id460033035",
+      "tags": ["航司会员", "省钱卡", "年卡"],
+      "highlights": [
+        "省钱卡单人版 79 元/年、亲子版 99 元/年",
+        "票价优惠 40 元及以上、不限次数（官方页）",
+        "需完成实名认证后购买"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "价格来自春秋航空官方省钱卡页面（搜索摘要：单人版 79 元、亲子版 99 元，航班有效期 365 天）；页面为动态渲染，未完整抓取全部权益；学生认证用户可免购省钱卡享学生权益（官方活动口径）。",
+      "plans": [
+        {
+          "id": "spring-save-single-year",
+          "name": "想飞就飞®省钱卡 单人版",
+          "tier": "单人版",
+          "cycle": "year",
+          "price": 79,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "春秋航空 App / 小程序",
+          "kind": "personal",
+          "audience": "个人（需实名认证）",
+          "requires": "需完成实名认证",
+          "familyMembers": null,
+          "note": "79 元，航班有效期 365 天；票价优惠 40 元及以上、本人专享不限次数；仅限购买会员本人乘机的省钱卡专享机票；再享会员折扣。",
+          "badge": "年卡",
+          "recommended": true,
+          "sourceUrl": "https://pages.ch.com/act/sqk-qinziban",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 79,
+              "note": "当前售价（官方省钱卡页面搜索摘要）",
+              "sourceUrl": "https://pages.ch.com/act/sqk-qinziban"
+            }
+          ]
+        },
+        {
+          "id": "spring-save-family-year",
+          "name": "想飞就飞®省钱卡 亲子版",
+          "tier": "亲子版",
+          "cycle": "year",
+          "price": 99,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "春秋航空 App / 小程序",
+          "kind": "family",
+          "audience": "亲子家庭",
+          "requires": "需完成实名认证",
+          "familyMembers": null,
+          "note": "99 元，航班有效期 365 天；亲子版权益以官方页面为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://pages.ch.com/act/sqk-qinziban",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 99,
+              "note": "当前售价（官方省钱卡页面搜索摘要）",
+              "sourceUrl": "https://pages.ch.com/act/sqk-qinziban"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pages.ch.com/act/sqk-qinziban",
+          "title": "春秋航空：想飞就飞®省钱卡（单人版 79 元、亲子版 99 元，航班有效期 365 天）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "http://mp.weixin.qq.com/s?__biz=MzA4NzA0NTg4Mw==&mid=2652535102&idx=1&sn=99c72f6438e87d0725e459dbb291e574",
+          "title": "春秋航空微信公众号：走进校园宣传活动（学生认证可享权益；未认证需购买省钱卡，最低 79 元）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id460033035",
+          "title": "App Store 中国区：春秋航空（内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.ch.com/",
+          "title": "春秋航空官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "variflight",
+      "name": "飞常准",
+      "englishName": "VariFlight",
+      "developer": "FEEYO.COM E-COMMERCE CORP.（飞友科技）",
+      "category": "travel",
+      "subcategory": "航班服务会员",
+      "tagline": "航班动态与出行服务",
+      "description": "飞常准是航班动态查询与出行服务平台，提供“Pro+会员”订阅。中国区 App Store 显示 Pro+会员连续包月 18 元/月、自动续费；另有独立的机票券包商品与“飞常准业内版”App。",
+      "officialUrl": "https://www.variflight.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id498818574",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id498818574",
+      "tags": ["航班动态", "Pro+会员", "连续包月"],
+      "highlights": [
+        "Pro+会员连续包月 18 元/月（App Store 内购）",
+        "自动续费，可随时取消（App Store 规则）",
+        "机票无门槛券包等为独立商品，非会员"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "中国区 App Store 内购列表仅 1 个订阅项：Pro+会员连续包月 18 元/月；未发现连续包季/包年项。另有“飞常准业内版”App（id930765939）单独售卖连续包年 158 元，不属于本 App，未合并收录。",
+      "plans": [
+        {
+          "id": "variflight-pro-plus-month",
+          "name": "Pro+会员连续包月",
+          "tier": "Pro+会员",
+          "cycle": "month",
+          "price": 18,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "飞常准 App",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "18 元/月，自动续费；App Store 内购项；首月/活动价未核实；取消需在 Apple ID 订阅管理中操作。",
+          "badge": "自动续费",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id498818574",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 18,
+              "note": "当前售价（中国区 App Store 内购：Pro+会员连续包月 ¥18.00/P1M）",
+              "sourceUrl": "https://apps.apple.com/cn/app/id498818574"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id498818574",
+          "title": "App Store 中国区：飞常准（Pro+会员连续包月 ¥18.00/月）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.variflight.com/",
+          "title": "飞常准官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "t3",
+      "name": "T3出行",
+      "englishName": "T3 Mobility",
+      "developer": "南京领行科技股份有限公司（Nanjing Leading Technology Co., Ltd.）",
+      "category": "travel",
+      "subcategory": "网约车",
+      "tagline": "网约车与品质出行",
+      "description": "T3出行是南京领行科技打造的网约车平台，推出付费“T3大福卡”会员，含折扣券、满减券等权益。2026 年报道显示其付费会员月费 19.9 元；2023 年用户晒单年卡年费 128 元。",
+      "officialUrl": "https://www.t3go.cn/",
+      "officialPriceUrl": "https://www.t3go.cn/",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1460554848",
+      "tags": ["网约车", "T3大福卡", "付费会员"],
+      "highlights": [
+        "T3大福卡含折扣券、满减券等 8 大权益（用户晒单口径）",
+        "2026 年报道付费会员月费 19.9 元",
+        "黑金会员为成长等级，需保级（用户口径）"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购列表无订阅项；2026 年自媒体盘点称付费会员月费 19.9 元，2023 年用户晒单称大福卡年费 128 元；官方未公开独立价格页，档位名称（大福卡/黑卡/黑金会员）口径不一，需以 App 内为准。",
+      "plans": [
+        {
+          "id": "t3-dafu-month",
+          "name": "T3大福卡月卡",
+          "tier": "T3大福卡",
+          "cycle": "month",
+          "price": 19.9,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "T3出行 App",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "2026 年报道称付费会员月费 19.9 元；是否自动续费未核实；早高峰优先派单等权益部分城市/部分车辆不适用。",
+          "badge": null,
+          "recommended": true,
+          "sourceUrl": "https://m.sohu.com/a/1014178689_122731486",
+          "lastChecked": "2026-12-16",
+          "confidence": "low",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 19.9,
+              "note": "2026-06 自媒体盘点标价（官方未核实）",
+              "sourceUrl": "https://m.sohu.com/a/1014178689_122731486"
+            }
+          ]
+        },
+        {
+          "id": "t3-dafu-year",
+          "name": "T3大福卡年卡",
+          "tier": "T3大福卡",
+          "cycle": "year",
+          "price": 128,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "T3出行 App",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "2023 年用户晒单年费 128 元；2025 年仍有用户晒大福卡年卡购买记录，但当前价格未核实。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://www.xiaohongshu.com/discovery/item/685de95700000000170348f5",
+          "lastChecked": "2026-12-16",
+          "confidence": "low",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 128,
+              "note": "2023 年用户晒单标价（当前价未核实）",
+              "sourceUrl": "https://www.xiaohongshu.com/discovery/item/685de95700000000170348f5"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://m.sohu.com/a/1014178689_122731486",
+          "title": "搜狐：2026 年早高峰上班打车提速权益对比参考（T3出行黑卡会员 2026 年月费 19.9 元）",
+          "type": "news",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/discovery/item/685de95700000000170348f5",
+          "title": "小红书用户：T3 大福卡会员中心截图（年费 128 元口径见 2023 年晒单）",
+          "type": "other",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://apps.apple.com/cn/app/id1460554848",
+          "title": "App Store 中国区：T3出行（内购列表为空）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.t3go.cn/",
+          "title": "T3出行官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "low"
+    }
+  ]
+}

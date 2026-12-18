@@ -1,4 +1,4 @@
-# 国区 App Store 上架行动清单（2026-12-16 更新）
+# 国区 App Store 上架行动清单（2026-12-18 · V0.3 更新）
 
 > 目标：把「会员雷达」以**免费价格信息工具**上架中国区 App Store。  
 > 依据：[上架与竞品调研](./appstore-cn-research.md)、[竞品扫描](./COMPETITOR_SCAN.md)、[上架资料草稿](./APP_STORE_LISTING_DRAFT.md)、[iOS 构建说明](./IOS_BUILD.md)。  
@@ -18,18 +18,18 @@
 
 ---
 
-## 1. 已完成（2026-12-16 晚间更新）
+## 1. 已完成（2026-12-18 · V0.3 更新）
 
-- [x] 价格库：**109 个国产应用 / 584 个方案 / 7 类订阅**（新增 46 个应用、242 个方案）；详情页官方来源与核验日期。
+- [x] 价格库：**266 个国产应用 / 1,286 个方案 / 16 个品类 / 7 类订阅**（V0.3 在 109 基础上新增 157 个应用、702 个方案）；详情页官方来源与核验日期。
 - [x] **天蓝色视觉改版**：全站设计令牌、Hero/关注/比价/我的深色卡片、桌面侧栏、法律页面、App 图标、Splash、Android/iOS 图标、App Store 三套截图（普通/安全/带标题）。
-- [x] **实时更新链路（本地版）**：`scripts/live-server.mjs` + `scripts/refresh-prices.mjs`；App Store 渠道价格定时自动核验（默认 30 分钟）、SSE/ETag/304、客户端 90 秒轮询+SSE、覆盖率与变更记录；官网活动价保持人工复核。实测：**81 个 App Store 应用全部成功**；构建快照 314/363（86.5%）、13 个调价；**最新在线核验 318/363（87.6%）、45 未匹配、累计 15 个调价、全库覆盖 54.4%（318/584）**；218 个官网/活动价方案人工复核；错误匹配经时长守卫/override 修正。
-- [x] 普通构建：PWA + Android APK（0.2.0，debug/release 测试包，debug 签名）+ 桌面快捷方式（启动实时服务）。
+- [x] **实时更新链路（本地版）**：`scripts/live-server.mjs` + `scripts/refresh-prices.mjs`；App Store 渠道价格定时自动核验（默认 30 分钟）、SSE/ETag/304、客户端 90 秒轮询+SSE、覆盖率与变更记录；官网活动价保持人工复核。V0.3 全量实测（2026-12-18）：**216 个 App Store 应用全部成功、0 失败；897/988 个可核验方案命中（90.8%）、91 未匹配、0 失败；首轮发现 27 个变化，3 个错配拒绝/人工保留，24 个调价采纳；全库自动覆盖 69.8%（897/1,286）；295 个官网/活动价方案人工复核；全量耗时约 23.6 分钟**。
+- [x] 普通构建：PWA + Android APK（0.3.0，versionCode 3，debug/release 测试包，debug 签名）+ 桌面快捷方式（启动实时服务）。
 - [x] **安全品牌模式**：`pnpm build:appstore` → `dist-appstore`；无第三方 App 图标、无 WebP、无外链按钮、无 Service Worker、无购买/开通文案。
-- [x] **iOS 工程**：`ios/`（Bundle ID `com.huiyuan.radar`、仅 iPhone、iOS 16+、版本 0.2.0 Build 2、自有天蓝色 AppIcon 与 Splash）；已同步安全包 Web 资源（`pnpm ios:appstore`）。
-- [x] **App Store 素材（天蓝版，基于 109/584 与实时服务连接状态）**：`app-store-assets/AppIcon-1024.png`；6 张 6.9" 带营销标题截图（`screenshots-captioned/`，首页显示“自动更新中（SSE）”、数据页显示实时服务/覆盖率/下次检查）；6.9"/6.7"/6.5" 安全版原始截图（`screenshots-safe/`，各 6 张）；普通预览版截图（`screenshots/`）。
+- [x] **iOS 工程**：`ios/`（Bundle ID `com.huiyuan.radar`、仅 iPhone、iOS 16+、版本 0.3.0 Build 3、自有天蓝色 AppIcon 与 Splash）；已同步安全包 Web 资源（`pnpm ios:appstore`）。
+- [x] **App Store 素材（天蓝版，基于 266/1,286 与实时服务连接状态）**：`app-store-assets/AppIcon-1024.png`；6 张 6.9" 带营销标题截图（`screenshots-captioned/`，首页显示“自动更新中（SSE）”、数据页显示实时服务/覆盖率/下次检查）；6.9"/6.7"/6.5" 安全版原始截图（`screenshots-safe/`，各 6 张）；普通预览版截图（`screenshots/`）。
 - [x] **法务页面**：`docs/legal/*.md` → `pnpm legal:build` → `public/legal/privacy.html`、`terms.html`、`support.html`、`index.html`，带统一模板与“待填写”警告。
 - [x] **备案/隐私占位**：`legal.config.json` 统一配置；填写后自动注入「我的」页脚（备案号链接工信部备案系统、隐私政策、支持页）。
-- [x] 自动化自检：`pnpm qa`（**71/71**）+ `pnpm qa:live`（**85/85**：mock/ETag/SSE/浏览器自动更新/轮询回退/token/定时刷新/真实抓取）+ `pnpm qa:appstore`（**46/46**，11 项人工待办）。
+- [x] 自动化自检：`pnpm qa`（**78/78**，新增 16 品类/新应用搜索/体育比价断言）+ `pnpm qa:live`（**85/85**：mock/ETag/SSE/浏览器自动更新/轮询回退/token/定时刷新/真实抓取）+ `pnpm qa:appstore`（**46/46**，11 项人工待办）。
 - [x] 上架调研、竞品扫描、商店文案、审核备注、iOS 构建说明。
 
 ## 2. 还缺什么（按阻塞程度排序）

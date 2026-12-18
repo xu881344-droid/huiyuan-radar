@@ -287,8 +287,8 @@ curl.exe -N http://127.0.0.1:4188/api/events                            # 观察
 
 | 命令 | 结果 |
 | --- | --- |
-| `pnpm build` | 通过：`sync-data` 109 应用 / 584 方案；`tsc -b` 通过；Vite 构建 `dist/` 成功（PWA 预缓存 136 项） |
-| `pnpm qa`（针对 4173 现有服务） | **71/71 通过**（含离线 PWA 流程；离线守卫下无控制台报错） |
+| `pnpm build` | V0.2：109 应用 / 584 方案；V0.3：**266 应用 / 1,286 方案**；`tsc -b` 通过；Vite 构建 `dist/` 成功 |
+| `pnpm qa`（针对 4173 现有服务） | V0.2：71/71；**V0.3：78/78 通过**（新增 16 品类筛选、Soul/同花顺/开市客搜索、体育比价断言；含离线 PWA 流程） |
 | `pnpm exec tsc -b --pretty false` | 通过（无输出） |
 
 ### 10.2 `pnpm qa:live`（mock API + live-server + 浏览器）
@@ -307,7 +307,7 @@ curl.exe -N http://127.0.0.1:4188/api/events                            # 观察
 
 > 回归补充（2026-12-16 晚）：修复了 `--no-startup-refresh` 启动时**只跳过启动刷新、却漏排下一次定时刷新**的边界问题（该模式此前会一直停在旧的 `nextRefreshAt`）；新增 D2 两项验收：①不立即刷新但已排程下一次；②到点后自动刷新。桌面快捷方式冷启动已实测可立即补跑并继续每 30 分钟刷新。
 
-> 超时/重试（2026-12-16 深夜）：真实自动刷新在 22:34 首次触发时，因默认 600 秒超时过紧（81 个应用在线全量约 9–12 分钟，受 429 退避影响；本轮恰遇限流超过 10 分钟）被误杀，live-data 保持旧值、`lastError=刷新超时（600s）`。已改为：**默认超时 1800 秒**（`--refresh-timeout=<秒>` 可覆盖），**失败/超时后 10 分钟重试**（成功恢复 30 分钟间隔），并已重启服务触发新一轮刷新验证。`/api/health` 的 `refresh.lastStartedAt/lastFinishedAt/lastError/lastResult` 可核对每次自动刷新。
+> 超时/重试（2026-12-16 深夜）：真实自动刷新在 22:34 首次触发时，因默认 600 秒超时过紧（81 个应用在线全量约 9–12 分钟，受 429 退避影响；本轮恰遇限流超过 10 分钟）被误杀，live-data 保持旧值、`lastError=刷新超时（600s）`。已改为：**默认超时 3600 秒**（应用扩至 200+ 后全量约 15–25 分钟；`--refresh-timeout=<秒>` 可覆盖；live-server 自动刷新固定每 App 最多 8 页/延迟 500ms/App 间隔 100ms），**失败/超时后 10 分钟重试**（成功恢复 30 分钟间隔），并已重启服务触发新一轮刷新验证。`/api/health` 的 `refresh.lastStartedAt/lastFinishedAt/lastError/lastResult` 可核对每次自动刷新。
 
 运行命令：
 
@@ -387,7 +387,29 @@ node scripts/refresh-prices.mjs --max-pages=8 --delay=500 --app-delay=100
 
 > 说明：8 页约为每个 App 前 80 个内购项；部分 App 内购项超过 80 个，尾部的联合会员/年卡可能位于后续页。默认 `--max-pages=12`；如发现某方案长期未匹配，可对该 App 单独 `--app=<serviceId> --max-pages=20 --verbose` 复核。真实 App Store API 会限流（429），本次全量运行中部分 App 因退避重试耗时较长；重试仍失败的 App 会记 `failedApps` 并保留旧价。
 
-模拟变更验证（`qa:live` 的 A/B/C 三节）：已覆盖“变更 → 写回 catalog + 仅一次 history/price-history + SSE 推送 + 客户端自动更新且保留关注/目标价/本机记录”“无变化不追加”“失败回退旧数据”。`pnpm qa` 既有验收 **71/71 通过**（含离线 PWA 流程，离线守卫下无控制台报错）。
+模拟变更验证（`qa:live` 的 A/B/C 三节）：已覆盖“变更 → 写回 catalog + 仅一次 history/price-history + SSE 推送 + 客户端自动更新且保留关注/目标价/本机记录”“无变化不追加”“失败回退旧数据”。`pnpm qa` 既有验收 **71/71 通过**（V0.2）/ **78/78 通过**（V0.3；含离线 PWA 流程，离线守卫下无控制台报错）。
+
+### 10.4 V0.3 品类扩充后的全量核验（2026-12-18）
+
+**基线**：266 应用 / 1,286 方案 / 16 大品类；App Store 渠道 211 个应用 / **988 个可核验方案**（占全库 76.8%）；官网/活动等人工复核 295 个方案；非 CN 跳过 3 个。
+
+**全量在线运行**（`node scripts/refresh-prices.mjs --max-pages=8 --delay=500 --app-delay=100`）：216 个 App Store 应用全部成功（0 失败），耗时 **1,417.8 秒（约 23.6 分钟）**；**897/988 命中（90.8%）**，91 未匹配，0 失败；**全库自动覆盖 897/1,286（69.8%）**；`appStorePlanCoverage=0.9079`、`overallPlanCoverage=0.6975`。
+
+**价格变化与修正**：首轮发现 27 个变化；3 个错配被拒绝并保留人工价：
+
+| 方案 | 首轮错误匹配 | 处理 |
+|---|---|---|
+| 中国体育 / 羽毛球会员 年包 | 匹配到「羽毛球会员24小时」¥8 | `mapping.overrides.json` → `com.zbtv.ymqvip.year`（年包 ¥168） |
+| 小猿AI / 小猿AI VIP 连续包月 | 匹配到「小猿AI VIP亲友卡连续包月」¥30 | override → `com.fenbi.leo.vip.months.1.subscription.9.25`（VIP 连续包月 ¥25） |
+| 小猿AI / 学练VIP（天天练）连续包年 | 匹配到通用「VIP连续包年」¥228（无对应天天练年付自动续费商品） | `__manual__` 人工保留基线 ¥258；新增 `__manual__/skip/false` 跳过匹配支持（reason=`manual-skip`） |
+
+其余 **24 个调价采纳**（写入 `price-history.json`）：清言 SVIP 月卡 229→339；风行会员连续包月 15→18；QQ音乐听书 6→8；酷狗听书 6→8；咪咕天籁VIP年卡 168→158；唱吧月卡 25→15；十点听书月卡 28→38；云听VIP月卡 18→28、季卡 50→78；微信读书月卡 30→6、季卡 60→18；番茄小说免广告年卡 318→218、超级月 50→30、季 108→88、年 388→318；书旗月卡 30→25；Canva 高级版连续包月 35→30；快影会员连续包年 88→128；快影SVIP 连续包年 108→109；扇贝大会员年卡 248→348（双11 活动 SKU，note 已提示）；小猿搜题家庭教师年卡 188→168；Keep AI 月卡 68→60；用药助手 PLUS 连续包月 45→30、连续包年 348→248（当前 App Store 仅见 30/248 SKU；note 已更新）。离线复跑 `changed=0`；`liveVersion=2`；首轮 24 个变化仍保留在 `price-history` 与各方案 history 中。
+
+**未匹配 91 个**：low-confidence 49、ambiguous 18、cycle-mismatch 9、price-multiple 6、auto-renew-mismatch 5、promo-plan 2、manual-skip 1、no-confident-match 1；均保留基线价，明细见 `live-data/live-state.json`。
+
+**构建与 QA**：`pnpm build` → 266/1,286；`pnpm qa` **78/78**；`pnpm qa:live` **85/85**；`pnpm qa:appstore` **46/46**（V0.3 安全包 266/1,286、iOS 0.3.0 Build 3、三套截图）；Android debug/release 0.3.0（versionCode 3）与桌面/备份见 `release/README.md` 与 README。
+
+> 说明：V0.3 的 `appStoreChangedPlans` 在构建快照中记为 24（首轮采纳数）；`live-state.json` 的 `changedPlans` 在离线复跑后为 0（幂等）。后续在线自动刷新如无新变化，会把该计数恢复为 0。
 
 ---
 

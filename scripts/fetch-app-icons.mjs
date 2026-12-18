@@ -137,6 +137,27 @@ const APPS = [
   { id: 'xiaoxiang', query: '小象超市', expect: /小象/ },
 ];
 
+// 自动把 catalog 里新增（尚未写入 APPS 清单）的应用加入抓取队列：
+// 优先用 appStoreUrl 中的 App Store ID 精确 lookup，其次按名称搜索。
+const knownIds = new Set(APPS.map((a) => a.id));
+let catalogServices = null;
+try {
+  const catalog = JSON.parse(await fs.readFile(path.join(ROOT, 'src', 'data', 'catalog.json'), 'utf8'));
+  catalogServices = new Map((catalog.services ?? []).map((s) => [s.id, s]));
+  for (const service of catalog.services ?? []) {
+    if (knownIds.has(service.id)) continue;
+    const hit = /\/id(\d+)/.exec(String(service.appStoreUrl || ''));
+    if (hit) {
+      APPS.push({ id: service.id, query: service.name, expect: null, appId: Number(hit[1]), auto: true });
+    } else {
+      const escaped = String(service.name || service.id).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      APPS.push({ id: service.id, query: service.name || service.id, expect: new RegExp(escaped), auto: true });
+    }
+  }
+} catch {
+  // catalog 尚不存在时只使用手工清单
+}
+
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function searchApp(app) {
@@ -194,7 +215,13 @@ async function main() {
   const apps = [];
   const onlyArg = process.argv.find((a) => a.startsWith('--only='));
   const only = onlyArg ? new Set(onlyArg.slice('--only='.length).split(',').map((x) => x.trim()).filter(Boolean)) : null;
-  const queue = [...APPS].filter((a) => !only || only.has(a.id));
+  // 默认只补抓 catalog 里尚无图标的 App（或 --only 指定的），避免每次都重抓全部图标。
+  const queue = [...APPS].filter((a) => {
+    if (only) return only.has(a.id);
+    if (!catalogServices) return true;
+    const service = catalogServices.get(a.id);
+    return Boolean(service) && !service.icon;
+  });
   const workers = Array.from({ length: 2 }, async () => {
     while (queue.length) {
       const app = queue.shift();
@@ -235,7 +262,7 @@ async function main() {
       report.push({
         id: app.id,
         query: app.query,
-        match: isMatch ? 'exact-ish' : 'FALLBACK',
+        match: app.appId ? 'by-id' : isMatch ? 'exact-ish' : 'FALLBACK',
         chosen: selected.trackName,
         artist: selected.artistName,
         alternatives: results.slice(0, 3).map((r) => `${r.trackName} / ${r.artistName}`),

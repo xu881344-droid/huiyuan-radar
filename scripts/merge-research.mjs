@@ -28,9 +28,31 @@ const FILES = [
   'extra2-reading-tools.json',
   'extra2-growth.json',
   'extra2-life.json',
+  'extra3-video-sports.json',
+  'extra3-music-reading.json',
+  'extra3-tools-design.json',
+  'extra3-study-parenting.json',
+  'extra3-health.json',
+  'extra3-ai-finance.json',
+  'extra3-shopping-travel.json',
+  'extra3-social-gaming.json',
+  'extra3-gaps-a.json',
+  'extra3-gaps-b.json',
 ];
 
-const CATEGORY_ORDER = ['ai', 'video', 'music', 'reading', 'tools', 'growth', 'life'];
+const CATEGORY_ORDER = [
+  'ai', 'video', 'sports', 'music', 'reading', 'tools', 'design', 'growth', 'health',
+  'life', 'shopping', 'travel', 'social', 'gaming', 'parenting', 'finance',
+];
+// 第三轮品类细分：把已有应用迁到更准确的分类（新调研文件直接使用新分类）
+const CATEGORY_MIGRATION = {
+  'iqiyi-sports': 'sports', 'tencent-sports': 'sports',
+  jianying: 'design', kuaiying: 'design', 'canva-cn': 'design', xingtu: 'design', meitu: 'design', gaoding: 'design',
+  keep: 'health', bohe: 'health',
+  'jd-plus': 'shopping', 'taobao-88vip': 'shopping', vipshop: 'shopping', pdd: 'shopping', suning: 'shopping',
+  yanxuan: 'shopping', sam: 'shopping',
+  ctrip: 'travel', fliggy: 'travel', tongcheng: 'travel', didi: 'travel', amap: 'travel', hello: 'travel',
+};
 const KIND_ORDER = ['personal', 'student', 'family', 'tv', 'bundle', 'promo', 'other'];
 const CYCLES = ['month', 'quarter', 'year'];
 
@@ -152,7 +174,7 @@ function cleanPlan(raw, serviceId, index, warnings) {
 function cleanService(raw, metaById, iconSet, warnings, seenPlanIds) {
   if (!raw || typeof raw !== 'object' || !cleanString(raw.id)) return null;
   const id = cleanString(raw.id);
-  let category = cleanString(raw.category);
+  let category = CATEGORY_MIGRATION[id] || cleanString(raw.category);
   if (!CATEGORY_ORDER.includes(category)) {
     warnings.push(`${id}: 未知分类 ${raw.category}，归入 tools`);
     category = 'tools';
@@ -302,13 +324,15 @@ async function main() {
     }
   }
 
-  // 排序：按人工编排顺序；未在清单中的应用追加在后
+  // 排序：先按 16 个品类分组，再按人工编排顺序；未在清单中的应用按 id 追加在该品类末尾
   const orderIndex = new Map(SERVICE_ORDER.map((id, index) => [id, index]));
   const categoryIndex = new Map(CATEGORY_ORDER.map((id, index) => [id, index]));
   services.sort((a, b) => {
-    const ai = orderIndex.has(a.id) ? orderIndex.get(a.id) : 999 + (categoryIndex.get(a.category) ?? 9) * 100;
-    const bi = orderIndex.has(b.id) ? orderIndex.get(b.id) : 999 + (categoryIndex.get(b.category) ?? 9) * 100;
-    return ai - bi || a.id.localeCompare(b.id);
+    const ac = categoryIndex.has(a.category) ? categoryIndex.get(a.category) : 99;
+    const bc = categoryIndex.has(b.category) ? categoryIndex.get(b.category) : 99;
+    const ai = orderIndex.has(a.id) ? orderIndex.get(a.id) : 9999;
+    const bi = orderIndex.has(b.id) ? orderIndex.get(b.id) : 9999;
+    return ac - bc || ai - bi || a.id.localeCompare(b.id);
   });
   services.forEach((service, index) => {
     service.rank = index + 1;
@@ -318,10 +342,10 @@ async function main() {
   const catalog = {
     meta: {
       updatedAt: new Date().toISOString(),
-      version: '0.2.0',
+      version: '0.3.0',
       researchedAt: '2026-12-15 ~ 2026-12-16',
       notes:
-        '2026-12-15 ~ 2026-12-16 调研与人工复核；App Store 渠道价格可由 live 服务定时自动核验，官网活动价仍以人工复核与官方结算页为准。每个应用均附来源与最后核验日期。',
+        '2026-12-15 ~ 2026-12-16 调研与人工复核；第三轮扩充至 16 大品类（AI/视频/体育/音乐/阅读/工具/设计/学习/健康/生活/电商/出行/社交/游戏/母婴/金融）；App Store 渠道价格可由 live 服务定时自动核验，官网活动价仍以人工复核与官方结算页为准。每个应用均附来源与最后核验日期。',
       sources: usedFiles,
       totalServices: services.length,
       totalPlans,

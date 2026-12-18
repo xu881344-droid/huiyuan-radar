@@ -68,7 +68,7 @@
 ### 字段说明
 
 - `id`：必须是约定好的 slug（见各任务清单），不要改。
-- `category`：`ai` | `video` | `music` | `reading` | `tools` | `life`。
+- `category`（2026-12-16 起 16 类，第三轮扩充见 `research/extra3-BRIEF.md`）：`ai`（AI 助手与创作）| `video`（视频与直播）| `sports`（体育与赛事）| `music`（音乐与音频）| `reading`（阅读与社区）| `tools`（网盘与办公）| `design`（设计与剪辑）| `growth`（学习与考试）| `health`（健康与医疗）| `life`（生活与美食）| `shopping`（电商与购物）| `travel`（出行与旅行）| `social`（社交与婚恋）| `gaming`（游戏与加速）| `parenting`（母婴与亲子）| `finance`（金融与理财）。
 - `isFree`：如果该应用基础功能免费、**没有公开的会员订阅**，填 `true`，`plans` 填 `[]`，在 `freeNote` 写清楚（如“基础功能免费，暂无公开会员套餐，具体以 App 内为准”）。如果既有免费也有付费方案，`isFree: false`。
 - `officialUrl`：官网或会员页；`appStoreUrl`：中国区 App Store 页面（可留 null）。
 - `tags`：最多 3 个短标签。

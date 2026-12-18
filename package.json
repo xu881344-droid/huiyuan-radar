@@ -1,7 +1,7 @@
 {
   "name": "huiyuan-radar",
   "private": true,
-  "version": "0.2.0",
+  "version": "0.3.0",
   "type": "module",
   "description": "会员雷达 — 国产应用会员价格与关注清单（PWA）",
   "scripts": {

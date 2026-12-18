@@ -70,7 +70,7 @@ if (HELP) {
   --no-startup-refresh       仅禁用启动时的立即刷新，保留定时刷新
   --token=<secret>           POST /api/refresh 所需 token（环境变量 REFRESH_TOKEN）；未设置时仅本机回环地址可调用
   --api-base=<url>           传给 refresh-prices 的 App Store API 前缀（测试/代理用）
-  --refresh-timeout=<sec>    单次刷新子进程超时，默认 1800 秒（全量 81 个应用通常 9–12 分钟）
+  --refresh-timeout=<sec>    单次刷新子进程超时，默认 3600 秒（应用规模扩大后全量刷新可能 15–25 分钟）
   --quiet                    减少日志
   -h, --help                 显示帮助`);
   process.exit(0);
@@ -88,7 +88,7 @@ const AUTO_REFRESH = !hasFlag(argv, 'no-refresh') && process.env.REFRESH_DISABLE
 const STARTUP_REFRESH = AUTO_REFRESH && !hasFlag(argv, 'no-startup-refresh');
 const REFRESH_INTERVAL_MINUTES = Math.max(0.01, Number(argValue(argv, 'refresh-interval') || process.env.REFRESH_INTERVAL_MINUTES || 30) || 30);
 // 全量刷新 81 个 App Store 应用通常需要 9–12 分钟（受 429 退避影响）；600 秒过紧会把完整刷新误杀。
-const REFRESH_TIMEOUT_MS = Math.max(10_000, Number(argValue(argv, 'refresh-timeout') || process.env.REFRESH_TIMEOUT_SECONDS || 1800) * 1000 || 1_800_000);
+const REFRESH_TIMEOUT_MS = Math.max(10_000, Number(argValue(argv, 'refresh-timeout') || process.env.REFRESH_TIMEOUT_SECONDS || 3600) * 1000 || 3_600_000);
 const TOKEN = argValue(argv, 'token') || process.env.REFRESH_TOKEN || '';
 const API_BASE = argValue(argv, 'api-base') || process.env.APPSTORE_API_BASE || '';
 const AUTO_APP = argValue(argv, 'auto-app') || process.env.REFRESH_APPS || '';
@@ -470,6 +470,9 @@ function checkRefreshAuth(req, url) {
 function buildRefreshArgs(opts = {}) {
   const args = [REFRESH_SCRIPT, `--data-dir=${DATA_DIR}`, `--interval=${REFRESH_INTERVAL_MINUTES}`];
   if (API_BASE) args.push(`--api-base=${API_BASE}`);
+  // 控制单轮全量刷新时长：每 App 最多 8 页（约 80 个内购项）、请求间隔 500ms/App 间隔 100ms。
+  // 200+ 应用规模下仍可能 15–25 分钟，默认超时 3600 秒；需要更完整分页可用 CLI 手动刷新。
+  args.push('--max-pages=8', '--delay=500', '--app-delay=100');
   if (opts.reset) args.push('--reset');
   if (opts.dryRun) args.push('--dry-run');
   if (opts.offline) args.push('--offline');

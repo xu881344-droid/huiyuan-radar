@@ -1,0 +1,3018 @@
+{
+  "meta": {
+    "researchedAt": "2026-12-16",
+    "categories": [
+      "video",
+      "sports"
+    ],
+    "notes": "本文件为第三轮品类扩充“视频/直播 + 体育”批次：16 个新应用（video 10、sports 6）/ 78 个方案。价格以 2026-12-16 中国区 App Store 官方内购 API（top-in-app-purchasables）与 App Store 官方描述为主，辅以官方会员协议；所有方案 sourceUrl 均为对应 App Store 页面。已有 12 个 video（爱奇艺/腾讯视频/B站/优酷/芒果/咪咕视频/搜狐/央视频/乐视/PP/斗鱼/虎牙）与爱奇艺体育、腾讯体育未重复收录。合规口径：懂球帝仅收 D+/DPlus 基础会员、不收红单/小红单/大红单；直播吧仅收免广会员与代售 PP 会员、不收 VIP 会员；雷速体育仅收雷速会员与免广年会员、不收专家方案/雷速币；球探等博彩/荐彩类 App 直接排除。快手仅收“超粉团”粉丝团订阅、抖音仅收“短剧连续月卡”，均在 priceNote 说明非全站内容会员。详见 research/extra3-video-sports-notes.md。"
+  },
+  "services": [
+    {
+      "id": "xigua",
+      "name": "西瓜视频",
+      "englishName": "Xigua Video",
+      "developer": "北京抖音信息服务有限公司（Beijing Douyin Information Service Co., Ltd.）",
+      "category": "video",
+      "subcategory": "中长视频 / 影视 / 短剧",
+      "tagline": "抖音旗下中长视频与影视平台",
+      "description": "西瓜视频是抖音旗下的中长视频平台，提供影视、短剧、资讯、生活记录等内容，并设有“西瓜放映厅”影视专区；西瓜会员可享影视内容观看、免广告、超清画质等权益，另有鲜时光TV（电视端）会员。",
+      "officialUrl": "https://www.ixigua.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1134496215",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1134496215",
+      "tags": [
+        "影视",
+        "短剧",
+        "中长视频"
+      ],
+      "highlights": [
+        "海量影视与热播短剧内容",
+        "西瓜会员影视免广告/超清观看（以权益页为准）",
+        "鲜时光TV 电视端会员可选"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购（2026-12-16）：西瓜会员连续包月 ¥11、1个月 ¥12、3个月 ¥30、1年 ¥108（另有 1个月 ¥8/¥6、3个月 ¥25/¥18、1年 ¥88/¥78 等促销 SKU）。App 内另有影视会员（1个月 ¥6、3个月 ¥18、1年 ¥60）、好莱坞会员（连续包月 ¥5/包季 ¥15/包年 ¥53）、动漫会员（连续包月 ¥3/包季 ¥5/包年 ¥16）等频道/分层会员，以及鲜时光TV会员（1个月 ¥25、3个月 ¥68、12个月 ¥188/¥128），未全部单列；单点付费影片、西瓜糖与钻石不属会员。",
+      "plans": [
+        {
+          "id": "xigua-auto-month",
+          "name": "西瓜会员 连续包月",
+          "tier": "西瓜会员",
+          "cycle": "month",
+          "price": 11,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“西瓜会员连续包月”¥11；到期自动续费；另有 1个月 ¥8/¥6 等促销 SKU，未采用。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1134496215",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 11,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1134496215"
+            }
+          ]
+        },
+        {
+          "id": "xigua-month",
+          "name": "西瓜会员 1个月",
+          "tier": "西瓜会员",
+          "cycle": "month",
+          "price": 12,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“1个月西瓜会员”¥12（非连续）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1134496215",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 12,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1134496215"
+            }
+          ]
+        },
+        {
+          "id": "xigua-quarter",
+          "name": "西瓜会员 3个月",
+          "tier": "西瓜会员",
+          "cycle": "quarter",
+          "price": 30,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“3个月西瓜会员”¥30；另有 ¥25/¥18 促销 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1134496215",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 30,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1134496215"
+            }
+          ]
+        },
+        {
+          "id": "xigua-year",
+          "name": "西瓜会员 1年",
+          "tier": "西瓜会员",
+          "cycle": "year",
+          "price": 108,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“1年西瓜会员”¥108；App Store 另有 ¥88/¥78 促销年卡 SKU，以结算页为准。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1134496215",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 108,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1134496215"
+            }
+          ]
+        },
+        {
+          "id": "xigua-tv-year",
+          "name": "鲜时光TV会员 12个月",
+          "tier": "鲜时光TV会员",
+          "cycle": "year",
+          "price": 188,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "电视端（鲜时光TV）",
+          "kind": "tv",
+          "audience": "TV 用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“12个月鲜时光TV会员”¥188；另有 12个月 ¥128、1个月 ¥25、3个月 ¥68 等 SKU；鲜时光TV 为西瓜视频/抖音电视端产品。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1134496215",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 188,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1134496215"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1134496215",
+          "title": "西瓜视频 App Store 页面（官方内购列表与订阅说明）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.ixigua.com/",
+          "title": "西瓜视频官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/xigua/133fe07c-9960-486c-b88b-aa5b91bda1ca.html?appType=ixigua&agreement=1",
+          "title": "西瓜视频自动续费会员服务协议（App Store 描述所载）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "funshion",
+      "name": "风行视频+",
+      "englishName": "Funshion Video",
+      "developer": "武汉风行在线技术有限公司（Wuhan Funshion Online Technologies Co., Ltd.）",
+      "category": "video",
+      "subcategory": "影视点播 / 短剧漫剧",
+      "tagline": "影视点播与短剧、TV 端视频平台",
+      "description": "风行视频+ 提供电影、电视剧、少儿动漫及短剧、漫剧等内容；风行会员为付费订阅服务，官方 App Store 说明连续包月目前每月 15 元，另有影视会员、短剧/漫剧会员与黄金/尊享等档位。",
+      "officialUrl": "https://www.fun.tv/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1028313528",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1028313528",
+      "tags": [
+        "影视点播",
+        "短剧",
+        "TV端"
+      ],
+      "highlights": [
+        "电影/电视剧/少儿动漫点播",
+        "风行会员连续包月（官方说明每月15元）",
+        "短剧/漫剧独立会员可选"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购（2026-12-16）：风行会员-连续包月 ¥18、会员连续包月-15元 ¥15、会员连续包月-12元 ¥12（促销/活动）；季度风行会员-25元 ¥25；年度风行会员 ¥28/¥30/¥40/¥45/¥50 多档（一次性）。另有影视会员连续包月 ¥25/¥30、风行视频连续包月 ¥30-¥40、黄金会员月 ¥12/年 ¥98、尊享会员 ¥88/尊享年会员 ¥288、短剧会员（月 ¥35、季 ¥69、年 ¥119、连续包月 ¥35）与漫剧会员（年 ¥89、季 ¥49、7天 ¥9.9）等 SKU，未全部单列；影视7天会员、单点影片不属常规周期会员。IAP 档位与促销 SKU 较多，最终以结算页为准。",
+      "plans": [
+        {
+          "id": "funshion-auto-month",
+          "name": "风行会员 连续包月",
+          "tier": "风行会员",
+          "cycle": "month",
+          "price": 15,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方 App Store 描述：连续包月目前每月 15 元；IAP 另有 ¥18 连续包月及 ¥12/¥3 等促销 SKU；到期自动续费。",
+          "badge": null,
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1028313528",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 15,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1028313528"
+            }
+          ]
+        },
+        {
+          "id": "funshion-quarter",
+          "name": "风行会员 季度卡",
+          "tier": "风行会员",
+          "cycle": "quarter",
+          "price": 25,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“季度风行会员-25元”¥25；另有年度风行会员 ¥28-¥50 多档 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1028313528",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 25,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1028313528"
+            }
+          ]
+        },
+        {
+          "id": "funshion-year",
+          "name": "风行会员 年度卡",
+          "tier": "风行会员",
+          "cycle": "year",
+          "price": 28,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“年度风行会员28元”¥28；年卡有 ¥28/¥30/¥40/¥45/¥50 多档 SKU，另有黄金会员年卡 ¥98、尊享年会员 ¥288，以结算页为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1028313528",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 28,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1028313528"
+            }
+          ]
+        },
+        {
+          "id": "funshion-film-auto-month",
+          "name": "影视会员 连续包月",
+          "tier": "影视会员",
+          "cycle": "month",
+          "price": 30,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“风行视频影视连续包月”¥30（另有 ¥25 续费 SKU）；到期自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1028313528",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 30,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1028313528"
+            }
+          ]
+        },
+        {
+          "id": "funshion-short-month",
+          "name": "短剧会员 月卡",
+          "tier": "短剧会员",
+          "cycle": "month",
+          "price": 35,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“短剧月卡会员”¥35；另有短剧季卡 ¥69、年卡 ¥119、连续包月 ¥35、短剧会员 ¥19.9 等 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1028313528",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 35,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1028313528"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1028313528",
+          "title": "风行视频+ App Store 页面（官方内购列表、连续包月说明）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.fun.tv/",
+          "title": "风行视频官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "http://m.fun.tv/about/vod_agreement",
+          "title": "风行付费服务协议（VIP 服务与自动续费规则）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "m1905",
+      "name": "1905电影网",
+      "englishName": "1905 Movie Network",
+      "developer": "1905(Beijing) Network Technology Co.,Ltd（电影频道节目中心旗下）",
+      "category": "video",
+      "subcategory": "电影点播 / 电视端",
+      "tagline": "CCTV6 官方电影平台",
+      "description": "1905电影网是电影频道节目中心（CCTV6）官方新媒体平台，提供经典与院线电影、剧集、纪录片点播及 CCTV6 同步直播；VIP 会员享免费大片、去广告、超清观影等权益，并设有全端会员与联合会员。",
+      "officialUrl": "https://www.1905.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id433126583",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id433126583",
+      "tags": [
+        "电影",
+        "CCTV6",
+        "影视点播"
+      ],
+      "highlights": [
+        "万部大片在线点播与 CCTV6 同步直播",
+        "会员免费大片/去广告/超清观影",
+        "全端会员含 TV 端，另有 1905+欢喜首映联合会员"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "官方 App Store 描述（2026-12-16）：VIP 连续包月 ¥20/月、连续包季 ¥46.8/季、连续包年 ¥156/年。IAP 另见 1个月 VIP 特权 ¥25、3个月 ¥68、6个月 ¥128、12个月 ¥168/¥248、全端会员月卡 ¥42/季卡 ¥94/年卡 ¥188、联合会员（1905+欢喜首映）月卡 ¥25/季卡 ¥68/年卡 ¥198/¥248、增值包连续包月 ¥29/季 ¥72.8/年 ¥238，以及多档“立减”年卡/季卡/月卡 SKU（如立减年卡 ¥99-¥243、立减月卡 ¥15/¥17/¥20）；单点影片与特惠片单不属会员。",
+      "plans": [
+        {
+          "id": "m1905-auto-month",
+          "name": "VIP会员 连续包月",
+          "tier": "VIP会员",
+          "cycle": "month",
+          "price": 20,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方说明：连续包月 20 元/月；到期自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id433126583",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 20,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id433126583"
+            }
+          ]
+        },
+        {
+          "id": "m1905-auto-quarter",
+          "name": "VIP会员 连续包季",
+          "tier": "VIP会员",
+          "cycle": "quarter",
+          "price": 46.8,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方说明：连续包季 46.8 元/季；到期自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id433126583",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 46.8,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id433126583"
+            }
+          ]
+        },
+        {
+          "id": "m1905-auto-year",
+          "name": "VIP会员 连续包年",
+          "tier": "VIP会员",
+          "cycle": "year",
+          "price": 156,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方说明：连续包年 156 元/年；到期自动续费。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id433126583",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 156,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id433126583"
+            }
+          ]
+        },
+        {
+          "id": "m1905-month",
+          "name": "VIP会员 1个月",
+          "tier": "VIP会员",
+          "cycle": "month",
+          "price": 25,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“1个月vip特权”¥25（非连续）；另有立减月卡 ¥15/¥17/¥20 等 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id433126583",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 25,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id433126583"
+            }
+          ]
+        },
+        {
+          "id": "m1905-full-year",
+          "name": "全端会员 年卡",
+          "tier": "全端会员",
+          "cycle": "year",
+          "price": 188,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑 / TV（全端，以官方说明为准）",
+          "kind": "tv",
+          "audience": "TV 用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP 全端会员年卡 ¥188；全端会员月卡 ¥42、季卡 ¥94。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id433126583",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 188,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id433126583"
+            }
+          ]
+        },
+        {
+          "id": "m1905-union-year",
+          "name": "联合会员年卡（1905+欢喜首映）",
+          "tier": "联合会员",
+          "cycle": "year",
+          "price": 198,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "bundle",
+          "audience": "影视用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP 联合会员-年卡 ¥198（另有 ¥248 档、月卡 ¥25、季卡 ¥68）；含欢喜首映会员权益。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id433126583",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 198,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id433126583"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id433126583",
+          "title": "1905电影网 App Store 页面（官方 VIP 自动订阅说明与内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.1905.com/",
+          "title": "1905电影网官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://pay.1905.com/Article/subscription/",
+          "title": "1905电影网连续包月服务协议",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "bestv",
+      "name": "百视TV",
+      "englishName": "BesTV",
+      "developer": "上海东方龙新媒体有限公司（Shanghai Oriental Dragon New Media Co., Ltd.）",
+      "category": "video",
+      "subcategory": "综合视频 / 体育（NBA）",
+      "tagline": "上海广电旗下视频与 NBA 赛事平台",
+      "description": "百视TV（App Store 现名“看东方”）是上海广播电视台/东方明珠旗下视频平台，提供影视综艺、NBA 等体育赛事直播与点播；会员分为影视会员与体育会员两套体系，支持连续包月、季卡、半年卡、年卡与 NBA 会员包季。",
+      "officialUrl": "https://app.bestv.cn/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1008005924",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1008005924",
+      "tags": [
+        "NBA",
+        "影视",
+        "体育直播"
+      ],
+      "highlights": [
+        "NBA 赛事直播与点播",
+        "影视合家欢内容",
+        "影视与体育两套独立会员"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购（2026-12-16，App 现名“看东方-一站式新消费平台”）：影视连续包月 ¥10、影视非连续包月 ¥12、影视年卡 ¥98；体育连续订购包月 ¥12、体育会员包月 ¥15、体育会员包季 ¥25/¥40（另有 ¥26/¥37）、体育会员半年 ¥45、体育会员包年 ¥88（另有 68 元限时特惠、70 元包年 SKU）、NBA会员包季 ¥25；另见看东方 6 元体育月卡/周卡、家长陪伴课堂月卡 ¥6、最好的舞台月卡 ¥6、百视TV 8/12/18/50/60 元包月/包年等 SKU。体育与影视为独立会员，权益以 App 内说明为准。",
+      "plans": [
+        {
+          "id": "bestv-film-auto-month",
+          "name": "影视会员 连续包月",
+          "tier": "影视会员",
+          "cycle": "month",
+          "price": 10,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“影视连续包月/百视TV影视连续订购包月会员”¥10；到期自动续费；非连续包月 ¥12。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1008005924",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 10,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1008005924"
+            }
+          ]
+        },
+        {
+          "id": "bestv-film-year",
+          "name": "影视会员 年卡",
+          "tier": "影视会员",
+          "cycle": "year",
+          "price": 98,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP 影视年卡 ¥98（另有影视非连续包月 ¥12）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1008005924",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 98,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1008005924"
+            }
+          ]
+        },
+        {
+          "id": "bestv-sports-auto-month",
+          "name": "体育会员 连续包月",
+          "tier": "体育会员",
+          "cycle": "month",
+          "price": 12,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“体育连续订购包月会员”¥12；另有体育会员包月 ¥15（非连续）与 6 元体育月卡；到期自动续费。",
+          "badge": "NBA",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1008005924",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 12,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1008005924"
+            }
+          ]
+        },
+        {
+          "id": "bestv-sports-year",
+          "name": "体育会员 年卡",
+          "tier": "体育会员",
+          "cycle": "year",
+          "price": 88,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“88元包年付费”¥88；另有 68 元限时特惠、70 元包年 SKU；季卡 ¥25/¥40、半年 ¥45。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1008005924",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 88,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1008005924"
+            }
+          ]
+        },
+        {
+          "id": "bestv-nba-quarter",
+          "name": "NBA会员 季卡",
+          "tier": "NBA会员",
+          "cycle": "quarter",
+          "price": 25,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“百视TV 25元NBA会员包季付费”¥25；NBA 内容权益与体育会员边界以 App 内说明为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1008005924",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 25,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1008005924"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1008005924",
+          "title": "百视TV（App Store 现名“看东方”）App Store 页面（官方内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://app.bestv.cn/privacy-policy/vipService.html",
+          "title": "百视TV 会员服务协议（App Store 描述所载）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://app.bestv.cn/",
+          "title": "百视TV 官方 App 页面",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "nangua",
+      "name": "南瓜电影",
+      "englishName": "Pumpkin Movie",
+      "developer": "北京儒意景秀网络科技有限公司（Virtual Cinema）",
+      "category": "video",
+      "subcategory": "会员制电影 / 影视点播",
+      "tagline": "面向影视发烧友的会员制观影平台",
+      "description": "南瓜电影是面向影视发烧友的会员制视频平台，提供科幻、动作、冒险、灾难等类型电影；极享会员可享 4K/HDR 极享视听、倍速、南瓜籽点播等权益，支持手机、Pad、电脑与 TV 端（同一账号最多同时 4 台设备）。",
+      "officialUrl": "https://www.vcinema.cn/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id871090130",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id871090130",
+      "tags": [
+        "电影",
+        "极享会员",
+        "4K"
+      ],
+      "highlights": [
+        "会员制正版电影片库",
+        "极享视听：4K/HDR、倍速",
+        "手机/Pad/电脑/TV 多端，最多同时 4 台设备"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购（2026-12-16）：普通（南瓜电影）会员 1个月 ¥12、3个月 ¥25、6个月 ¥50/¥88、12个月 ¥98，连续包季 ¥24（官方自动续费说明：24元/季）。极享会员：连续包月 ¥12、连续包季 ¥40、月卡 ¥18、季卡 ¥40、半年卡 ¥78、年卡 ¥148、双年卡 ¥328。另有悦享会员连续包月 ¥30/12个月 ¥350、尊享会员连续包月 ¥50/12个月 ¥588、国际会员周卡 ¥30/月卡 ¥98；单点付费影片（¥1-¥30）、爽剧点播（¥1-¥98）、云盘打赏/扩容、放映厅助手等非会员项不收录。",
+      "plans": [
+        {
+          "id": "nangua-auto-quarter",
+          "name": "普通会员 连续包季",
+          "tier": "普通会员",
+          "cycle": "quarter",
+          "price": 24,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方自动续费说明：连续包季 24 元/季；另有 3个月会员 ¥25（非连续）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id871090130",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 24,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id871090130"
+            }
+          ]
+        },
+        {
+          "id": "nangua-year",
+          "name": "普通会员 12个月",
+          "tier": "普通会员",
+          "cycle": "year",
+          "price": 98,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“南瓜电影12个月会员”¥98；另有 ¥78 折扣年卡、6个月 ¥50/¥88 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id871090130",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 98,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id871090130"
+            }
+          ]
+        },
+        {
+          "id": "nangua-joy-auto-month",
+          "name": "极享会员 连续包月",
+          "tier": "极享会员",
+          "cycle": "month",
+          "price": 12,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“极享会员连续包月”¥12；官方另有首周免费/7天试用类 SKU；到期自动续费。",
+          "badge": "极享视听",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id871090130",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 12,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id871090130"
+            }
+          ]
+        },
+        {
+          "id": "nangua-joy-year",
+          "name": "极享会员 年卡",
+          "tier": "极享会员",
+          "cycle": "year",
+          "price": 148,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“南瓜电影极享会员年卡”¥148；另有季卡 ¥40、半年卡 ¥78、月卡 ¥18。",
+          "badge": "年付更省",
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id871090130",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 148,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id871090130"
+            }
+          ]
+        },
+        {
+          "id": "nangua-yue-auto-month",
+          "name": "悦享会员 连续包月",
+          "tier": "悦享会员",
+          "cycle": "month",
+          "price": 30,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“悦享会员连续包月”¥30（另有 12个月 ¥350）；权益与极享会员差异以 App 内说明为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id871090130",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 30,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id871090130"
+            }
+          ]
+        },
+        {
+          "id": "nangua-zun-auto-month",
+          "name": "尊享会员 连续包月",
+          "tier": "尊享会员",
+          "cycle": "month",
+          "price": 50,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“尊享会员连续包月”¥50（另有 12个月 ¥588）；权益以 App 内说明为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id871090130",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 50,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id871090130"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id871090130",
+          "title": "南瓜电影 App Store 页面（官方内购列表、自动续费说明）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://h5-common.vcinema.cn/h5/common/xieyi.html",
+          "title": "南瓜电影会员服务协议（极享会员权益、多端设备说明）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://h5-common.vcinema.cn/common/agreement_autopay.html",
+          "title": "南瓜电影自动续费协议（含连续包季规则）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "zsj",
+      "name": "Z视介",
+      "englishName": "Z Vision",
+      "developer": "浙江新蓝网络传媒有限公司（Zhejiang Xinlan Network Media Limited Company）",
+      "category": "video",
+      "subcategory": "综艺 / 省级广电视频",
+      "tagline": "浙江广电 Z 世代视听平台",
+      "description": "Z视介是浙江广电旗下面向 Z 世代的视听平台，提供《奔跑吧》《王牌对王牌》《天赐的声音》等综艺正片与独家花絮、国潮纪录片及“部落”社区；会员分 Z视介会员与黄金VIP，享内容、观看、广告、身份等特权。",
+      "officialUrl": "https://www.zjstv.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id988616225",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id988616225",
+      "tags": [
+        "综艺",
+        "浙江卫视",
+        "Z世代"
+      ],
+      "highlights": [
+        "浙江卫视综艺正片与独家花絮",
+        "会员享内容/观看/广告/身份特权",
+        "黄金VIP 更高档位"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "官方 App Store 描述（2026-12-16）：包月/季/年会员 ¥12.8/¥32.8/¥109；自动续费连续包月 ¥9.9、连续包季 ¥28、连续包年 ¥99。IAP 另见黄金VIP：连续包月 ¥25、连续包季 ¥68、连续包年 ¥218，月卡 ¥30、季卡 ¥78、年卡 ¥238，以及多档限时活动 SKU（¥1/¥6/¥9.9 等，未采用）。",
+      "plans": [
+        {
+          "id": "zsj-auto-month",
+          "name": "Z视介会员 连续包月",
+          "tier": "Z视介会员",
+          "cycle": "month",
+          "price": 9.9,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方说明：连续包月 9.9 元/月；到期自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id988616225",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 9.9,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id988616225"
+            }
+          ]
+        },
+        {
+          "id": "zsj-auto-quarter",
+          "name": "Z视介会员 连续包季",
+          "tier": "Z视介会员",
+          "cycle": "quarter",
+          "price": 28,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方说明：连续包季 28 元/季；到期自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id988616225",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 28,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id988616225"
+            }
+          ]
+        },
+        {
+          "id": "zsj-auto-year",
+          "name": "Z视介会员 连续包年",
+          "tier": "Z视介会员",
+          "cycle": "year",
+          "price": 99,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方说明：连续包年 99 元/年；到期自动续费。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id988616225",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 99,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id988616225"
+            }
+          ]
+        },
+        {
+          "id": "zsj-year",
+          "name": "Z视介会员 年卡",
+          "tier": "Z视介会员",
+          "cycle": "year",
+          "price": 109,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方说明：非自动续费包年 109 元（包月 ¥12.8、包季 ¥32.8）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id988616225",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 109,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id988616225"
+            }
+          ]
+        },
+        {
+          "id": "zsj-gold-auto-month",
+          "name": "黄金VIP 连续包月",
+          "tier": "黄金VIP",
+          "cycle": "month",
+          "price": 25,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP 黄金VIP连续包月 ¥25（另有月卡 ¥30）；到期自动续费；权益以 App 内说明为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id988616225",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 25,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id988616225"
+            }
+          ]
+        },
+        {
+          "id": "zsj-gold-year",
+          "name": "黄金VIP 年卡",
+          "tier": "黄金VIP",
+          "cycle": "year",
+          "price": 238,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP 黄金VIP年卡 ¥238（连续包年 ¥218、季卡 ¥78、连续包季 ¥68）；权益以 App 内说明为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id988616225",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 238,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id988616225"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id988616225",
+          "title": "Z视介 App Store 页面（官方会员政策与内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://ztv.cztv.com/ap/wap/userAgreement/index.shtml",
+          "title": "Z视介会员服务协议（App Store 描述所载）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.zjstv.com/",
+          "title": "浙江卫视官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "yuntv",
+      "name": "5G云TV",
+      "englishName": "5G Cloud TV",
+      "developer": "百视通网络电视技术发展有限责任公司（BesTV Network Television Technology Development Co., Ltd.）",
+      "category": "video",
+      "subcategory": "广电5G / 大小屏视频",
+      "tagline": "东方有线与百视通的大小屏视频会员",
+      "description": "5G云TV 是东方有线在 SMG、OPG 指导下联合百视通推出的视频产品，通过手机端与电视大屏联动提供直播、点播与视听互动服务；会员分手机会员与超级会员，手机会员支持连续包月。",
+      "officialUrl": "https://www.bestv.com.cn/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1671932121",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1671932121",
+      "tags": [
+        "广电5G",
+        "大小屏联动",
+        "视频会员"
+      ],
+      "highlights": [
+        "手机端与电视大屏联动",
+        "手机会员连续包月 ¥8.8",
+        "直播、点播与视听互动服务"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购（2026-12-16）：5G云TV手机会员（连续包月）¥8.8；手机会员 1个月 ¥18（优惠价 ¥13）；超级会员 1个月 ¥35；单片内容 ¥6（VIP 单片 ¥4.8）。仅手机会员有连续包月 SKU，超级会员为单月 SKU。",
+      "plans": [
+        {
+          "id": "yuntv-auto-month",
+          "name": "手机会员 连续包月",
+          "tier": "手机会员",
+          "cycle": "month",
+          "price": 8.8,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“5G云TV手机会员（连续包月）”¥8.8；官方说明连续包月产品为每月 8.8 元；到期自动续费。",
+          "badge": "连续包月",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1671932121",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 8.8,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1671932121"
+            }
+          ]
+        },
+        {
+          "id": "yuntv-month",
+          "name": "手机会员 1个月",
+          "tier": "手机会员",
+          "cycle": "month",
+          "price": 18,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“5G云TV手机会员（1个月）”¥18；另有优惠价 ¥13 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1671932121",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 18,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1671932121"
+            }
+          ]
+        },
+        {
+          "id": "yuntv-super-month",
+          "name": "超级会员 1个月",
+          "tier": "超级会员",
+          "cycle": "month",
+          "price": 35,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“5G云TV超级会员（1个月）”¥35；为单月 SKU，权益以 App 内说明为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1671932121",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 35,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1671932121"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1671932121",
+          "title": "5G云TV App Store 页面（官方自动续费说明与内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://tvappstatic.bestv.com.cn/prod/5G/membership-phone.agreement.html",
+          "title": "5G云TV 用户协议（含自动续费协议）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.bestv.com.cn/",
+          "title": "百视通官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "hema-juchang",
+      "name": "河马剧场",
+      "englishName": "Hema Theater",
+      "developer": "Beijing Point Public Watch Technology Co., Ltd.",
+      "category": "video",
+      "subcategory": "短剧 / 漫剧",
+      "tagline": "全网热门短剧漫剧会员",
+      "description": "河马剧场是短剧/漫剧内容平台，提供古装玄幻、都市甜宠、逆袭复仇、悬疑复仇等题材短剧与漫剧；会员可免费看全部短剧片源，享高清画质与广告特权，支持连续包周/包月/包季/包年。",
+      "officialUrl": "https://api.cbn-cbm.com/huodong/quickapp/hmjc/vip.html",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id6451242037",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id6451242037",
+      "tags": [
+        "短剧",
+        "漫剧",
+        "免广告"
+      ],
+      "highlights": [
+        "海量短剧与漫剧资源",
+        "会员看剧免广告",
+        "会员可免费看全部短剧片源（官方说明）"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购（2026-12-16）：连续包周 ¥6、连续包月 ¥19、连续包季 ¥49、连续包年 ¥99；一次性/非连续 SKU 另见 月卡 ¥15/¥25/¥35/¥39、季卡 ¥89/¥98、年卡 ¥49/¥99/¥298/¥299、周卡 ¥12。IAP 存在多档活动价 SKU（如连续包月 ¥6.5/¥6.8/¥8.8/¥9.9/¥12/¥15/¥29、连续包年 ¥59/¥98/¥129 等），本文件按基础 SKU 取连续包月 ¥19、包季 ¥49、包年 ¥99（与公开研报“6元/周、19元/月、49元/季、99元/年”一致），最终以结算页为准；看点充值不属会员。",
+      "plans": [
+        {
+          "id": "hema-juchang-auto-month",
+          "name": "连续包月",
+          "tier": "河马剧场会员",
+          "cycle": "month",
+          "price": 19,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“连续包月”¥19（另有活动价 ¥6.5-¥15、¥29 等 SKU）；到期自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id6451242037",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 19,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id6451242037"
+            }
+          ]
+        },
+        {
+          "id": "hema-juchang-auto-quarter",
+          "name": "连续包季",
+          "tier": "河马剧场会员",
+          "cycle": "quarter",
+          "price": 49,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“连续包季”¥49（另有 ¥45/¥59 活动 SKU）；到期自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id6451242037",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 49,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id6451242037"
+            }
+          ]
+        },
+        {
+          "id": "hema-juchang-auto-year",
+          "name": "连续包年",
+          "tier": "河马剧场会员",
+          "cycle": "year",
+          "price": 99,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“连续包年”¥99（另有 ¥59/¥98/¥129 活动 SKU）；到期自动续费。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id6451242037",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 99,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id6451242037"
+            }
+          ]
+        },
+        {
+          "id": "hema-juchang-month",
+          "name": "月卡",
+          "tier": "河马剧场会员",
+          "cycle": "month",
+          "price": 25,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非连续月卡 IAP 见 ¥15/¥25/¥35/¥39 多档，取 ¥25；以结算页为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id6451242037",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 25,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id6451242037"
+            }
+          ]
+        },
+        {
+          "id": "hema-juchang-quarter",
+          "name": "季卡",
+          "tier": "河马剧场会员",
+          "cycle": "quarter",
+          "price": 89,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "非连续季卡 IAP 见 ¥89/¥98；年卡另见 ¥49/¥99/¥298/¥299。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id6451242037",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 89,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id6451242037"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id6451242037",
+          "title": "河马剧场 App Store 页面（官方自动续费说明与内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://api.cbn-cbm.com/huodong/quickapp/hmjc/vip.html",
+          "title": "河马剧场会员服务协议（App Store 描述所载）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://api.cbn-cbm.com/huodong/quickapp/hmjc/user.html",
+          "title": "河马剧场用户协议（App Store 描述所载）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "kuaishou",
+      "name": "快手",
+      "englishName": "Kuaishou",
+      "developer": "北京快手科技有限公司（Beijing Kwai Technology Co., Ltd.）",
+      "category": "video",
+      "subcategory": "短视频 / 直播 / 粉丝团订阅",
+      "tagline": "短视频与直播社区（快手超粉团订阅）",
+      "description": "快手是短视频与直播社区，提供短视频、直播、短剧等内容；App Store 公开的自动续费订阅为“快手超粉团”创作者粉丝团（金粉团/钻粉团），按月订阅获得粉丝团身份与专属权益。",
+      "officialUrl": "https://www.kuaishou.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id440948110",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id440948110",
+      "tags": [
+        "短视频",
+        "直播",
+        "粉丝团"
+      ],
+      "highlights": [
+        "短视频与直播社区",
+        "快手超粉团创作者粉丝团订阅",
+        "金粉团 / 钻粉团两档"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "快手 App Store 官方描述（2026-12-16）：自动续费订阅为“快手超粉团连续包月”，金粉团 ¥29.9/月、钻粉团 ¥69.9/月；IAP 另见金粉团月卡 ¥29.9、钻粉团月卡 ¥69.9（非连续）。快币、粉条推广、付费内容、快手小说等为一次性充值/内容付费，不属会员；媒体 2025 年报道的快手“付费短剧会员”（3/7/30 天 2.8/4.8/15 元）未在当前 App Store 内购列表中单列，未收录。",
+      "plans": [
+        {
+          "id": "kuaishou-gold-auto-month",
+          "name": "金粉团 连续包月",
+          "tier": "金粉团",
+          "cycle": "month",
+          "price": 29.9,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方说明：快手超粉团连续包月，金粉团 29.9 元/月；到期自动续费；为创作者粉丝团订阅，非全站内容会员。",
+          "badge": "超粉团",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id440948110",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 29.9,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id440948110"
+            }
+          ]
+        },
+        {
+          "id": "kuaishou-gold-month",
+          "name": "金粉团 月卡",
+          "tier": "金粉团",
+          "cycle": "month",
+          "price": 29.9,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“金粉团月卡”¥29.9（非自动续费）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id440948110",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 29.9,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id440948110"
+            }
+          ]
+        },
+        {
+          "id": "kuaishou-diamond-auto-month",
+          "name": "钻粉团 连续包月",
+          "tier": "钻粉团",
+          "cycle": "month",
+          "price": 69.9,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方说明：快手超粉团连续包月，钻粉团 69.9 元/月；到期自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id440948110",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 69.9,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id440948110"
+            }
+          ]
+        },
+        {
+          "id": "kuaishou-diamond-month",
+          "name": "钻粉团 月卡",
+          "tier": "钻粉团",
+          "cycle": "month",
+          "price": 69.9,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“钻粉团月卡”¥69.9（非自动续费）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id440948110",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 69.9,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id440948110"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id440948110",
+          "title": "快手 App Store 页面（官方超粉团自动续费说明与内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.kuaishou.com/",
+          "title": "快手官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://ppg.viviv.com/doodle/YnZeNydF.html",
+          "title": "快手超粉团服务协议（App Store 描述所载）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "douyin",
+      "name": "抖音",
+      "englishName": "Douyin",
+      "developer": "北京抖音科技有限公司（Beijing Douyin Technology Co., Ltd.）",
+      "category": "video",
+      "subcategory": "短视频 / 直播 / 短剧",
+      "tagline": "短视频与直播平台（抖音短剧会员）",
+      "description": "抖音是短视频与直播平台，覆盖短视频、直播、短剧与精选中长视频等内容；官方公开的付费订阅包括抖音短剧连续月卡（15 元/月）及 App 内汽水音乐会员/汽水SVIP，本站仅收录抖音短剧会员。",
+      "officialUrl": "https://www.douyin.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1142110895",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1142110895",
+      "tags": [
+        "短视频",
+        "短剧",
+        "直播"
+      ],
+      "highlights": [
+        "抖音短剧连续月卡（官方说明 15 元/月）",
+        "短剧、直播与精选中长视频",
+        "汽水音乐会员可在抖音内购买"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 官方描述（2026-12-16）：自动续费订阅包括 (a) 汽水会员连续包月 ¥8、包年 ¥88；(b) 抖音短剧连续月卡 ¥15/月；(c) 汽水SVIP 连续包月 ¥18、包年 ¥158。抖音本身无全站内容会员；汽水音乐已有独立服务（qishui），本文件仅收录抖音短剧卡。IAP 另见“抖音短剧七天卡”¥5（不属月/季/年周期，未单列）；付费影视剧、DOU+、抖币等为一次性付费。",
+      "plans": [
+        {
+          "id": "douyin-duanju-auto-month",
+          "name": "抖音短剧 连续月卡",
+          "tier": "抖音短剧卡",
+          "cycle": "month",
+          "price": 15,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方说明：抖音短剧卡连续包 15 元/月；IAP“抖音短剧连续月卡”¥15 P1M；到期自动续费；另有七天卡 ¥5。",
+          "badge": "短剧会员",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1142110895",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 15,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1142110895"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1142110895",
+          "title": "抖音 App Store 页面（官方自动续费订阅说明与内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.douyin.com/",
+          "title": "抖音官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://lf26-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/live/playlet-member-service-protocol.html",
+          "title": "抖音短剧卡服务协议（App Store 描述所载）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "cctv-sports-vip",
+      "name": "央视体育VIP",
+      "englishName": "CCTV Sports VIP",
+      "developer": "央视国际网络有限公司（CCTV international network company Limited）",
+      "category": "sports",
+      "subcategory": "体育赛事直播 / 点播",
+      "tagline": "央视网高清体育赛事会员",
+      "description": "央视体育VIP是央视网推出的高清互动体育内容平台，覆盖足球（欧冠、欧国联、意甲、法甲、中超等）、篮球（CBA）、网球大满贯、乒乓球、台球等赛事直播与点播；会员享蓝光画质、多端同步、赛事回放/集锦与全站免广告。",
+      "officialUrl": "http://vip.sports.cctv.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id635830970",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id635830970",
+      "tags": [
+        "体育直播",
+        "欧冠",
+        "CBA"
+      ],
+      "highlights": [
+        "欧冠、意甲、法甲、CBA、网球大满贯等赛事直播与点播",
+        "蓝光画质、多端同步（手机/平板/TV/网页）",
+        "全站免广告与赛事回放/集锦"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购（2026-12-16）：VIP 连续包月 ¥35、连续包季 ¥100、连续包年 ¥278；非连续 VIP 包月 ¥38、包季 ¥98、包年 ¥298；央视体育VIP&中国体育联名会员月卡 ¥38、年卡 ¥398；台球频道/乒乓球频道会员另有 ¥8/¥12/¥18 月卡 SKU，未单列。",
+      "plans": [
+        {
+          "id": "cctv-sports-vip-auto-month",
+          "name": "VIP 连续包月",
+          "tier": "央视体育VIP",
+          "cycle": "month",
+          "price": 35,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑 / TV（官方说明多端同步）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方说明：VIP 连续包月 35 元/月；到期自动续费；非连续包月 ¥38。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id635830970",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 35,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id635830970"
+            }
+          ]
+        },
+        {
+          "id": "cctv-sports-vip-auto-quarter",
+          "name": "VIP 连续包季",
+          "tier": "央视体育VIP",
+          "cycle": "quarter",
+          "price": 100,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑 / TV（官方说明多端同步）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“VIP连续包季”¥100 P3M；到期自动续费；非连续包季 ¥98。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id635830970",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 100,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id635830970"
+            }
+          ]
+        },
+        {
+          "id": "cctv-sports-vip-auto-year",
+          "name": "VIP 连续包年",
+          "tier": "央视体育VIP",
+          "cycle": "year",
+          "price": 278,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑 / TV（官方说明多端同步）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“VIP连续包年”¥278 P1Y；到期自动续费；非连续包年 ¥298。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id635830970",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 278,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id635830970"
+            }
+          ]
+        },
+        {
+          "id": "cctv-sports-vip-month",
+          "name": "VIP 包月",
+          "tier": "央视体育VIP",
+          "cycle": "month",
+          "price": 38,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑 / TV（官方说明多端同步）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“VIP包月”¥38（非自动续费）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id635830970",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 38,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id635830970"
+            }
+          ]
+        },
+        {
+          "id": "cctv-sports-vip-year",
+          "name": "VIP 包年",
+          "tier": "央视体育VIP",
+          "cycle": "year",
+          "price": 298,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑 / TV（官方说明多端同步）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“VIP包年”¥298（非自动续费）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id635830970",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 298,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id635830970"
+            }
+          ]
+        },
+        {
+          "id": "cctv-sports-vip-union-year",
+          "name": "央视体育VIP&中国体育联名会员 年卡",
+          "tier": "联名会员",
+          "cycle": "year",
+          "price": 398,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "bundle",
+          "audience": "体育赛事用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“央视体育VIP&中国体育联名会员年卡”¥398（另有联名月卡 ¥38）；含中国体育超级会员权益，以双方页面为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id635830970",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 398,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id635830970"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id635830970",
+          "title": "央视体育VIP App Store 页面（官方连续包月说明与内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "http://vip.sports.cctv.com/",
+          "title": "央视体育VIP 官方会员站",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "http://vip.sports.cctv.com/user_agreement_recurring.jsp",
+          "title": "央视体育VIP 连续包月服务协议（App Store 描述所载）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "zhibotv",
+      "name": "中国体育",
+      "englishName": "Zhibo.tv",
+      "developer": "Nucom Online (Beijing) Information Technology Co., Ltd.",
+      "category": "sports",
+      "subcategory": "乒乓球/羽毛球/台球赛事直播",
+      "tagline": "乒乓球、羽毛球、台球等独家赛事会员",
+      "description": "中国体育拥有乒乓球、羽毛球、台球、搏击、赛车等独家赛事版权，提供官方高清直播、赛事回看、多路解说与体育社区；付费体系分“超级会员”与乒乓球、羽毛球、台球等单项会员，按月/季/年售卖。",
+      "officialUrl": "http://vip.zhibo.tv/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1064012897",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1064012897",
+      "tags": [
+        "乒乓球",
+        "羽毛球",
+        "台球"
+      ],
+      "highlights": [
+        "乒乓球/羽毛球/台球/搏击/赛车等独家赛事直播",
+        "赛事回看与多路解说",
+        "超级会员与单项会员多档可选"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购（2026-12-16）：超级会员连续包月 ¥25、月包 ¥30、季包 ¥78、半年包 ¥148、年包 ¥288；年卡限时优惠 SKU ¥148/¥298/¥328，季包限时 ¥88，月包限时 ¥38。分项会员：乒乓球/羽毛球/台球 月 ¥15-¥22、季 ¥58、年 ¥168，另有 24/48 小时短时卡与促销价（年卡限时 ¥88/¥98/¥148）；CBA 球队会员 ¥15、CBA 会员 ¥58；联名会员（央视体育VIP&中国体育）月卡 ¥38/年卡 ¥398 在央视体育VIP App 售卖。官方描述所载“超级会员连续包月 35 元、分项 15 元”与当前 IAP 不一致，以 IAP 为准。",
+      "plans": [
+        {
+          "id": "zhibotv-svip-auto-month",
+          "name": "超级会员 连续包月",
+          "tier": "超级会员",
+          "cycle": "month",
+          "price": 25,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“中国体育超级会员自动订阅会员连续包月”¥25；官方描述曾写 35 元/月，与当前 IAP 不一致，以 IAP 为准；到期自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1064012897",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 25,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1064012897"
+            }
+          ]
+        },
+        {
+          "id": "zhibotv-svip-month",
+          "name": "超级会员 月包",
+          "tier": "超级会员",
+          "cycle": "month",
+          "price": 30,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“中国体育超级会员”¥30；另有月包优惠 ¥22、月包限时 ¥38 等 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1064012897",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 30,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1064012897"
+            }
+          ]
+        },
+        {
+          "id": "zhibotv-svip-quarter",
+          "name": "超级会员 季包",
+          "tier": "超级会员",
+          "cycle": "quarter",
+          "price": 78,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“中国体育超级会员季包”¥78；另有季包优惠/限时 ¥78/¥88 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1064012897",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 78,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1064012897"
+            }
+          ]
+        },
+        {
+          "id": "zhibotv-svip-year",
+          "name": "超级会员 年包",
+          "tier": "超级会员",
+          "cycle": "year",
+          "price": 288,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“中国体育超级会员年包”¥288；另有年卡限时优惠 ¥148、年包优惠 ¥298、年包限时 ¥328 SKU，以结算页为准。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1064012897",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 288,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1064012897"
+            }
+          ]
+        },
+        {
+          "id": "zhibotv-tabletennis-year",
+          "name": "乒乓球会员 年包",
+          "tier": "乒乓球会员",
+          "cycle": "year",
+          "price": 168,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“中国体育乒乓球会员年包”¥168；另有年卡限时 ¥88、年包优惠 ¥148、季包 ¥58、月 ¥22 等 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1064012897",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 168,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1064012897"
+            }
+          ]
+        },
+        {
+          "id": "zhibotv-badminton-year",
+          "name": "羽毛球会员 年包",
+          "tier": "羽毛球会员",
+          "cycle": "year",
+          "price": 168,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“中国体育羽毛球会员年包”¥168；另有年卡限时 ¥88、年包优惠 ¥148、季包 ¥58、月卡活动价 ¥15 等 SKU。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1064012897",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 168,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1064012897"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1064012897",
+          "title": "中国体育 App Store 页面（官方会员说明与内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "http://vip.zhibo.tv/",
+          "title": "中国体育 VIP 会员站",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "http://vip.zhibo.tv/vip/privilege-explain",
+          "title": "中国体育会员服务协议",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "http://vip.zhibo.tv/vip/auto-pay-declare",
+          "title": "中国体育自动续费服务协议",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "dongqiudi",
+      "name": "懂球帝",
+      "englishName": "Dongqiudi",
+      "developer": "海南爱球女孩网络科技有限公司（Hainan Football-Loving Girl Network Technology Co., Ltd.）",
+      "category": "sports",
+      "subcategory": "足球资讯 / 数据 / 社区",
+      "tagline": "足球资讯、数据与 D+ 会员",
+      "description": "懂球帝提供足球新闻、赛事数据、实时比分与球迷社区；平台基础会员为 D+/DPlus 会员，享免广告、极致画质、炫彩昵称、头像挂件、尊贵身份等权益；另售红单/小红单/大红单等专家方案类会员（本次不收录）。",
+      "officialUrl": "https://www.dongqiudi.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id6740233629",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id6740233629",
+      "tags": [
+        "足球",
+        "赛事数据",
+        "D+会员"
+      ],
+      "highlights": [
+        "足球新闻、赛事数据与实时比分",
+        "D+ 会员：免广告、极致画质、炫彩昵称/头像挂件",
+        "DPlus 新会员档位（连续包月 ¥10）"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购（2026-12-16）：DPlus 会员连续包月 ¥10、1个月 ¥12、3个月 ¥35、1年 ¥109；D+ 会员连续包月 ¥19、1个月 ¥28、3个月 ¥78、1年 ¥208。红单会员（1个月 ¥198、3个月 ¥588、1年 ¥1998）、小红单会员（¥498/月起）、大红单会员（¥1888/月起）属专家方案/荐彩类付费内容，按合规口径不收录；红钻为虚拟货币。",
+      "plans": [
+        {
+          "id": "dongqiudi-dplus-auto-month",
+          "name": "DPlus会员 连续包月",
+          "tier": "DPlus会员",
+          "cycle": "month",
+          "price": 10,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“DPlus 会员连续包月”¥10；到期自动续费；DPlus 为当前在售新档位，权益以 App 内说明为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id6740233629",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 10,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id6740233629"
+            }
+          ]
+        },
+        {
+          "id": "dongqiudi-dplus-month",
+          "name": "DPlus会员 1个月",
+          "tier": "DPlus会员",
+          "cycle": "month",
+          "price": 12,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“DPlus 会员 1 个月”¥12（非连续）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id6740233629",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 12,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id6740233629"
+            }
+          ]
+        },
+        {
+          "id": "dongqiudi-dplus-year",
+          "name": "DPlus会员 1年",
+          "tier": "DPlus会员",
+          "cycle": "year",
+          "price": 109,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“DPlus 会员 1 年”¥109；另有 3 个月 ¥35。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id6740233629",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 109,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id6740233629"
+            }
+          ]
+        },
+        {
+          "id": "dongqiudi-d-auto-month",
+          "name": "D+会员 连续包月",
+          "tier": "D+会员",
+          "cycle": "month",
+          "price": 19,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“连续包月 D+ 会员”¥19；D+ 为原基础会员（免广告、极致画质、尊贵身份、炫彩名牌）；到期自动续费。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id6740233629",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 19,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id6740233629"
+            }
+          ]
+        },
+        {
+          "id": "dongqiudi-d-year",
+          "name": "D+会员 1年",
+          "tier": "D+会员",
+          "cycle": "year",
+          "price": 208,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“1 年 D+ 会员”¥208；另有 1 个月 ¥28、3 个月 ¥78。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id6740233629",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 208,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id6740233629"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id6740233629",
+          "title": "懂球帝 App Store 页面（官方内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://m.dongqiudi.com/article/2516669.html",
+          "title": "懂球帝官方：D+会员更新啦（免广告会员升级、炫彩昵称与头像挂件）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.dongqiudi.com/",
+          "title": "懂球帝官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "hupu",
+      "name": "虎扑",
+      "englishName": "Hupu",
+      "developer": "上海宽惠网络科技有限公司（Shanghai Kuanghui Network Technology Co., LTD）",
+      "category": "sports",
+      "subcategory": "体育社区 / 评分",
+      "tagline": "体育社区与虎扑会员",
+      "description": "虎扑是体育与兴趣社区，覆盖 NBA、CBA、足球五大联赛、电竞等赛事资讯、直播与评分讨论；虎扑会员提供身份标识、部分免广告、优先审核、改名卡、头像挂件、个性皮肤、内容助推等增值权益，并有百视、知乎盐选、腾讯体育等联合会员。",
+      "officialUrl": "https://www.hupu.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id906632439",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id906632439",
+      "tags": [
+        "体育社区",
+        "篮球",
+        "足球"
+      ],
+      "highlights": [
+        "体育赛事资讯与评分社区",
+        "会员：部分免广告、改名卡、头像挂件、个性皮肤、内容助推",
+        "支持连续包月/季/年与联合会员"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 官方描述（2026-12-16）：连续包月 ¥9.9、连续包季 ¥28、连续包年 ¥99；一次性包月 ¥18、包季 ¥45、包年 ¥138。IAP 另见联合会员：虎扑百视联合会员月卡 ¥20/季卡 ¥50/年卡 ¥160；虎扑知乎盐选会员联合月卡 ¥24/季卡 ¥60/年卡 ¥210；虎扑腾讯体育超级会员联合月卡 ¥65/季卡 ¥125/年卡 ¥430。IAP 另见“超级会员”SKU（连续包月 ¥288、连续包季 ¥768、连续包年 ¥2588；月度 ¥358、年度 ¥2998），官方描述未说明权益，未收录。",
+      "plans": [
+        {
+          "id": "hupu-auto-month",
+          "name": "虎扑会员 连续包月",
+          "tier": "虎扑会员",
+          "cycle": "month",
+          "price": 9.9,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方说明：¥9.9/月连续包月；到期自动续费；一次性包月 ¥18。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id906632439",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 9.9,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id906632439"
+            }
+          ]
+        },
+        {
+          "id": "hupu-auto-quarter",
+          "name": "虎扑会员 连续包季",
+          "tier": "虎扑会员",
+          "cycle": "quarter",
+          "price": 28,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方说明：¥28/季连续包季；到期自动续费；一次性包季 ¥45。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id906632439",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 28,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id906632439"
+            }
+          ]
+        },
+        {
+          "id": "hupu-auto-year",
+          "name": "虎扑会员 连续包年",
+          "tier": "虎扑会员",
+          "cycle": "year",
+          "price": 99,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方说明：¥99/年连续包年；到期自动续费；一次性包年 ¥138。",
+          "badge": "年付更省",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id906632439",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 99,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id906632439"
+            }
+          ]
+        },
+        {
+          "id": "hupu-month",
+          "name": "虎扑会员 包月",
+          "tier": "虎扑会员",
+          "cycle": "month",
+          "price": 18,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "官方说明：¥18 一次性包月（非自动续费）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id906632439",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 18,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id906632439"
+            }
+          ]
+        },
+        {
+          "id": "hupu-baishi-year",
+          "name": "虎扑百视联合会员 年卡",
+          "tier": "虎扑百视联合会员",
+          "cycle": "year",
+          "price": 160,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "bundle",
+          "audience": "虎扑+百视TV用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“虎扑百视联合会员年卡”¥160（月卡 ¥20、季卡 ¥50）；含百视TV会员权益，以官方说明为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id906632439",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 160,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id906632439"
+            }
+          ]
+        },
+        {
+          "id": "hupu-tencent-sports-year",
+          "name": "虎扑×腾讯体育超级会员 联合年卡",
+          "tier": "虎扑×腾讯体育超级会员",
+          "cycle": "year",
+          "price": 430,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "bundle",
+          "audience": "体育赛事用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“虎扑腾讯体育超级会员联合年卡”¥430（月卡 ¥65、季卡 ¥125）；腾讯体育超级会员已有独立服务（tencent-sports），此为联合权益包。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id906632439",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 430,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id906632439"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id906632439",
+          "title": "虎扑 App Store 页面（官方虎扑会员说明与内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.hupu.com/",
+          "title": "虎扑官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://activity-static.hoopchina.com.cn/ice-activities/activity-230221-kiawhf9p/index.html",
+          "title": "虎扑会员服务协议（App Store 描述所载）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "high"
+    },
+    {
+      "id": "zhibo8",
+      "name": "直播吧",
+      "englishName": "Zhibo8",
+      "developer": "Xiamen Baimai Information Technology Co., Ltd.",
+      "category": "sports",
+      "subcategory": "体育资讯 / 社区 / 免广会员",
+      "tagline": "体育资讯与免广会员",
+      "description": "直播吧是体育信息平台，提供足球、篮球、电竞等赛事直播/点播、资讯、数据与社区；App Store 公开售卖“免广会员”（¥18/月连续包月、¥28/月）并代售 PP 体育会员，另有 ¥268/月起的 VIP 会员（会员协议明确不含免广告，权益以会员页为准，本次暂不收录）。",
+      "officialUrl": "https://www.zhibo8.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1228058501",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1228058501",
+      "tags": [
+        "体育资讯",
+        "免广告",
+        "PP体育"
+      ],
+      "highlights": [
+        "足球/篮球/电竞赛事资讯与直播",
+        "免广会员：连续包月 ¥18，免广告",
+        "代售 PP 体育会员（PP 优享/PP 会员/PP 足球通）"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购（2026-12-16）：直播吧连续包月免广会员 ¥18、免广包月会员 ¥28（非连续）。另代售 PP 体育会员：PP 会员 1月 ¥38、PP 优享会员 1月 ¥22、PP 足球通 1月 ¥58、PP 会员赛季包 ¥298、PP 会员 1年 ¥598、PP 会员特惠包 ¥68。另有直播吧 VIP 会员连续包月 ¥268、连续包季 ¥868、连续包年 ¥2998、VIP 付费包 ¥298/¥898；会员协议明确“会员权益不包括免广告”，其权益以会员页为准、与专家/方案类业务边界待核，本次不收录；吧币为虚拟货币。",
+      "plans": [
+        {
+          "id": "zhibo8-adfree-auto-month",
+          "name": "免广会员 连续包月",
+          "tier": "免广会员",
+          "cycle": "month",
+          "price": 18,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“直播吧连续包月免广会员”¥18；到期自动续费；仅含免广告权益（以官方页面为准）。",
+          "badge": "免广告",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1228058501",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 18,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1228058501"
+            }
+          ]
+        },
+        {
+          "id": "zhibo8-adfree-month",
+          "name": "免广会员 包月",
+          "tier": "免广会员",
+          "cycle": "month",
+          "price": 28,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“直播吧免广包月会员”¥28（非自动续费）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1228058501",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 28,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1228058501"
+            }
+          ]
+        },
+        {
+          "id": "zhibo8-pp-month",
+          "name": "PP会员 1个月",
+          "tier": "PP会员",
+          "cycle": "month",
+          "price": 38,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "other",
+          "audience": "PP体育用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "直播吧代售“直播吧PP会员1月”¥38；另有 PP优享会员 ¥22/月、PP足球通 ¥58/月、PP会员特惠包 ¥68。PP 体育独立 App 在中国区 App Store 已不可搜得，权益以 PP 体育页面为准。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1228058501",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 38,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1228058501"
+            }
+          ]
+        },
+        {
+          "id": "zhibo8-pp-year",
+          "name": "PP会员 1年",
+          "tier": "PP会员",
+          "cycle": "year",
+          "price": 598,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "other",
+          "audience": "PP体育用户",
+          "requires": null,
+          "familyMembers": null,
+          "note": "直播吧代售“直播吧PP会员1年”¥598；另有 PP 会员赛季包 ¥298、PP 足球通 1月 ¥58。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1228058501",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 598,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1228058501"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1228058501",
+          "title": "直播吧 App Store 页面（官方连续订阅说明与内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://static.duoduocdn.com/web/recMemberServiceAgreement.html",
+          "title": "直播吧会员服务协议与自动续费规则（明确会员权益不含免广告）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.zhibo8.com/",
+          "title": "直播吧官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    },
+    {
+      "id": "leisu",
+      "name": "雷速体育",
+      "englishName": "Leisu Sports",
+      "developer": "上海炫体信息科技有限公司（Shanghai Xuanti Information Technology Co., Ltd.）",
+      "category": "sports",
+      "subcategory": "足球篮球比分 / 数据 / 赛事直播",
+      "tagline": "足球篮球比分与赛事会员",
+      "description": "雷速体育覆盖全球足球、篮球、网球、电竞等赛事，提供实时比分、动画直播、数据资料库与资讯；会员按月/季/年售卖（另设更低价的免广年会员），专家方案以雷速币单独购买，不属会员。",
+      "officialUrl": "https://www.leisu.com/",
+      "officialPriceUrl": "https://apps.apple.com/cn/app/id1093423753",
+      "appStoreUrl": "https://apps.apple.com/cn/app/id1093423753",
+      "tags": [
+        "比分直播",
+        "足球",
+        "篮球"
+      ],
+      "highlights": [
+        "覆盖全球 3000+ 足球/篮球/网球/电竞赛事",
+        "实时比分、动画直播与数据资料库",
+        "会员与免广年会员两档"
+      ],
+      "isFree": false,
+      "freeNote": null,
+      "priceNote": "App Store 内购（2026-12-16）：雷速体育月卡会员连续订阅 ¥168/月；雷速会员 1个月 ¥198、三个月 ¥588、年费 ¥1998；月卡会员续费 ¥158、季卡会员续费 ¥448、年卡会员续费 ¥1598；另有“雷速体育免广年会员连续订阅”¥158/年。官方 App Store 描述仅列“雷速体育月会员连续订阅 168 元/月”，未逐项列明会员权益；第三方客服回复称会员含免社区广告、身份、积分加速、改名、独享情报等，权益以 App 内会员页为准。专家方案以雷速币单独购买，按合规口径不收录；雷速币/金币为虚拟货币。",
+      "plans": [
+        {
+          "id": "leisu-auto-month",
+          "name": "雷速会员 连续包月",
+          "tier": "雷速会员",
+          "cycle": "month",
+          "price": 168,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“雷速体育月卡会员连续订阅”¥168 P1M；到期自动续费；另有 1个月 ¥198（非连续）、月卡会员续费 ¥158。",
+          "badge": "连续订阅",
+          "recommended": true,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1093423753",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 168,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1093423753"
+            }
+          ]
+        },
+        {
+          "id": "leisu-quarter",
+          "name": "雷速会员 3个月",
+          "tier": "雷速会员",
+          "cycle": "quarter",
+          "price": 588,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“三个月雷速会员”¥588；另有季卡会员续费 ¥448。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1093423753",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 588,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1093423753"
+            }
+          ]
+        },
+        {
+          "id": "leisu-year",
+          "name": "雷速会员 年费",
+          "tier": "雷速会员",
+          "cycle": "year",
+          "price": 1998,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“雷速年费会员”¥1998；另有年卡会员续费 ¥1598。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1093423753",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 1998,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1093423753"
+            }
+          ]
+        },
+        {
+          "id": "leisu-adfree-auto-year",
+          "name": "免广年会员 连续包年",
+          "tier": "免广会员",
+          "cycle": "year",
+          "price": 158,
+          "listPrice": null,
+          "autoRenew": true,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“雷速体育免广年会员连续订阅”¥158 P1Y；到期自动续费；仅免广告，不含雷速会员其他特权。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1093423753",
+          "lastChecked": "2026-12-16",
+          "confidence": "high",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 158,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1093423753"
+            }
+          ]
+        },
+        {
+          "id": "leisu-month",
+          "name": "雷速会员 1个月",
+          "tier": "雷速会员",
+          "cycle": "month",
+          "price": 198,
+          "listPrice": null,
+          "autoRenew": false,
+          "devices": "手机 / 平板 / 电脑（以官方说明为准）",
+          "kind": "personal",
+          "audience": "个人",
+          "requires": null,
+          "familyMembers": null,
+          "note": "IAP“雷速会员1个月”¥198（非自动续费）。",
+          "badge": null,
+          "recommended": false,
+          "sourceUrl": "https://apps.apple.com/cn/app/id1093423753",
+          "lastChecked": "2026-12-16",
+          "confidence": "medium",
+          "history": [
+            {
+              "date": "2026-12-16",
+              "price": 198,
+              "note": "当前售价",
+              "sourceUrl": "https://apps.apple.com/cn/app/id1093423753"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.apple.com/cn/app/id1093423753",
+          "title": "雷速体育 App Store 页面（官方自动订阅说明与内购列表）",
+          "type": "appstore",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://h5.leisu.com/static/member_serve_agree.html",
+          "title": "雷速体育会员服务协议（会员含月卡/年卡；专家方案以雷速币单独购买）",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.leisu.com/",
+          "title": "雷速体育官网",
+          "type": "official",
+          "accessedAt": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "lastChecked": "2026-12-16",
+      "confidence": "medium"
+    }
+  ]
+}

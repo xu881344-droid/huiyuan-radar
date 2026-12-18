@@ -1,11 +1,11 @@
-# 会员雷达 V0.2 · 2026-12-16 18:50 (UTC+8)
+# 会员雷达 V0.3 · 2026-12-18 18:30 (UTC+8)
 # 校验：Get-FileHash <file> -Algorithm SHA256 或 sha256sum -c
-fd092e4b1d8d04821f921d5a9b2e0a6514aa91adef47ee9ef040e583c927d22b  release/huiyuan-radar-0.2.0-debug.apk
-25a5bcb11285bd1b93cdd9835e38b3d3b3e2f5169ab2f9b8629d6b02db8d2129  release/huiyuan-radar-0.2.0-release.apk
-6735efb8f223ce6430424923462234f7dcdc3b3f63eb02fc3f6b09f673d6d623  dist/index.html
-2b0ff0be1ebf3eed2d970727093e8577db1e03ae3330f693010e5bcabc09e78e  dist/assets/index-DCfnFOKt.js
+3df18de31cdb5f985017f14fd84f7a218a88cb33ce34144acf1618134e2f2c1d  release/huiyuan-radar-0.3.0-debug.apk
+b317a69cfdbc70243789f7d33dfde5756b3126a2595c78698dbc3a02252448da  release/huiyuan-radar-0.3.0-release.apk
+cffd3f8cab10e57209bf735ad6e982aeda654b5dc538761debc7aaa439b5263f  dist/index.html
+6dc2354b1527ee6fa678e2f06a3572508fd543f680a2e3e5515babe2480d127b  dist/assets/index-DU5oGeu3.js
 04d6b65c13a2b148f239697b75f6d013b9bd276b7056234a0e46a6bc7cce58c0  dist/assets/index-B8tDwNCN.css
-3e25b86f302e0b1c7ae11780bada1640298b790d8a6ce23aa2c6e35924e45527  dist/data/catalog.json
+a596726b2a195cc1a6263db40c2b708ece50110df4e0587a063d686672a9da0b  dist/data/catalog.json
 17f54f84f09bcfc09bc99535a0ab76846cda5d36c935c2677a9fe200d9941283  public/icons/icon-512.png
 01d1259e4c8f9932880728a78333995e52b03b1e7da9664e1c0f89571d390db4  public/icons/icon-maskable-512.png
 d27575d5ba145e1dce978eede620c6d40a7fad193e4c7207f47246582382fb93  app-store-assets/AppIcon-1024.png
