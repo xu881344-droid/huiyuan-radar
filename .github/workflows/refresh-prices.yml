@@ -66,12 +66,13 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data/catalog.json public/data/catalog.json
+          git add -A
+          git status --short
           if git diff --cached --quiet; then
             echo "No catalog changes to commit."
           else
             git commit -m "chore(data): auto refresh App Store prices"
-            git pull --rebase origin master
+            git pull --rebase --autostash origin master
             git push origin master
           fi
 
